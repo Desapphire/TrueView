@@ -1,0 +1,5 @@
+praw
+pandas
+nltk
+python-dotenv
+openpyxl

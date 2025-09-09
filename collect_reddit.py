@@ -2,12 +2,17 @@ import praw
 import pandas as pd
 from datetime import datetime, timezone
 
-# --- Reddit API credentials ---
-CLIENT_ID = "BKwMXsx7lQtO_TWWT8IToA"
-CLIENT_SECRET = "FY1ZZSuHzGlAO9hW6O6s7S592I4DXA"
-USERNAME = "No_Stage6370"
-PASSWORD = "Anurag@5285"
-USER_AGENT = "sentiment-script by u/No_Stage6370"
+# --- Reddit API credentials from environment variables ---
+from dotenv import load_dotenv
+import os
+
+load_dotenv()  # Load environment variables from .env file
+
+CLIENT_ID = os.getenv("REDDIT_CLIENT_ID")
+CLIENT_SECRET = os.getenv("REDDIT_CLIENT_SECRET")
+USERNAME = os.getenv("REDDIT_USERNAME")
+PASSWORD = os.getenv("REDDIT_PASSWORD")
+USER_AGENT = os.getenv("REDDIT_USER_AGENT")
 
 # --- Connect to Reddit ---
 reddit = praw.Reddit(
