@@ -6,7 +6,14 @@ import nltk
 nltk.download("vader_lexicon")
 
 # Load the collected Reddit data
-df = pd.read_excel("reddit_posts_raw.xlsx")
+try:
+    df = pd.read_excel("reddit_posts_raw.xlsx")
+except FileNotFoundError:
+    print("Error: reddit_posts_raw.xlsx not found. Please run collect_reddit.py first.")
+    exit(1)
+except Exception as e:
+    print(f"Error reading Excel file: {e}")
+    exit(1)
 
 # Initialize sentiment analyzer
 sia = SentimentIntensityAnalyzer()
