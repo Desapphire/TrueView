@@ -1,68 +1,87 @@
 # Reddit Sentiment Analysis
 
-📌 Project Overview
-This project focuses on fetching social media data from Reddit and preparing it for sentiment analysis. The current stage covers:
+## Project Overview
 
-Data collection from Reddit using the PRAW API
+This project implements a comprehensive sentiment analysis system for social media data collection and processing. The system is designed to extract textual data from Reddit using the PRAW (Python Reddit API Wrapper) and prepare it for sentiment analysis workflows.
 
-Saving data in Excel format for further processing
+### Current Implementation
 
-Future-ready setup for data processing, visualization, and analysis
+- **Data Collection**: Automated extraction of Reddit posts using the PRAW API
+- **Data Storage**: Structured data persistence in Excel format for downstream processing
+- **Modular Architecture**: Extensible framework for future sentiment analysis implementations
 
-⚙️ Setup
-Install dependencies Make sure you have Python 3.8+ installed, then run:
+## Prerequisites
 
-bash
-pip install -r requirements.txt
-Create a .env file with your Reddit API credentials:
+- Python 3.8 or higher
+- Reddit API credentials (obtainable from [Reddit App Preferences](https://www.reddit.com/prefs/apps))
 
-env
-REDDIT_CLIENT_ID=your_client_id
-REDDIT_CLIENT_SECRET=your_client_secret
-REDDIT_USERNAME=your_username
-REDDIT_PASSWORD=your_password
-REDDIT_USER_AGENT=your_user_agent
-You can create these credentials by registering an app at: https://www.reddit.com/prefs/apps
+## Installation
 
-🚀 Usage
-Collect Reddit posts Run:
+1. **Install Dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-bash
+2. **Configure Environment Variables**
+   
+   Create a `.env` file in the project root directory with the following Reddit API credentials:
+   ```
+   REDDIT_CLIENT_ID=your_client_id
+   REDDIT_CLIENT_SECRET=your_client_secret
+   REDDIT_USERNAME=your_username
+   REDDIT_PASSWORD=your_password
+   REDDIT_USER_AGENT=your_user_agent
+   ```
+
+## Usage
+
+### Data Collection
+
+Execute the data collection script to fetch Reddit posts:
+
+```bash
 python collect_reddit.py
-This will create:
+```
 
-reddit_posts_raw.xlsx → Contains collected posts with text and metadata
+**Output**: `reddit_posts_raw.xlsx` - Contains collected posts with metadata and textual content
 
-(Optional – if sentiment labeling script is added)
+### Sentiment Labeling (Optional)
 
-bash
+Process the collected data for sentiment analysis:
+
+```bash
 python label_sentiment.py
-This will create:
+```
 
-reddit_posts_labeled.xlsx → Contains posts with sentiment labels
+**Output**: `reddit_posts_labeled.xlsx` - Contains posts with assigned sentiment labels
 
-📦 Dependencies
-From requirements.txt:
+## Dependencies
 
-Category Library Purpose
-Data Collection praw Reddit API wrapper for fetching posts
-Excel I/O openpyxl Read/write Excel files
-Future Use – Data Processing pandas, numpy Data manipulation and numerical computing
-Future Use – Visualization matplotlib, seaborn Data and sentiment visualization
-📂 Project Structure
-Code
+| Category | Library | Purpose |
+|----------|---------|---------|
+| Data Collection | `praw` | Reddit API wrapper for data extraction |
+| Excel I/O | `openpyxl` | Excel file read/write operations |
+| Data Processing | `pandas`, `numpy` | Data manipulation and numerical computing |
+| Visualization | `matplotlib`, `seaborn` | Data visualization and sentiment distribution analysis |
+
+## Project Structure
+
+```
 project/
 │
-├── collect_reddit.py # Script to fetch Reddit posts
-├── requirements.txt # Project dependencies
-├── reddit_posts_raw.xlsx # Output dataset (generated after running script)
-├── label_sentiment.py # (Optional) Sentiment labeling script
-└── README.md # Project documentation
-🛠 Future Enhancements
-Data Cleaning & Preprocessing using pandas and numpy
+├── collect_reddit.py          # Reddit data collection script
+├── label_sentiment.py         # Sentiment labeling implementation
+├── requirements.txt           # Project dependencies
+├── reddit_posts_raw.xlsx      # Raw dataset (generated)
+├── reddit_posts_labeled.xlsx  # Labeled dataset (generated)
+└── README.md                  # Project documentation
+```
 
-Sentiment Labeling using NLP libraries (e.g., NLTK, VADER, spaCy)
+## Future Development
 
-Visualization of sentiment distribution with matplotlib and seaborn
+The project architecture supports the following planned enhancements:
 
-Model Training for sentiment classification
+- **Data Preprocessing**: Advanced text cleaning and normalization using pandas and numpy
+- **Sentiment Analysis**: Implementation of NLP libraries (NLTK, VADER, spaCy) for automated sentiment labeling
+- **Data Visualization**: Comprehensive sentiment distribution analysis using matplotlib and seaborn
+- **Machine Learning**: Model training and evaluation for sentiment classification tasks
