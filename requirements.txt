@@ -1,0 +1,18 @@
+# =========================
+# Data Collection
+# =========================
+praw==7.7.1                # Reddit API wrapper for data collection
+
+# =========================
+# Excel I/O Support
+# =========================
+openpyxl==3.1.2            # Read/write Excel files
+
+# Future Use
+# =========================
+# Data Processing & Management
+# =========================
+pandas==2.0.3              # Data manipulation and analysis
+numpy==1.25.2              # Numerical computing
+matplotlib==3.7.2          # Data visualization
+seaborn==0.12.2            # Statistical data visualization

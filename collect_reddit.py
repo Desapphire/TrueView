@@ -7,7 +7,7 @@ import os
 # Load environment variables
 load_dotenv()
 
-# --- Reddit API credentials from environment variables ---
+# --- Reddit API credentials  ---
 CLIENT_ID = os.getenv("REDDIT_CLIENT_ID")
 CLIENT_SECRET = os.getenv("REDDIT_CLIENT_SECRET")
 USERNAME = os.getenv("REDDIT_USERNAME")
@@ -15,7 +15,6 @@ PASSWORD = os.getenv("REDDIT_PASSWORD")
 USER_AGENT = os.getenv("REDDIT_USER_AGENT")
 
 # --- Connect to Reddit ---
-# Verify that all required environment variables are present
 if not all([CLIENT_ID, CLIENT_SECRET, USERNAME, PASSWORD, USER_AGENT]):
     raise ValueError("Missing required environment variables. Please check your .env file.")
 
