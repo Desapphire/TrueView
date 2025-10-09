@@ -1,0 +1,257 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "description": "Universal sentiment keyword library for consumer product analysis",
+    "categories": ["general", "electronics", "fashion", "food", "furniture", "automotive", "beauty", "sports"],
+    "last_updated": "2025-10-09"
+  },
+  "general": {
+    "positive": [
+      "good", "great", "excellent", "amazing", "awesome", "perfect", "wonderful",
+      "fantastic", "outstanding", "flawless", "superb", "worth it", "high quality",
+      "premium", "reliable", "solid", "durable", "impressive", "satisfied",
+      "recommended", "love", "loved", "loving", "nice", "beautiful", "smooth",
+      "sleek", "fast delivery", "works perfectly", "easy to use", "fits well",
+      "comfortable", "good value", "stylish", "affordable", "better than expected",
+      "exceeded expectations", "best", "top notch", "brilliant", "phenomenal",
+      "incredible", "exceptional", "magnificent", "splendid", "delightful",
+      "pleased", "happy", "thrilled", "impressed", "glad", "worth every penny",
+      "highly recommend", "must buy", "cant go wrong", "no regrets", "best purchase"
+    ],
+    "neutral": [
+      "okay", "decent", "average", "fine", "normal", "standard", "typical",
+      "regular", "just okay", "fair", "works as expected", "does the job",
+      "acceptable", "okayish", "usable", "functional", "not bad", "not great",
+      "nothing special", "moderate", "mid", "adequate", "alright", "so-so",
+      "mediocre", "passable", "tolerable", "reasonable", "basic", "simple",
+      "plain", "ordinary", "common", "conventional"
+    ],
+    "negative": [
+      "bad", "poor", "terrible", "awful", "disappointing", "waste", "horrible",
+      "useless", "broken", "cheap", "fake", "low quality", "poor build",
+      "unreliable", "frustrating", "slow", "laggy", "glitchy", "buggy",
+      "defective", "overpriced", "not worth", "returned", "refund", "didnt last",
+      "stopped working", "waste of money", "dont buy", "not satisfied",
+      "worst", "garbage", "trash", "junk", "crap", "pathetic", "disaster",
+      "nightmare", "regret", "disappointed", "unhappy", "annoyed", "frustrated",
+      "angry", "hate", "hated", "avoid", "skip", "pass", "terrible quality",
+      "fell apart", "broke down", "malfunctioned", "failed"
+    ]
+  },
+  "electronics": {
+    "positive": [
+      "fast", "responsive", "powerful", "clear display", "crisp sound",
+      "great battery life", "runs cool", "efficient", "long-lasting",
+      "lightweight", "portable", "smooth performance", "quiet fan",
+      "strong wifi", "good camera", "sharp photos", "bright screen",
+      "sturdy build", "easy setup", "quick charge", "stable connection",
+      "good signal", "crystal clear", "high resolution", "fluid", "snappy",
+      "instant response", "seamless", "no lag", "cool temperature",
+      "excellent reception", "fast processor", "ample storage", "vivid colors",
+      "accurate touch", "premium feel", "solid construction", "well built"
+    ],
+    "neutral": [
+      "gets warm", "new model", "upcoming version", "standard features",
+      "basic specs", "average performance", "normal heat", "typical battery",
+      "regular updates", "standard warranty", "common issue", "known bug"
+    ],
+    "negative": [
+      "overheating", "gets hot", "battery drains fast", "short battery life",
+      "loud fan", "freezes", "crashes", "screen flicker", "touch not responsive",
+      "lag", "slow charging", "poor connection", "signal drops", "scratches easily",
+      "weak wifi", "bad camera", "blurry photos", "dim screen", "heavy", "bulky",
+      "overheats during charging", "throttles", "thermal throttling", "burning",
+      "temperature warning", "heat issue", "phone is hot", "device is hot",
+      "runs hot", "heating up", "too hot to hold", "melting", "battery swelling",
+      "screen crack", "broken screen", "dead pixels", "ghosting", "burn in",
+      "poor speakers", "distorted audio", "no bass", "tinny sound", "connectivity issues",
+      "wont charge", "charging port broken", "buttons stuck", "unresponsive",
+      "boot loop", "bricked", "wont turn on", "black screen", "blue screen"
+    ]
+  },
+  "fashion": {
+    "positive": [
+      "comfortable", "fits perfectly", "soft fabric", "breathable", "flattering",
+      "stylish", "chic", "trendy", "elegant", "cute", "cozy", "warm",
+      "good stitching", "beautiful color", "matches well", "true to size",
+      "lightweight", "washes well", "durable material", "quality fabric",
+      "perfect fit", "looks expensive", "well made", "nice texture",
+      "stretchy", "flexible", "smooth material", "vibrant colors", "fade resistant",
+      "wrinkle free", "easy care", "versatile", "fashionable", "modern design"
+    ],
+    "neutral": [
+      "light color", "dark shade", "standard size", "regular fit",
+      "basic design", "simple style", "plain", "neutral color",
+      "average thickness", "typical material", "common pattern"
+    ],
+    "negative": [
+      "doesnt fit", "too small", "too big", "itchy", "rough fabric",
+      "uncomfortable", "tight", "loose", "fades after wash", "shrinks",
+      "cheap fabric", "poor stitching", "wrong color", "low quality material",
+      "arrived damaged", "looks different", "not like picture", "runs small",
+      "runs large", "see through", "thin material", "tears easily", "pilling",
+      "unraveling", "loose threads", "bad cut", "unflattering", "cheap looking",
+      "stiff", "scratchy", "irritating", "poor quality", "falls apart",
+      "color bleeds", "stains easily", "wrinkles badly", "doesnt breathe",
+      "too hot", "too cold", "weird fit", "awkward length", "poor design"
+    ]
+  },
+  "food": {
+    "positive": [
+      "tasty", "delicious", "flavorful", "fresh", "crispy", "juicy", "rich",
+      "smooth texture", "smells amazing", "perfect temperature", "satisfying",
+      "filling", "healthy", "nutritious", "great packaging", "yummy",
+      "mouthwatering", "savory", "tender", "moist", "aromatic", "fragrant",
+      "well seasoned", "perfectly cooked", "authentic taste", "high quality ingredients",
+      "natural", "organic", "addictive", "cant stop eating", "restaurant quality"
+    ],
+    "neutral": [
+      "okay taste", "average flavor", "standard portion", "normal temperature",
+      "typical packaging", "basic ingredients", "plain", "simple recipe",
+      "mild flavor", "not spicy", "not sweet"
+    ],
+    "negative": [
+      "bland", "stale", "soggy", "cold", "overcooked", "undercooked",
+      "tasteless", "too salty", "too sweet", "greasy", "bad smell",
+      "spoiled", "dry", "burnt", "bitter", "weird aftertaste", "packaging leaked",
+      "expired", "moldy", "rotten", "sour", "rancid", "freezer burn",
+      "rubbery", "mushy", "watery", "artificial taste", "chemical taste",
+      "no flavor", "disgusting", "inedible", "gross", "nasty", "revolting",
+      "makes me sick", "food poisoning", "upset stomach", "bad quality",
+      "cheap ingredients", "processed", "fake", "not fresh"
+    ]
+  },
+  "furniture": {
+    "positive": [
+      "comfortable", "sturdy", "easy to assemble", "perfect size", "fits space",
+      "modern design", "elegant finish", "soft cushion", "ergonomic",
+      "looks great", "solid wood", "value for money", "well constructed",
+      "durable", "stable", "quality materials", "beautiful craftsmanship",
+      "spacious", "functional", "practical", "stylish design", "premium quality",
+      "heavy duty", "strong frame", "smooth finish", "easy to clean",
+      "scratch resistant", "stain resistant", "comfortable seating"
+    ],
+    "neutral": [
+      "average size", "standard height", "basic design", "simple assembly",
+      "typical materials", "normal weight", "regular dimensions",
+      "common style", "plain finish"
+    ],
+    "negative": [
+      "unstable", "wobbly", "hard to assemble", "missing parts",
+      "poor instructions", "damaged on arrival", "uncomfortable", "creaky",
+      "flimsy", "scratches easily", "uneven surface", "cheap material",
+      "wrong size", "bad smell", "stains easily", "weak joints",
+      "breaks easily", "not sturdy", "poor quality", "cheaply made",
+      "falls apart", "doesnt fit", "too small", "too large", "unbalanced",
+      "sharp edges", "rough surface", "peeling", "chipping", "cracking",
+      "sagging", "sinking", "uncomfortable cushion", "hard seat", "bad support"
+    ]
+  },
+  "automotive": {
+    "positive": [
+      "reliable", "fuel efficient", "smooth ride", "powerful engine",
+      "comfortable seats", "spacious interior", "good handling", "quiet cabin",
+      "responsive steering", "great acceleration", "excellent safety features",
+      "modern technology", "easy to drive", "good visibility", "stable",
+      "well built", "durable", "low maintenance", "great value",
+      "impressive performance", "luxury feel", "premium interior"
+    ],
+    "neutral": [
+      "average mileage", "standard features", "typical performance",
+      "normal wear", "regular maintenance", "common issue", "expected depreciation"
+    ],
+    "negative": [
+      "unreliable", "poor fuel economy", "rough ride", "weak engine",
+      "uncomfortable seats", "cramped interior", "poor handling", "noisy",
+      "unresponsive steering", "slow acceleration", "safety concerns",
+      "outdated technology", "hard to drive", "blind spots", "unstable",
+      "poorly built", "breaks down", "high maintenance", "overpriced",
+      "transmission issues", "engine problems", "electrical issues",
+      "rust", "leaks", "rattling", "squeaking", "vibration"
+    ]
+  },
+  "beauty": {
+    "positive": [
+      "effective", "gentle", "moisturizing", "long lasting", "natural ingredients",
+      "smells great", "smooth application", "non greasy", "absorbs quickly",
+      "visible results", "glowing skin", "soft skin", "hydrating", "nourishing",
+      "lightweight formula", "doesnt clog pores", "hypoallergenic", "dermatologist tested",
+      "cruelty free", "vegan", "organic", "paraben free", "fragrance free"
+    ],
+    "neutral": [
+      "average results", "standard formula", "typical scent", "normal texture",
+      "basic ingredients", "common packaging", "regular size"
+    ],
+    "negative": [
+      "ineffective", "harsh", "drying", "short lasting", "chemical smell",
+      "bad smell", "greasy", "sticky", "no results", "breakouts", "irritation",
+      "allergic reaction", "burning sensation", "redness", "itching",
+      "clogs pores", "too thick", "too thin", "watery", "separates",
+      "expired", "leaked", "damaged packaging", "fake product", "counterfeit"
+    ]
+  },
+  "sports": {
+    "positive": [
+      "durable", "comfortable", "lightweight", "breathable", "supportive",
+      "good grip", "flexible", "moisture wicking", "quick drying", "sturdy",
+      "well balanced", "ergonomic", "high performance", "professional quality",
+      "great traction", "stable", "responsive", "cushioned", "protective"
+    ],
+    "neutral": [
+      "standard weight", "average durability", "typical performance",
+      "normal wear", "basic features", "regular fit"
+    ],
+    "negative": [
+      "uncomfortable", "heavy", "poor quality", "breaks easily", "slippery",
+      "stiff", "no support", "poor grip", "doesnt breathe", "causes blisters",
+      "too tight", "too loose", "falls apart", "weak material", "tears easily",
+      "unstable", "poor traction", "no cushioning", "painful to use"
+    ]
+  },
+  "context_modifiers": {
+    "intensifiers": [
+      "very", "extremely", "really", "super", "incredibly", "absolutely",
+      "totally", "completely", "utterly", "highly", "exceptionally",
+      "remarkably", "particularly", "especially", "quite", "pretty",
+      "fairly", "rather", "somewhat", "too", "so", "such"
+    ],
+    "negations": [
+      "not", "no", "never", "none", "nothing", "neither", "nor",
+      "nobody", "nowhere", "hardly", "barely", "scarcely", "rarely",
+      "seldom", "without", "lack", "lacking", "missing", "absent"
+    ],
+    "comparatives": [
+      "better", "worse", "best", "worst", "more", "less", "most", "least",
+      "superior", "inferior", "prefer", "rather than", "compared to",
+      "versus", "vs", "than", "over", "instead of"
+    ]
+  },
+  "sarcasm_patterns": {
+    "positive_word_negative_context": [
+      "love when", "love how", "great when", "amazing when", "perfect when",
+      "just what i wanted", "exactly what i needed", "so glad", "thanks for"
+    ],
+    "negative_triggers": [
+      "crash", "break", "fail", "melt", "burn", "die", "freeze", "stop",
+      "error", "bug", "issue", "problem", "doesnt work", "wont work"
+    ]
+  },
+  "domain_specific_overrides": {
+    "hot": {
+      "positive_contexts": ["hot new", "looks hot", "hot deal", "hot topic", "hot model", "hot design", "hot seller", "hot item"],
+      "negative_contexts": ["gets hot", "too hot", "phone is hot", "device is hot", "runs hot", "heating up", "overheating"]
+    },
+    "light": {
+      "positive_contexts": ["lightweight", "light color", "light fabric", "light weight"],
+      "negative_contexts": ["light on features", "light performance", "too light", "flimsy light"]
+    },
+    "heavy": {
+      "positive_contexts": ["heavy duty", "heavy build quality"],
+      "negative_contexts": ["too heavy", "heavy weight", "bulky heavy", "awkwardly heavy"]
+    },
+    "warm": {
+      "positive_contexts": ["warm color", "warm tone", "keeps warm", "stays warm"],
+      "negative_contexts": ["gets warm", "runs warm", "too warm", "overheating warm"]
+    }
+  }
+}

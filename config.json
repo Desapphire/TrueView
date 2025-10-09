@@ -1,0 +1,21 @@
+{
+  "PRODUCT_NAME": "Tesla Model 3",
+  "TIME_WINDOW": 30,
+  "SUBREDDITS": ["teslamotors", "electricvehicles", "cars"],
+  "MIN_SCORE": 2,
+  "MAX_ITEMS": 50,
+  "LANG": "en",
+  "EXCLUDE_TERMS": [],
+  "KEY_THEMES": [
+    "battery life",
+    "range",
+    "charging",
+    "autopilot",
+    "price",
+    "build quality",
+    "interior",
+    "performance",
+    "software updates",
+    "customer service"
+  ]
+}

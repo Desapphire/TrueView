@@ -213,7 +213,7 @@ def home():
     """Home endpoint"""
     return jsonify({
         "message": "Sentiment Analysis API",
-        "version": "1.0.0",
+        "version": "0.1.0",
         "endpoints": {
             "POST /analyze": "Analyze sentiment of text",
             "POST /analyze-batch": "Analyze multiple texts",
