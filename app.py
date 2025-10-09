@@ -94,17 +94,17 @@ def load_or_train_model():
         try:
             logistic_model = joblib.load(model_path)
             tfidf_vectorizer = joblib.load(vectorizer_path)
-            print("✅ Loaded existing model and vectorizer")
+            print("Loaded existing model and vectorizer")
             return True
         except Exception as e:
-            print(f"❌ Error loading model: {e}")
+            print(f"Error loading model: {e}")
     
     # Train new model if loading fails
     try:
         train_model()
         return True
     except Exception as e:
-        print(f"❌ Error training model: {e}")
+        print(f"Error training model: {e}")
         return False
 
 def train_model():
@@ -119,10 +119,10 @@ def train_model():
         if os.path.exists(file):
             try:
                 df = pd.read_excel(file)
-                print(f"✅ Loaded data from {file}")
+                print(f"Loaded data from {file}")
                 break
             except Exception as e:
-                print(f"❌ Error loading {file}: {e}")
+                print(f"Error loading {file}: {e}")
                 continue
     
     if df is None:
@@ -164,9 +164,9 @@ def train_model():
     joblib.dump(logistic_model, "models/sentiment_model.pkl")
     joblib.dump(tfidf_vectorizer, "models/tfidf_vectorizer.pkl")
     
-    print("✅ Model trained and saved successfully")
-    print(f"📊 Training data: {len(df)} samples")
-    print(f"📈 Sentiment distribution: {df['sentiment'].value_counts().to_dict()}")
+    print("Model trained and saved successfully")
+    print(f"Training data: {len(df)} samples")
+    print(f"Sentiment distribution: {df['sentiment'].value_counts().to_dict()}")
 
 def predict_sentiment(text):
     """Predict sentiment for given text"""
@@ -394,18 +394,18 @@ def internal_error(error):
     return jsonify({"error": "Internal server error"}), 500
 
 if __name__ == '__main__':
-    print("🚀 Starting Sentiment Analysis API...")
+    print("Starting Sentiment Analysis API...")
     
     # Initialize NLTK
-    print("📚 Initializing NLTK...")
+    print("Initializing NLTK...")
     initialize_nltk()
     
     # Load or train model
-    print("🤖 Loading/Training model...")
+    print("Loading/Training model...")
     if load_or_train_model():
-        print("✅ Model ready!")
+        print("Model ready!")
     else:
-        print("⚠️ Model not available, using VADER fallback")
+        print("Model not available, using VADER fallback")
     
-    print("🌐 Starting Flask server...")
+    print("Starting Flask server...")
     app.run(debug=True, host='0.0.0.0', port=5000)
