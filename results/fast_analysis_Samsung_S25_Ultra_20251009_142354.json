@@ -1,0 +1,1576 @@
+{
+  "meta": {
+    "product": "Samsung S25 Ultra",
+    "time_window": "last 30 days",
+    "sample_size": 100,
+    "subreddits": [
+      "android",
+      "samsung",
+      "iphone",
+      "smartphones",
+      "technology"
+    ]
+  },
+  "summary": {
+    "overall_sentiment_distribution": {
+      "positive": 53,
+      "neutral": 17,
+      "negative": 30
+    },
+    "avg_sentiment_score": -0.026,
+    "top_phrases": {
+      "positive": [
+        "16 pro",
+        "17 pro",
+        "17 pro max",
+        "galaxy s25",
+        "iphone 16 pro",
+        "iphone 17",
+        "pro max",
+        "s25 ultra",
+        "samsung s25",
+        "samsung s25 ultra"
+      ],
+      "neutral": [
+        "10 pro",
+        "13 s25 ultra",
+        "14 pro",
+        "14 pro max",
+        "17 16",
+        "17 16 plus",
+        "17 pro",
+        "pro max",
+        "s25 ultra",
+        "status symbol"
+      ],
+      "negative": [
+        "17 pro",
+        "17 pro max",
+        "best buy",
+        "extra 500",
+        "iphone 17",
+        "iphone 17 pro",
+        "oneplus 13",
+        "pro max",
+        "s25 ultra",
+        "samsung s25"
+      ]
+    },
+    "themes": [
+      {
+        "name": "camera",
+        "volume": 26,
+        "sentiment_mix": {
+          "positive": 14,
+          "neutral": 2,
+          "negative": 10
+        },
+        "insights": []
+      },
+      {
+        "name": "price",
+        "volume": 14,
+        "sentiment_mix": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 8
+        },
+        "insights": []
+      },
+      {
+        "name": "battery life",
+        "volume": 9,
+        "sentiment_mix": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 3
+        },
+        "insights": []
+      },
+      {
+        "name": "performance",
+        "volume": 6,
+        "sentiment_mix": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 1
+        },
+        "insights": []
+      },
+      {
+        "name": "display",
+        "volume": 4,
+        "sentiment_mix": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 1
+        },
+        "insights": []
+      }
+    ],
+    "trend_by_day": [
+      {
+        "date": "2025-09-09",
+        "count": 1,
+        "avg_sentiment": -0.6
+      },
+      {
+        "date": "2025-09-10",
+        "count": 12,
+        "avg_sentiment": 0.093
+      },
+      {
+        "date": "2025-09-11",
+        "count": 5,
+        "avg_sentiment": 0.239
+      },
+      {
+        "date": "2025-09-12",
+        "count": 6,
+        "avg_sentiment": 0.072
+      },
+      {
+        "date": "2025-09-13",
+        "count": 8,
+        "avg_sentiment": 0.508
+      },
+      {
+        "date": "2025-09-14",
+        "count": 3,
+        "avg_sentiment": 0.431
+      },
+      {
+        "date": "2025-09-15",
+        "count": 4,
+        "avg_sentiment": 0.558
+      },
+      {
+        "date": "2025-09-16",
+        "count": 4,
+        "avg_sentiment": -0.254
+      },
+      {
+        "date": "2025-09-17",
+        "count": 4,
+        "avg_sentiment": 0.007
+      },
+      {
+        "date": "2025-09-18",
+        "count": 8,
+        "avg_sentiment": 0.253
+      },
+      {
+        "date": "2025-09-19",
+        "count": 6,
+        "avg_sentiment": -0.244
+      },
+      {
+        "date": "2025-09-20",
+        "count": 2,
+        "avg_sentiment": -0.3
+      },
+      {
+        "date": "2025-09-21",
+        "count": 8,
+        "avg_sentiment": 0.217
+      },
+      {
+        "date": "2025-09-22",
+        "count": 4,
+        "avg_sentiment": 0.036
+      },
+      {
+        "date": "2025-09-24",
+        "count": 6,
+        "avg_sentiment": 0.269
+      },
+      {
+        "date": "2025-09-26",
+        "count": 3,
+        "avg_sentiment": 0.471
+      },
+      {
+        "date": "2025-09-27",
+        "count": 1,
+        "avg_sentiment": 0.649
+      },
+      {
+        "date": "2025-09-28",
+        "count": 6,
+        "avg_sentiment": 0.294
+      },
+      {
+        "date": "2025-09-29",
+        "count": 4,
+        "avg_sentiment": 0.224
+      },
+      {
+        "date": "2025-09-30",
+        "count": 2,
+        "avg_sentiment": 0.012
+      },
+      {
+        "date": "2025-10-02",
+        "count": 3,
+        "avg_sentiment": -0.29
+      }
+    ],
+    "actions": {
+      "fix_first": [
+        "I bought the S25Ultra 5 days ago and have no regrets and yes Ive a Macbook Pro M4 and yes I still ch...",
+        "My Unlocked S25 Ultra from BestBuy Disabled After 6 Months When I initially ordered the unlocked S25...",
+        "This is 100 samaung problem heres why, u did trade in on samsungs website if I understand correctly ..."
+      ],
+      "amplify": [
+        "S25U will be more free to customize, camera quality is good but might need some manual adjustments, ...",
+        "Google Pixel 9 XL vs Samsung S25 Hey community I need help. Its time for me to get a new phone and I...",
+        "Battery screen-on time and how well it holds up after a year or two Definitely Samsung -- they doubl..."
+      ]
+    }
+  },
+  "quotes": [
+    {
+      "sentiment": "positive",
+      "excerpt": "What the hell is going on with Samsung and Google these days? Are they allergic to improvement? Im honestly surprised, especially after Apples announcement yesterday, like do they actually want to los...",
+      "permalink": "https://reddit.com/r/Android/comments/1ndbe69/samsung_galaxy_s26_ultras_new_3x_sensor_is/ndipt6z/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Galaxy S25 Ultra or iPhone 17 Pro Max which feels like the smarter long-term buy? Im due for an upgrade and stuck between the Galaxy S25 Ultra and the upcoming iPhone 17 ProPro Max. Ive always been on...",
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nd90ge/galaxy_s25_ultra_or_iphone_17_pro_max_which_feels/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Meanwhile the new Oppo and Vivo flagships are going to have 200MP zoom lenses. Theyre so lucky Oppo and Vivo arent available more widely, they would crush Samsung on hardware.",
+      "permalink": "https://reddit.com/r/Android/comments/1ndbe69/samsung_galaxy_s26_ultras_new_3x_sensor_is/ndkl2i4/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Samsung Galaxy S26 Ultras new 3x sensor is actually degraded, with only 10MP f2.4 13.94 1.0μm. It is smaller than the current S25 Ultra IMX754. UniverseIce",
+      "permalink": "https://reddit.com/r/Android/comments/1ndbe69/samsung_galaxy_s26_ultras_new_3x_sensor_is/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Samsung continuing the Ls and falling further behind Vivo and OPPO",
+      "permalink": "https://reddit.com/r/Android/comments/1ndbe69/samsung_galaxy_s26_ultras_new_3x_sensor_is/ndhytuu/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "My Unlocked S25 Ultra from BestBuy Disabled After 6 Months When I initially ordered the unlocked S25 Ultra for pickup from Best Buy online, I ordered it with a trade in included. However, I was unable...",
+      "permalink": "https://reddit.com/r/samsung/comments/1nixsuh/my_unlocked_s25_ultra_from_bestbuy_disabled_after/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "They have other priorities.",
+      "permalink": "https://reddit.com/r/Android/comments/1ndbe69/samsung_galaxy_s26_ultras_new_3x_sensor_is/ndjs6q9/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "TechTablets - iPhone 17 Pro Vs Samsung Galaxy S25 Ultra Vs Huawei Pura 80 Ultra Camera Comparison",
+      "permalink": "https://reddit.com/r/Android/comments/1nlvhtr/techtablets_iphone_17_pro_vs_samsung_galaxy_s25/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "S25 ultra",
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfzuvh/should_i_get_a_samsung_s25_ultra_or_base_iphone_17/ne07bv5/"
+    }
+  ],
+  "items_scored": [
+    {
+      "id": "1ndbe69",
+      "type": "post",
+      "subreddit": "Android",
+      "created_utc": "2025-09-10T11:17:50+00:00",
+      "score": 257,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1ndbe69/samsung_galaxy_s26_ultras_new_3x_sensor_is/"
+    },
+    {
+      "id": "ndhytuu",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-09-10T19:05:28+00:00",
+      "score": 252,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.153,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1ndbe69/samsung_galaxy_s26_ultras_new_3x_sensor_is/ndhytuu/"
+    },
+    {
+      "id": "ndjs6q9",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-09-11T00:20:30+00:00",
+      "score": 118,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1ndbe69/samsung_galaxy_s26_ultras_new_3x_sensor_is/ndjs6q9/"
+    },
+    {
+      "id": "ndipt6z",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-09-10T21:04:28+00:00",
+      "score": 187,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.188,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1ndbe69/samsung_galaxy_s26_ultras_new_3x_sensor_is/ndipt6z/"
+    },
+    {
+      "id": "ndkl2i4",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-09-11T03:11:20+00:00",
+      "score": 37,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.462,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1ndbe69/samsung_galaxy_s26_ultras_new_3x_sensor_is/ndkl2i4/"
+    },
+    {
+      "id": "ndizape",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-09-10T21:47:40+00:00",
+      "score": 47,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.079,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1ndbe69/samsung_galaxy_s26_ultras_new_3x_sensor_is/ndizape/"
+    },
+    {
+      "id": "1nfa1ih",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-12T17:55:30+00:00",
+      "score": 22,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.337,
+      "intent": "purchase intent",
+      "themes": [
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfa1ih/iphone_17_or_s25_ultra/"
+    },
+    {
+      "id": "ndvgnmu",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-12T19:46:14+00:00",
+      "score": 8,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.459,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfa1ih/iphone_17_or_s25_ultra/ndvgnmu/"
+    },
+    {
+      "id": "nduur8w",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-12T17:59:13+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.434,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfa1ih/iphone_17_or_s25_ultra/nduur8w/"
+    },
+    {
+      "id": "nduz6vc",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-12T18:20:39+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.477,
+      "intent": "bug report",
+      "themes": [
+        "camera",
+        "display"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfa1ih/iphone_17_or_s25_ultra/nduz6vc/"
+    },
+    {
+      "id": "ndvb6j2",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-12T19:19:22+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "praise",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfa1ih/iphone_17_or_s25_ultra/ndvb6j2/"
+    },
+    {
+      "id": "ndvcta4",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-12T19:27:22+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfa1ih/iphone_17_or_s25_ultra/ndvcta4/"
+    },
+    {
+      "id": "1nd90ge",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-10T08:55:33+00:00",
+      "score": 38,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.962,
+      "intent": "comparison",
+      "themes": [
+        "camera",
+        "performance"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nd90ge/galaxy_s25_ultra_or_iphone_17_pro_max_which_feels/"
+    },
+    {
+      "id": "ndfuk3f",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-10T12:59:29+00:00",
+      "score": 10,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.8,
+      "intent": "complaint",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nd90ge/galaxy_s25_ultra_or_iphone_17_pro_max_which_feels/ndfuk3f/"
+    },
+    {
+      "id": "ndezu7s",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-10T09:12:49+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.649,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nd90ge/galaxy_s25_ultra_or_iphone_17_pro_max_which_feels/ndezu7s/"
+    },
+    {
+      "id": "ndh9uw3",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-10T17:08:49+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.982,
+      "intent": "comparison",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nd90ge/galaxy_s25_ultra_or_iphone_17_pro_max_which_feels/ndh9uw3/"
+    },
+    {
+      "id": "ndive10",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-10T21:29:24+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.314,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nd90ge/galaxy_s25_ultra_or_iphone_17_pro_max_which_feels/ndive10/"
+    },
+    {
+      "id": "ndgeim6",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-10T14:40:53+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.077,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nd90ge/galaxy_s25_ultra_or_iphone_17_pro_max_which_feels/ndgeim6/"
+    },
+    {
+      "id": "1nfzuvh",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-13T15:08:03+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.361,
+      "intent": "purchase intent",
+      "themes": [
+        "performance",
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfzuvh/should_i_get_a_samsung_s25_ultra_or_base_iphone_17/"
+    },
+    {
+      "id": "ne0b3vr",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-13T15:32:14+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.077,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfzuvh/should_i_get_a_samsung_s25_ultra_or_base_iphone_17/ne0b3vr/"
+    },
+    {
+      "id": "ne07bv5",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-13T15:13:39+00:00",
+      "score": 9,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfzuvh/should_i_get_a_samsung_s25_ultra_or_base_iphone_17/ne07bv5/"
+    },
+    {
+      "id": "ne07kge",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-13T15:14:50+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.636,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfzuvh/should_i_get_a_samsung_s25_ultra_or_base_iphone_17/ne07kge/"
+    },
+    {
+      "id": "ne0vc4o",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-13T17:12:52+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.494,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfzuvh/should_i_get_a_samsung_s25_ultra_or_base_iphone_17/ne0vc4o/"
+    },
+    {
+      "id": "ne07aow",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-13T15:13:30+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.723,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nfzuvh/should_i_get_a_samsung_s25_ultra_or_base_iphone_17/ne07aow/"
+    },
+    {
+      "id": "1nkh0om",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-18T18:57:43+00:00",
+      "score": 28,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.148,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkh0om/iphone_17_propro_max_or_samsung_s25_ultra/"
+    },
+    {
+      "id": "nexrj2q",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-18T18:59:54+00:00",
+      "score": 23,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.557,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkh0om/iphone_17_propro_max_or_samsung_s25_ultra/nexrj2q/"
+    },
+    {
+      "id": "nexwb7u",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-18T19:23:02+00:00",
+      "score": 8,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.995,
+      "intent": "bug report",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkh0om/iphone_17_propro_max_or_samsung_s25_ultra/nexwb7u/"
+    },
+    {
+      "id": "neyq7qx",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-18T21:47:37+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkh0om/iphone_17_propro_max_or_samsung_s25_ultra/neyq7qx/"
+    },
+    {
+      "id": "neyqut0",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-18T21:50:59+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.612,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkh0om/iphone_17_propro_max_or_samsung_s25_ultra/neyqut0/"
+    },
+    {
+      "id": "nexx0s0",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-18T19:26:26+00:00",
+      "score": 8,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.178,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkh0om/iphone_17_propro_max_or_samsung_s25_ultra/nexx0s0/"
+    },
+    {
+      "id": "1ntqoun",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-29T18:58:12+00:00",
+      "score": 8,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.734,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ntqoun/guys_i_need_your_help_i_cant_decide_between_the/"
+    },
+    {
+      "id": "ngvl60f",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-29T19:02:37+00:00",
+      "score": 4,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ntqoun/guys_i_need_your_help_i_cant_decide_between_the/ngvl60f/"
+    },
+    {
+      "id": "ngvobd8",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-29T19:17:57+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.761,
+      "intent": "praise",
+      "themes": [
+        "battery life"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ntqoun/guys_i_need_your_help_i_cant_decide_between_the/ngvobd8/"
+    },
+    {
+      "id": "ngw4q0f",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-29T20:37:09+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ntqoun/guys_i_need_your_help_i_cant_decide_between_the/ngw4q0f/"
+    },
+    {
+      "id": "ngx8j8t",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-30T00:11:44+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ntqoun/guys_i_need_your_help_i_cant_decide_between_the/ngx8j8t/"
+    },
+    {
+      "id": "ngzckkk",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-30T10:08:12+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.625,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ntqoun/guys_i_need_your_help_i_cant_decide_between_the/ngzckkk/"
+    },
+    {
+      "id": "1np5xcc",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-24T07:31:33+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.18,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1np5xcc/help_me_choose_iphone_17_standard_vs_galaxy_s25/"
+    },
+    {
+      "id": "nfx5mey",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-24T09:51:51+00:00",
+      "score": 15,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.511,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1np5xcc/help_me_choose_iphone_17_standard_vs_galaxy_s25/nfx5mey/"
+    },
+    {
+      "id": "nfxbyme",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-24T10:48:50+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1np5xcc/help_me_choose_iphone_17_standard_vs_galaxy_s25/nfxbyme/"
+    },
+    {
+      "id": "nfwsg8q",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-24T07:36:49+00:00",
+      "score": 5,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1np5xcc/help_me_choose_iphone_17_standard_vs_galaxy_s25/nfwsg8q/"
+    },
+    {
+      "id": "nfww1hv",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-24T08:13:36+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.926,
+      "intent": "praise",
+      "themes": [
+        "performance"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1np5xcc/help_me_choose_iphone_17_standard_vs_galaxy_s25/nfww1hv/"
+    },
+    {
+      "id": "nfxl75g",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-24T11:57:18+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1np5xcc/help_me_choose_iphone_17_standard_vs_galaxy_s25/nfxl75g/"
+    },
+    {
+      "id": "1nixsuh",
+      "type": "post",
+      "subreddit": "samsung",
+      "created_utc": "2025-09-16T23:50:58+00:00",
+      "score": 61,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.8,
+      "intent": "bug report",
+      "themes": [
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/samsung/comments/1nixsuh/my_unlocked_s25_ultra_from_bestbuy_disabled_after/"
+    },
+    {
+      "id": "nemnqkf",
+      "type": "comment",
+      "subreddit": "samsung",
+      "created_utc": "2025-09-17T01:20:15+00:00",
+      "score": 31,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.905,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsung/comments/1nixsuh/my_unlocked_s25_ultra_from_bestbuy_disabled_after/nemnqkf/"
+    },
+    {
+      "id": "nepakwp",
+      "type": "comment",
+      "subreddit": "samsung",
+      "created_utc": "2025-09-17T13:31:29+00:00",
+      "score": 6,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.8,
+      "intent": "bug report",
+      "themes": [
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/samsung/comments/1nixsuh/my_unlocked_s25_ultra_from_bestbuy_disabled_after/nepakwp/"
+    },
+    {
+      "id": "new8gn8",
+      "type": "comment",
+      "subreddit": "samsung",
+      "created_utc": "2025-09-18T14:38:53+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.531,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsung/comments/1nixsuh/my_unlocked_s25_ultra_from_bestbuy_disabled_after/new8gn8/"
+    },
+    {
+      "id": "1nw1gvh",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-10-02T11:43:23+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.59,
+      "intent": "bug report",
+      "themes": [
+        "battery life",
+        "camera",
+        "display",
+        "performance"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nw1gvh/should_i_get_the_samsung_s25_ultra_iphone_17_pro/"
+    },
+    {
+      "id": "nhcoosb",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-10-02T12:17:35+00:00",
+      "score": 5,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.66,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nw1gvh/should_i_get_the_samsung_s25_ultra_iphone_17_pro/nhcoosb/"
+    },
+    {
+      "id": "nheqj4p",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-10-02T18:29:44+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.8,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nw1gvh/should_i_get_the_samsung_s25_ultra_iphone_17_pro/nheqj4p/"
+    },
+    {
+      "id": "1nkxk4t",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-19T08:00:01+00:00",
+      "score": 5,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.8,
+      "intent": "bug report",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkxk4t/is_iphone_17_pro_max_worth_the_extra_500_over_the/"
+    },
+    {
+      "id": "nf1c7mo",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-19T08:25:38+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.134,
+      "intent": "other",
+      "themes": [
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkxk4t/is_iphone_17_pro_max_worth_the_extra_500_over_the/nf1c7mo/"
+    },
+    {
+      "id": "nf21hpl",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-19T12:01:33+00:00",
+      "score": 4,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkxk4t/is_iphone_17_pro_max_worth_the_extra_500_over_the/nf21hpl/"
+    },
+    {
+      "id": "nf1cmvq",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-19T08:30:02+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.8,
+      "intent": "complaint",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkxk4t/is_iphone_17_pro_max_worth_the_extra_500_over_the/nf1cmvq/"
+    },
+    {
+      "id": "nf3111y",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-19T15:12:05+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkxk4t/is_iphone_17_pro_max_worth_the_extra_500_over_the/nf3111y/"
+    },
+    {
+      "id": "nf3de6s",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-19T16:11:03+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nkxk4t/is_iphone_17_pro_max_worth_the_extra_500_over_the/nf3de6s/"
+    },
+    {
+      "id": "1nmpiqo",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-21T11:29:03+00:00",
+      "score": 6,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nmpiqo/i_have_a_14_pro_max_should_i_keep_it_upgrade_to/"
+    },
+    {
+      "id": "nfei12t",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-21T11:40:41+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.077,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nmpiqo/i_have_a_14_pro_max_should_i_keep_it_upgrade_to/nfei12t/"
+    },
+    {
+      "id": "nfej3ht",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-21T11:48:59+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.196,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nmpiqo/i_have_a_14_pro_max_should_i_keep_it_upgrade_to/nfej3ht/"
+    },
+    {
+      "id": "nfeh9x4",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-21T11:34:42+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nmpiqo/i_have_a_14_pro_max_should_i_keep_it_upgrade_to/nfeh9x4/"
+    },
+    {
+      "id": "1nswx1l",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-28T19:15:46+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.875,
+      "intent": "purchase intent",
+      "themes": [
+        "battery life",
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nswx1l/iphone_17_base_or_iphone_16_pro_or_samsung_s25/"
+    },
+    {
+      "id": "ngqdeto",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-28T22:41:21+00:00",
+      "score": 4,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.291,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nswx1l/iphone_17_base_or_iphone_16_pro_or_samsung_s25/ngqdeto/"
+    },
+    {
+      "id": "ngpd5x7",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-28T19:38:24+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.948,
+      "intent": "other",
+      "themes": [
+        "battery life",
+        "camera",
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nswx1l/iphone_17_base_or_iphone_16_pro_or_samsung_s25/ngpd5x7/"
+    },
+    {
+      "id": "ngpbrti",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-28T19:31:53+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nswx1l/iphone_17_base_or_iphone_16_pro_or_samsung_s25/ngpbrti/"
+    },
+    {
+      "id": "ngq2uvo",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-28T21:44:14+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.654,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nswx1l/iphone_17_base_or_iphone_16_pro_or_samsung_s25/ngq2uvo/"
+    },
+    {
+      "id": "ngqo6s7",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-28T23:43:20+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nswx1l/iphone_17_base_or_iphone_16_pro_or_samsung_s25/ngqo6s7/"
+    },
+    {
+      "id": "1ng29ju",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-13T16:44:05+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.814,
+      "intent": "comparison",
+      "themes": [
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ng29ju/samsung_s25_ultra_vs_oneplus_13_which_one_should/"
+    },
+    {
+      "id": "ne0rwr7",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-13T16:55:44+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.958,
+      "intent": "other",
+      "themes": [
+        "camera",
+        "display",
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ng29ju/samsung_s25_ultra_vs_oneplus_13_which_one_should/ne0rwr7/"
+    },
+    {
+      "id": "negz55t",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-16T04:30:15+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.601,
+      "intent": "bug report",
+      "themes": [
+        "battery life",
+        "camera",
+        "display",
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ng29ju/samsung_s25_ultra_vs_oneplus_13_which_one_should/negz55t/"
+    },
+    {
+      "id": "1nnn49f",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-22T13:54:15+00:00",
+      "score": 4,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "complaint",
+      "themes": [
+        "camera",
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nnn49f/iphone_17_vs_s25_ultra_vs_nothing_phone_3/"
+    },
+    {
+      "id": "nflm86v",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-22T13:59:03+00:00",
+      "score": 4,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "complaint",
+      "themes": [
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nnn49f/iphone_17_vs_s25_ultra_vs_nothing_phone_3/nflm86v/"
+    },
+    {
+      "id": "nflyhpb",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-22T15:00:07+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.981,
+      "intent": "praise",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nnn49f/iphone_17_vs_s25_ultra_vs_nothing_phone_3/nflyhpb/"
+    },
+    {
+      "id": "1njh9zc",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-17T16:05:48+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.079,
+      "intent": "praise",
+      "themes": [
+        "battery life",
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1njh9zc/iphone_17_iphone_16_plus_or_samsung_s25_ultra/"
+    },
+    {
+      "id": "net65lz",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-18T01:17:09+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.103,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1njh9zc/iphone_17_iphone_16_plus_or_samsung_s25_ultra/net65lz/"
+    },
+    {
+      "id": "neqlpjp",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-17T17:22:06+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1njh9zc/iphone_17_iphone_16_plus_or_samsung_s25_ultra/neqlpjp/"
+    },
+    {
+      "id": "1nmkjbh",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-21T06:21:20+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.487,
+      "intent": "other",
+      "themes": [
+        "battery life",
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nmkjbh/should_i_upgrade_to_samsung_galaxy_s25_ultra_from/"
+    },
+    {
+      "id": "nfdqqi2",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-21T07:22:21+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.939,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nmkjbh/should_i_upgrade_to_samsung_galaxy_s25_ultra_from/nfdqqi2/"
+    },
+    {
+      "id": "1ne2ex3",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-11T07:26:17+00:00",
+      "score": 5,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ne2ex3/one_plus_13_vs_samsung_s25/"
+    },
+    {
+      "id": "ndligns",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-11T07:39:22+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.91,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ne2ex3/one_plus_13_vs_samsung_s25/ndligns/"
+    },
+    {
+      "id": "ndlvzz8",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-11T09:52:31+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ne2ex3/one_plus_13_vs_samsung_s25/ndlvzz8/"
+    },
+    {
+      "id": "1nikd1r",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-16T15:17:27+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.984,
+      "intent": "praise",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nikd1r/google_pixel_9_xl_vs_samsung_s25/"
+    },
+    {
+      "id": "nejhkjv",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-16T15:34:54+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "bug report",
+      "themes": [
+        "battery life",
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nikd1r/google_pixel_9_xl_vs_samsung_s25/nejhkjv/"
+    },
+    {
+      "id": "1nlvhtr",
+      "type": "post",
+      "subreddit": "Android",
+      "created_utc": "2025-09-20T11:15:22+00:00",
+      "score": 22,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "comparison",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Android/comments/1nlvhtr/techtablets_iphone_17_pro_vs_samsung_galaxy_s25/"
+    },
+    {
+      "id": "nffkpgp",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-09-21T15:24:52+00:00",
+      "score": 23,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "other",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Android/comments/1nlvhtr/techtablets_iphone_17_pro_vs_samsung_galaxy_s25/nffkpgp/"
+    },
+    {
+      "id": "nf88vbf",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-09-20T11:20:48+00:00",
+      "score": 31,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "praise",
+      "themes": [
+        "camera",
+        "performance"
+      ],
+      "permalink": "https://reddit.com/r/Android/comments/1nlvhtr/techtablets_iphone_17_pro_vs_samsung_galaxy_s25/nf88vbf/"
+    },
+    {
+      "id": "nfdt4mp",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-09-21T07:45:34+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.637,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1nlvhtr/techtablets_iphone_17_pro_vs_samsung_galaxy_s25/nfdt4mp/"
+    },
+    {
+      "id": "nfn0l66",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-09-22T18:01:18+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.361,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1nlvhtr/techtablets_iphone_17_pro_vs_samsung_galaxy_s25/nfn0l66/"
+    },
+    {
+      "id": "1ngod8l",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-14T11:00:54+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "bug report",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ngod8l/need_some_advice_iphone_17_pro_max_vs_samsung_s25/"
+    },
+    {
+      "id": "ne5e8wq",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-14T11:26:34+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.955,
+      "intent": "other",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ngod8l/need_some_advice_iphone_17_pro_max_vs_samsung_s25/ne5e8wq/"
+    },
+    {
+      "id": "ne7dzjg",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-14T17:52:51+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.939,
+      "intent": "praise",
+      "themes": [
+        "battery life",
+        "camera",
+        "performance"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ngod8l/need_some_advice_iphone_17_pro_max_vs_samsung_s25/ne7dzjg/"
+    },
+    {
+      "id": "1nhs2b4",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-15T17:21:41+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.844,
+      "intent": "praise",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nhs2b4/how_do_i_clear_my_s25_ultra_or_iphone_17_pro_max/"
+    },
+    {
+      "id": "nedpmnu",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-15T17:31:34+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.741,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nhs2b4/how_do_i_clear_my_s25_ultra_or_iphone_17_pro_max/nedpmnu/"
+    },
+    {
+      "id": "nedpba5",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-15T17:30:05+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nhs2b4/how_do_i_clear_my_s25_ultra_or_iphone_17_pro_max/nedpba5/"
+    },
+    {
+      "id": "nee20es",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-15T18:30:58+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.648,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nhs2b4/how_do_i_clear_my_s25_ultra_or_iphone_17_pro_max/nee20es/"
+    },
+    {
+      "id": "1ncwni5",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-09T22:06:50+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ncwni5/so_i_plan_to_upgrade_my_iphone_13_ease_of_life/"
+    },
+    {
+      "id": "ndcyxaw",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-10T00:04:33+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ncwni5/so_i_plan_to_upgrade_my_iphone_13_ease_of_life/ndcyxaw/"
+    },
+    {
+      "id": "ndfwm3m",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-10T13:10:46+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1ncwni5/so_i_plan_to_upgrade_my_iphone_13_ease_of_life/ndfwm3m/"
+    },
+    {
+      "id": "1nrb1em",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-26T19:47:59+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.955,
+      "intent": "other",
+      "themes": [
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nrb1em/phone_suggestions_iphone_17_base_or_s25_ultra/"
+    },
+    {
+      "id": "ngduh22",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-26T22:15:14+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.342,
+      "intent": "other",
+      "themes": [
+        "camera",
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nrb1em/phone_suggestions_iphone_17_base_or_s25_ultra/ngduh22/"
+    },
+    {
+      "id": "nghaug7",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-27T13:55:32+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.649,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nrb1em/phone_suggestions_iphone_17_base_or_s25_ultra/nghaug7/"
+    },
+    {
+      "id": "nge0fqw",
+      "type": "comment",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-26T22:50:47+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.8,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nrb1em/phone_suggestions_iphone_17_base_or_s25_ultra/nge0fqw/"
+    }
+  ]
+}

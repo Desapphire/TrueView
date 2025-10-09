@@ -1,0 +1,206 @@
+from flask import Flask, request, jsonify
+from flask_cors import CORS
+import pickle
+import os
+from datetime import datetime
+from multiprocessing import cpu_count
+
+app = Flask(__name__)
+CORS(app)  # Enable CORS for frontend integration
+
+# Global variables
+analyzer = None
+package = None
+num_cores = cpu_count()
+
+def initialize_system():
+    """Initialize the sentiment analysis system from pickle file only"""
+    global analyzer, package
+    
+    print("[INIT] Initializing Backend API...")
+    print(f"[INFO] System has {num_cores} CPU cores available")
+    
+    # Load complete pickle package
+    try:
+        package_path = os.path.join(os.path.dirname(__file__), '..', 'core_system', 'sentiment_analyzer_complete.pkl')
+        with open(package_path, 'rb') as f:
+            package = pickle.load(f)
+        print(f"[SUCCESS] Loaded complete package v{package['version']}")
+        
+        # Set embedded lexicon in globals
+        globals()['_EMBEDDED_LEXICON'] = package.get('_EMBEDDED_LEXICON') or package.get('lexicon')
+        
+        # Execute analyzer code from package
+        exec(package['analyzer_code'], globals())
+        print("[SUCCESS] Executed analyzer code from package")
+        
+        # Create analyzer instance with multi-core
+        analyzer = ProductSentimentAnalyzer(use_multicore=True)
+        print(f"[SUCCESS] initialized analyzer with {num_cores} cores (lexicon embedded)")
+        
+    except Exception as e:
+        print(f"[ERROR] Failed to load package: {e}")
+        import traceback
+        traceback.print_exc()
+        analyzer = None
+        package = None
+    
+    print("[SERVER] Backend API ready!\n")
+
+
+@app.route('/', methods=['GET'])
+def home():
+    """API home endpoint"""
+    return jsonify({
+        "name": "Product Sentiment Analysis API",
+        "version": "1.0",
+        "description": "Analyze product sentiment from Reddit data",
+        "endpoints": {
+            "GET /": "API information",
+            "GET /health": "Health check",
+            "POST /analyze": "Analyze product sentiment from Reddit",
+            "POST /analyze-text": "Analyze sentiment of provided text",
+            "GET /package-info": "Get package information",
+            "GET /categories": "Get supported categories",
+            "GET /themes": "Get available themes by category"
+        },
+        "status": "online"
+    })
+
+
+@app.route('/health', methods=['GET'])
+def health_check():
+    """Health check endpoint"""
+    return jsonify({
+        "status": "healthy",
+        "analyzer": "loaded" if analyzer else "not_loaded",
+        "package": "loaded" if package else "not_loaded",
+        "timestamp": datetime.now().isoformat()
+    })
+
+
+@app.route('/package-info', methods=['GET'])
+def package_info():
+    """Get information about the loaded package"""
+    if not package:
+        return jsonify({"error": "Package not loaded"}), 500
+    
+    return jsonify({
+        "version": package.get('version'),
+        "created": package.get('created'),
+        "description": package.get('description'),
+        "categories": package['metadata']['categories'],
+        "features": package['config']['features'],
+        "sentiment_rules": {
+            "positive_exceptions": len(package['metadata']['sentiment_rules']['positive_exceptions']),
+            "neutral_phrases": len(package['metadata']['sentiment_rules']['neutral_phrases']),
+            "negative_triggers": len(package['metadata']['sentiment_rules']['negative_triggers']),
+            "sarcasm_patterns": len(package['metadata']['sentiment_rules']['sarcasm_patterns'])
+        }
+    })
+
+
+@app.route('/analyze-text', methods=['POST'])
+def analyze_text():
+    """Analyze sentiment of provided text"""
+    try:
+        data = request.get_json()
+        
+        if not data or 'text' not in data:
+            return jsonify({"error": "Missing 'text' field"}), 400
+        
+        text = data['text']
+        category = data.get('category', 'general')
+        
+        if not analyzer:
+            return jsonify({"error": "Analyzer not initialized"}), 500
+        
+        # Analyze sentiment
+        label, score = analyzer.get_sentiment(text, product_category=category)
+        
+        return jsonify({
+            "text": text,
+            "category": category,
+            "sentiment": {
+                "label": label,
+                "score": round(score, 3)
+            },
+            "timestamp": datetime.now().isoformat()
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/analyze', methods=['POST'])
+def analyze_product():
+    """Analyze product sentiment from Reddit data"""
+    try:
+        data = request.get_json()
+        
+        # Validate required fields
+        if not data or 'product_name' not in data:
+            return jsonify({"error": "Missing 'product_name' field"}), 400
+        
+        product_name = data['product_name']
+        time_window = data.get('time_window', 30)
+        subreddits = data.get('subreddits', ['all'])
+        min_score = data.get('min_score', 2)
+        max_items = data.get('max_items', 50)
+        exclude_terms = data.get('exclude_terms', [])
+        key_themes = data.get('key_themes', [])
+        
+        if not analyzer:
+            return jsonify({"error": "Analyzer not initialized"}), 500
+        
+        print(f"\n[DATA] API Request: Analyzing '{product_name}'...")
+        
+        # Run analysis with multi-core processing
+        result, narrative = analyzer.analyze_product(
+            product_name=product_name,
+            time_window=time_window,
+            subreddits=subreddits,
+            min_score=min_score,
+            max_items=max_items,
+            exclude_terms=exclude_terms,
+            key_themes=key_themes
+        )
+        
+        if not result:
+            return jsonify({"error": "No data collected from Reddit"}), 404
+        
+        # Save results
+        os.makedirs("results", exist_ok=True)
+        timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
+        product_slug = product_name.replace(' ', '_').replace('/', '_')
+        
+        import json
+        json_file = f"results/api_analysis_{product_slug}_{timestamp}.json"
+        with open(json_file, 'w', encoding='utf-8') as f:
+            json.dump(result, f, indent=2, ensure_ascii=False)
+        
+        print(f"[SUCCESS] Analysis complete. Results saved to {json_file}")
+        
+        # Return results
+        return jsonify({
+            "success": True,
+            "product": product_name,
+            "analysis": result,
+            "narrative": narrative,
+            "saved_to": json_file,
+            "timestamp": datetime.now().isoformat()
+        })
+        
+    except Exception as e:
+        print(f"[ERROR] {e}")
+        return jsonify({"error": str(e)}), 500
+
+
+@app.errorhandler(404)
+def not_found(error):
+    return jsonify({"error": "Endpoint not found"}), 404
+
+
+@app.errorhandler(500)
+def internal_error(error):
+    return jsonify({"error": "Internal server error"}), 500

@@ -58,12 +58,12 @@ def analyze_product_quick(product_name, subreddits=None, max_items=50, time_wind
         key_themes = ['quality', 'price', 'performance', 'reliability', 'design']
     
     print("="*70)
-    print(f"🎯 ANALYZING: {product_name}")
+    print(f"[TARGET] ANALYZING: {product_name}")
     print("="*70)
-    print(f"📍 Subreddits: {', '.join(subreddits)}")
-    print(f"📊 Max items: {max_items}")
-    print(f"📅 Time window: {time_window} days")
-    print(f"🏷️  Key themes: {', '.join(key_themes[:5])}...")
+    print(f"[LOCATION] Subreddits: {', '.join(subreddits)}")
+    print(f"[DATA] Max items: {max_items}")
+    print(f"[DATE] Time window: {time_window} days")
+    print(f"[THEME]  Key themes: {', '.join(key_themes[:5])}...")
     print("="*70 + "\n")
     
     # Initialize analyzer
@@ -82,7 +82,7 @@ def analyze_product_quick(product_name, subreddits=None, max_items=50, time_wind
         )
         
         if not result:
-            print("❌ Analysis failed - no data collected")
+            print("[ERROR] Analysis failed - no data collected")
             return
         
         # Save results
@@ -100,40 +100,40 @@ def analyze_product_quick(product_name, subreddits=None, max_items=50, time_wind
         
         # Print summary
         print("\n" + "="*70)
-        print("📊 ANALYSIS COMPLETE")
+        print("[DATA] ANALYSIS COMPLETE")
         print("="*70)
         
         summary = result['summary']
         dist = summary['overall_sentiment_distribution']
         total = sum(dist.values())
         
-        print(f"\n✅ Analyzed {result['meta']['sample_size']} items")
-        print(f"\n💭 Sentiment:")
+        print(f"\n[SUCCESS] Analyzed {result['meta']['sample_size']} items")
+        print(f"\n[SENTIMENT] Sentiment:")
         print(f"   Positive: {dist['positive']} ({dist['positive']/total*100:.1f}%)")
         print(f"   Neutral:  {dist['neutral']} ({dist['neutral']/total*100:.1f}%)")
         print(f"   Negative: {dist['negative']} ({dist['negative']/total*100:.1f}%)")
         print(f"   Avg Score: {summary['avg_sentiment_score']:.3f}")
         
         if summary['themes']:
-            print(f"\n🏷️  Top Themes:")
+            print(f"\n[THEME]  Top Themes:")
             for theme in summary['themes'][:5]:
                 print(f"   • {theme['name']}: {theme['volume']} mentions")
         
-        print(f"\n📁 Results saved:")
+        print(f"\n Results saved:")
         print(f"   • {json_file}")
         print(f"   • {txt_file}")
         
         print("\n" + "="*70)
-        print("📝 EXECUTIVE NARRATIVE")
+        print("[SUMMARY] EXECUTIVE NARRATIVE")
         print("="*70)
         print(narrative)
         print("="*70 + "\n")
         
     except KeyboardInterrupt:
-        print("\n\n⚠️ Analysis interrupted by user (Ctrl+C)")
+        print("\n\n[WARNING] Analysis interrupted by user (Ctrl+C)")
         print("Partial results may be incomplete.\n")
     except Exception as e:
-        print(f"\n❌ Error during analysis: {e}")
+        print(f"\n[ERROR] Error during analysis: {e}")
 
 
 def main():
@@ -153,7 +153,7 @@ def main():
         print("  Product Name  : Name of product to analyze (required)")
         print("  max_items     : Max posts to collect (default: 50)")
         print("  time_window   : Days to look back (default: 30)")
-        print("\n💡 Subreddits and themes are auto-detected based on product type!")
+        print("\n[TIP] Subreddits and themes are auto-detected based on product type!")
         print("="*70 + "\n")
         sys.exit(1)
     

@@ -1,14 +1,11 @@
-# Reddit Sentiment Analysis
+# Product Sentiment Analysis System
 
 ## Project Overview
 
-This project implements a comprehensive sentiment analysis system for social media data collection and processing. The system is designed to extract textual data from Reddit using the PRAW (Python Reddit API Wrapper) and prepare it for sentiment analysis workflows.
+This project implements a comprehensive sentiment analysis system for product data collection and processing. The system is designed to extract textual data from Reddit using the PRAW (Python Reddit API Wrapper) and prepare it for sentiment analysis workflows.
 
-### Current Implementation
+## Organized Folder Structure
 
-- **Data Collection**: Automated extraction of Reddit posts using the PRAW API
-- **Data Storage**: Structured data persistence in Excel format for downstream processing
-- **Modular Architecture**: Extensible framework for future sentiment analysis implementations
 
 ## Prerequisites
 

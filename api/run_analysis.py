@@ -15,11 +15,11 @@ def load_config(config_file="config.json"):
         with open(config_file, 'r') as f:
             return json.load(f)
     except FileNotFoundError:
-        print(f"❌ Config file '{config_file}' not found.")
-        print("💡 Create a config.json file based on config_template.json")
+        print(f"[ERROR] Config file '{config_file}' not found.")
+        print("[TIP] Create a config.json file based on config_template.json")
         sys.exit(1)
     except json.JSONDecodeError as e:
-        print(f"❌ Invalid JSON in config file: {e}")
+        print(f"[ERROR] Invalid JSON in config file: {e}")
         sys.exit(1)
 
 
@@ -50,27 +50,27 @@ def print_summary(result):
     print(f"ANALYSIS SUMMARY: {meta['product']}")
     print(f"{'='*70}")
     
-    print(f"\n📊 Sample: {meta['sample_size']} items from {', '.join(meta['subreddits'][:3])}")
+    print(f"\n[DATA] Sample: {meta['sample_size']} items from {', '.join(meta['subreddits'][:3])}")
     
     dist = summary['overall_sentiment_distribution']
     total = sum(dist.values())
     
-    print(f"\n💭 Sentiment Distribution:")
-    print(f"   ✅ Positive: {dist['positive']} ({dist['positive']/total*100:.1f}%)")
-    print(f"   ⚪ Neutral:  {dist['neutral']} ({dist['neutral']/total*100:.1f}%)")
-    print(f"   ❌ Negative: {dist['negative']} ({dist['negative']/total*100:.1f}%)")
-    print(f"   📈 Avg Score: {summary['avg_sentiment_score']:.3f}")
+    print(f"\n[SENTIMENT] Sentiment Distribution:")
+    print(f"   [SUCCESS] Positive: {dist['positive']} ({dist['positive']/total*100:.1f}%)")
+    print(f"    Neutral:  {dist['neutral']} ({dist['neutral']/total*100:.1f}%)")
+    print(f"   [ERROR] Negative: {dist['negative']} ({dist['negative']/total*100:.1f}%)")
+    print(f"   [METRIC] Avg Score: {summary['avg_sentiment_score']:.3f}")
     
     if summary['themes']:
-        print(f"\n🏷️  Top Themes:")
+        print(f"\n[THEME]  Top Themes:")
         for theme in summary['themes'][:5]:
             print(f"   • {theme['name']}: {theme['volume']} mentions")
     
-    print(f"\n🔧 Top Issues to Fix:")
+    print(f"\n[FIX] Top Issues to Fix:")
     for i, issue in enumerate(summary['actions']['fix_first'][:3], 1):
         print(f"   {i}. {issue[:80]}...")
     
-    print(f"\n✨ Top Strengths to Amplify:")
+    print(f"\n[FEATURE] Top Strengths to Amplify:")
     for i, strength in enumerate(summary['actions']['amplify'][:3], 1):
         print(f"   {i}. {strength[:80]}...")
     
@@ -86,7 +86,7 @@ def main():
     
     # Load configuration
     config_file = sys.argv[1] if len(sys.argv) > 1 else "config.json"
-    print(f"📋 Loading configuration from: {config_file}")
+    print(f"[LIST] Loading configuration from: {config_file}")
     config = load_config(config_file)
     
     # Initialize analyzer
@@ -94,7 +94,7 @@ def main():
     
     # Run analysis
     print(f"\n{'='*70}")
-    print(f"🎯 Analyzing: {config['PRODUCT_NAME']}")
+    print(f"[TARGET] Analyzing: {config['PRODUCT_NAME']}")
     print(f"{'='*70}\n")
     
     result, narrative = analyzer.analyze_product(
@@ -108,7 +108,7 @@ def main():
     )
     
     if not result:
-        print("❌ Analysis failed - no data collected")
+        print("[ERROR] Analysis failed - no data collected")
         sys.exit(1)
     
     # Save results
@@ -118,15 +118,15 @@ def main():
     print_summary(result)
     
     # Print narrative
-    print("📝 EXECUTIVE NARRATIVE:")
+    print("[SUMMARY] EXECUTIVE NARRATIVE:")
     print("-" * 70)
     print(narrative)
     print("-" * 70)
     
-    print(f"\n✅ Results saved:")
-    print(f"   📄 JSON: {json_file}")
-    print(f"   📄 Text: {txt_file}")
-    print(f"\n🎉 Analysis complete!\n")
+    print(f"\n[SUCCESS] Results saved:")
+    print(f"   [FILE] JSON: {json_file}")
+    print(f"   [FILE] Text: {txt_file}")
+    print(f"\n[COMPLETE] Analysis complete!\n")
 
 
 if __name__ == '__main__':

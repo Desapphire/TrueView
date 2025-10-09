@@ -4,6 +4,8 @@ import re
 import json
 from datetime import datetime, timezone, timedelta
 from collections import Counter, defaultdict
+from multiprocessing import Pool, cpu_count
+from functools import partial
 import nltk
 from nltk.sentiment.vader import SentimentIntensityAnalyzer
 from nltk.corpus import stopwords
@@ -27,9 +29,15 @@ class ProductSentimentAnalyzer:
     - Analytical, objective tone with no hallucination
     """
     
-    def __init__(self):
+    def __init__(self, use_multicore=True):
         """Initialize the sentiment analyzer with domain-specific rules"""
-        print("🚀 Initializing Product Sentiment Analyzer...")
+        print("[INIT] Initializing Product Sentiment Analyzer...")
+        
+        # Multi-core processing setup
+        self.use_multicore = use_multicore
+        self.num_cores = cpu_count() if use_multicore else 1
+        if use_multicore:
+            print(f"[INFO] Using {self.num_cores} CPU cores for parallel processing")
         
         # Download NLTK resources
         nltk.download('vader_lexicon', quiet=True)
@@ -51,22 +59,22 @@ class ProductSentimentAnalyzer:
         try:
             self.ml_model = joblib.load("models/sentiment_model.pkl")
             self.vectorizer = joblib.load("models/tfidf_vectorizer.pkl")
-            print("✅ Loaded ML model")
+            print("[SUCCESS] Loaded ML model")
         except:
-            print("⚠️ ML model not found, using VADER only")
+            print("[WARNING] ML model not found, using VADER only")
     
     def _load_sentiment_lexicon(self):
         """Load the universal sentiment keyword library"""
         try:
             with open('sentiment_lexicon.json', 'r', encoding='utf-8') as f:
                 lexicon = json.load(f)
-            print("✅ Loaded sentiment lexicon")
+            print("[SUCCESS] Loaded sentiment lexicon")
             return lexicon
         except FileNotFoundError:
-            print("⚠️ sentiment_lexicon.json not found, using basic rules only")
+            print("[WARNING] sentiment_lexicon.json not found, using basic rules only")
             return None
         except Exception as e:
-            print(f"⚠️ Error loading lexicon: {e}")
+            print(f"[WARNING] Error loading lexicon: {e}")
             return None
     
     def clean_text(self, text):
@@ -284,7 +292,7 @@ class ProductSentimentAnalyzer:
     def collect_reddit_data(self, product_name, time_window_days, subreddits, 
                            min_score, max_items, exclude_terms):
         """Collect Reddit posts and comments about a product"""
-        print(f"📡 Collecting Reddit data for '{product_name}'...")
+        print(f"[FETCH] Collecting Reddit data for '{product_name}'...")
         
         # Reddit API credentials
         CLIENT_ID = "BKwMXsx7lQtO_TWWT8IToA"
@@ -369,9 +377,9 @@ class ProductSentimentAnalyzer:
                     break
         
         except Exception as e:
-            print(f"❌ Error collecting data: {e}")
+            print(f"[ERROR] Error collecting data: {e}")
         
-        print(f"✅ Collected {len(items)} items")
+        print(f"[SUCCESS] Collected {len(items)} items")
         return items
     
     def deduplicate_items(self, items):
@@ -415,11 +423,9 @@ class ProductSentimentAnalyzer:
         
         return unique_items
     
-    def analyze_items(self, items, key_themes):
-        """Analyze sentiment, intent, and themes for each item"""
-        print("🔍 Analyzing items...")
-        
-        analyzed_items = []
+    def _analyze_item_batch(self, items, key_themes):
+        """Analyze a batch of items (used for parallel processing)"""
+        analyzed = []
         
         for item in items:
             # Combine title and text
@@ -440,7 +446,7 @@ class ProductSentimentAnalyzer:
             # Extract themes
             themes = self.extract_themes(clean_text, key_themes)
             
-            analyzed_items.append({
+            analyzed.append({
                 "id": item['id'],
                 "type": item['type'],
                 "subreddit": item['subreddit'],
@@ -454,7 +460,35 @@ class ProductSentimentAnalyzer:
                 "permalink": item['permalink']
             })
         
-        return analyzed_items
+        return analyzed
+    
+    def analyze_items(self, items, key_themes):
+        """Analyze sentiment, intent, and themes for each item (with optional multi-core)"""
+        if self.use_multicore and len(items) > 10:
+            print(f"[PROCESSING] Analyzing {len(items)} items using {self.num_cores} cores...")
+            
+            # Split items into chunks for parallel processing
+            chunk_size = max(1, len(items) // self.num_cores)
+            item_chunks = [items[i:i + chunk_size] for i in range(0, len(items), chunk_size)]
+            
+            # Create partial function with fixed parameters
+            analyze_func = partial(self._analyze_item_batch, key_themes=key_themes)
+            
+            # Process in parallel
+            with Pool(processes=self.num_cores) as pool:
+                results = pool.map(analyze_func, item_chunks)
+            
+            # Flatten results
+            analyzed_items = []
+            for result_batch in results:
+                analyzed_items.extend(result_batch)
+            
+            print(f"[SUCCESS] Analyzed {len(analyzed_items)} items")
+            return analyzed_items
+        else:
+            # Single-core processing
+            print("[SEARCH] Analyzing items...")
+            return self._analyze_item_batch(items, key_themes)
     
     def extract_key_phrases(self, items, sentiment_label, top_n=10):
         """Extract top n-grams for a sentiment"""
@@ -477,10 +511,10 @@ class ProductSentimentAnalyzer:
     
     def aggregate_metrics(self, items, product_name, time_window, subreddits, key_themes):
         """Generate aggregate metrics and insights"""
-        print("📊 Generating metrics...")
+        print("[DATA] Generating metrics...")
         
         if len(items) < 30:
-            print("⚠️ WARNING: Low sample size (<30 items). Results may have low confidence.")
+            print("[WARNING] WARNING: Low sample size (<30 items). Results may have low confidence.")
         
         # Overall sentiment distribution
         sentiment_dist = Counter([item['sentiment_label'] for item in items])
@@ -628,7 +662,7 @@ Key strengths to amplify: {', '.join([a.split('...')[0][:50] for a in summary['a
 
 {f"Most discussed themes: {', '.join([t['name'] for t in summary['themes'][:3]])}." if summary['themes'] else ""}
 
-{"⚠️ Note: Sample size is small (<30 items), confidence is limited." if meta['sample_size'] < 30 else ""}
+{"[WARNING] Note: Sample size is small (<30 items), confidence is limited." if meta['sample_size'] < 30 else ""}
 """
         return narrative.strip()
     
@@ -649,18 +683,18 @@ Key strengths to amplify: {', '.join([a.split('...')[0][:50] for a in summary['a
         )
         
         if not items:
-            print("❌ No items collected")
+            print("[ERROR] No items collected")
             return None
         
         # Deduplicate
         items = self.deduplicate_items(items)
-        print(f"✅ {len(items)} unique items after deduplication")
+        print(f"[SUCCESS] {len(items)} unique items after deduplication")
         
         # Analyze
         analyzed_items = self.analyze_items(items, key_themes)
         
         if not analyzed_items:
-            print("❌ No items to analyze")
+            print("[ERROR] No items to analyze")
             return None
         
         # Generate metrics
@@ -707,7 +741,7 @@ def main():
         with open(output_file, 'w', encoding='utf-8') as f:
             json.dump(result, f, indent=2, ensure_ascii=False)
         
-        print(f"\n✅ Results saved to: {output_file}")
+        print(f"\n[SUCCESS] Results saved to: {output_file}")
         
         # Print narrative
         print(f"\n{'='*60}")
