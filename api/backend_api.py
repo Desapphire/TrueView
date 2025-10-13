@@ -28,21 +28,19 @@ def initialize_system():
         print(f"[SUCCESS] Loaded complete package v{package['version']}")
         
         # Set embedded lexicon in globals
-        globals()['_EMBEDDED_LEXICON'] = package.get('_EMBEDDED_LEXICON') or package.get('lexicon')
         
         # Execute analyzer code from package
         exec(package['analyzer_code'], globals())
         print("[SUCCESS] Executed analyzer code from package")
         
-        # Create analyzer instance with multi-core
-        analyzer = ProductSentimentAnalyzer(use_multicore=True)
-        print(f"[SUCCESS] initialized analyzer with {num_cores} cores (lexicon embedded)")
+        # Create analyzer instance WITHOUT multi-core (Windows multiprocessing issue with exec)
+        analyzer = ProductSentimentAnalyzer(use_multicore=False)
+        print(f"[SUCCESS] initialized analyzer (single-core mode for compatibility)")
         
     except Exception as e:
         print(f"[ERROR] Failed to load package: {e}")
         import traceback
         traceback.print_exc()
-        analyzer = None
         package = None
     
     print("[SERVER] Backend API ready!\n")
@@ -156,7 +154,7 @@ def analyze_product():
         print(f"\n[DATA] API Request: Analyzing '{product_name}'...")
         
         # Run analysis with multi-core processing
-        result, narrative = analyzer.analyze_product(
+        analysis_result = analyzer.analyze_product(
             product_name=product_name,
             time_window=time_window,
             subreddits=subreddits,
@@ -165,6 +163,12 @@ def analyze_product():
             exclude_terms=exclude_terms,
             key_themes=key_themes
         )
+        
+        # Handle None return (no data collected)
+        if analysis_result is None:
+            return jsonify({"error": "No data collected from Reddit"}), 404
+        
+        result, narrative = analysis_result
         
         if not result:
             return jsonify({"error": "No data collected from Reddit"}), 404
@@ -193,6 +197,99 @@ def analyze_product():
         
     except Exception as e:
         print(f"[ERROR] {e}")
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/results', methods=['GET'])
+def list_results():
+    """List all saved analysis results"""
+    try:
+        results_dir = os.path.join(os.path.dirname(__file__), 'results')
+        
+        if not os.path.exists(results_dir):
+            return jsonify({"results": []}), 200
+        
+        files = []
+        for filename in os.listdir(results_dir):
+            if filename.endswith('.json'):
+                filepath = os.path.join(results_dir, filename)
+                stat = os.stat(filepath)
+                files.append({
+                    "filename": filename,
+                    "size": stat.st_size,
+                    "modified": datetime.fromtimestamp(stat.st_mtime).isoformat(),
+                    "url": f"/results/{filename}"
+                })
+        
+        # Sort by modified time (newest first)
+        files.sort(key=lambda x: x['modified'], reverse=True)
+        
+        return jsonify({
+            "count": len(files),
+            "results": files
+        }), 200
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/results/<filename>', methods=['GET'])
+def get_result(filename):
+    """Get a specific analysis result by filename"""
+    try:
+        import json
+        
+        results_dir = os.path.join(os.path.dirname(__file__), 'results')
+        filepath = os.path.join(results_dir, filename)
+        
+        if not os.path.exists(filepath):
+            return jsonify({"error": "File not found"}), 404
+        
+        with open(filepath, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+        
+        # Add success flag if not present
+        if 'success' not in data:
+            data['success'] = True
+        
+        return jsonify(data), 200
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/results/latest', methods=['GET'])
+def get_latest_result():
+    """Get the most recent analysis result"""
+    try:
+        import json
+        
+        results_dir = os.path.join(os.path.dirname(__file__), 'results')
+        
+        if not os.path.exists(results_dir):
+            return jsonify({"error": "No results found"}), 404
+        
+        # Get all JSON files
+        files = [f for f in os.listdir(results_dir) if f.endswith('.json')]
+        
+        if not files:
+            return jsonify({"error": "No results found"}), 404
+        
+        # Get the most recent file
+        latest_file = max(files, key=lambda f: os.path.getmtime(os.path.join(results_dir, f)))
+        filepath = os.path.join(results_dir, latest_file)
+        
+        with open(filepath, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+        
+        # Add success flag and filename
+        if 'success' not in data:
+            data['success'] = True
+        data['filename'] = latest_file
+        
+        return jsonify(data), 200
+        
+    except Exception as e:
         return jsonify({"error": str(e)}), 500
 
 

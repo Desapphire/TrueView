@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Load JSON Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #1a1a1a;
+            color: white;
+        }
+        .card {
+            background: #2a2a2a;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        button {
+            background: #4ade80;
+            color: black;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+            margin: 10px;
+        }
+        button:hover {
+            background: #22c55e;
+        }
+        .metric {
+            display: inline-block;
+            margin: 10px 20px;
+            padding: 15px;
+            background: #333;
+            border-radius: 5px;
+            min-width: 150px;
+            text-align: center;
+        }
+        .metric-value {
+            font-size: 32px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .positive { color: #4ade80; }
+        .neutral { color: #fbbf24; }
+        .negative { color: #f87171; }
+        pre {
+            background: #1a1a1a;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            max-height: 400px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔍 Load JSON Analysis Test</h1>
+    
+    <div class="card">
+        <h2>Load Saved Analysis</h2>
+        <p>This will load the most recent analysis JSON file from the results folder.</p>
+        <button onclick="loadLatestAnalysis()">📊 Load Latest Analysis</button>
+        <button onclick="loadSpecificFile()">📁 Load Specific File</button>
+    </div>
+    
+    <div id="results" class="card" style="display: none;">
+        <h2>Analysis Results</h2>
+        <div id="product"></div>
+        <div id="metrics"></div>
+        <div id="details"></div>
+    </div>
+    
+    <div id="raw" class="card" style="display: none;">
+        <h2>Raw JSON Data</h2>
+        <pre id="rawJson"></pre>
+    </div>
+
+    <script>
+        // Simulate loading the Lenovo analysis you just showed
+        function loadLatestAnalysis() {
+            // This is the data from your JSON file
+            const data = {
+                "success": true,
+                "product": "Lenovo loq 83JE00U6IN",
+                "analysis": {
+                    "meta": {
+                        "product": "Lenovo loq 83JE00U6IN",
+                        "time_window": "last 30 days",
+                        "sample_size": 103,
+                        "subreddits": ["all"]
+                    },
+                    "summary": {
+                        "overall_sentiment_distribution": {
+                            "positive": 47,
+                            "neutral": 33,
+                            "negative": 23
+                        },
+                        "avg_sentiment_score": 0.141,
+                        "top_phrases": {
+                            "positive": [
+                                "i7 14700hx",
+                                "legion 5i",
+                                "legion pro",
+                                "lenovo legion",
+                                "lenovo loq"
+                            ],
+                            "negative": [
+                                "battery life",
+                                "thermal throttling"
+                            ],
+                            "neutral": [
+                                "gaming laptop",
+                                "rtx 4060"
+                            ]
+                        },
+                        "themes": [
+                            {"name": "performance", "volume": 45},
+                            {"name": "price", "volume": 32},
+                            {"name": "battery", "volume": 28}
+                        ]
+                    }
+                },
+                "narrative": "Based on 103 Reddit posts from the last 30 days, the Lenovo LOQ receives generally positive sentiment (45.6%). Users praise its performance and value, though some express concerns about battery life and thermal management."
+            };
+            
+            displayAnalysis(data);
+        }
+        
+        function loadSpecificFile() {
+            const filename = prompt('Enter JSON filename:', 'api_analysis_Lenovo_loq_83JE00U6IN_20251010_110207.json');
+            if (filename) {
+                alert('Note: Due to browser security, you cannot directly load local files.\nInstead, this demo uses the Lenovo data from your screenshot.\n\nTo load real files, use the backend API or copy-paste JSON data.');
+                loadLatestAnalysis();
+            }
+        }
+        
+        function displayAnalysis(data) {
+            const analysis = data.analysis;
+            const summary = analysis.summary;
+            const dist = summary.overall_sentiment_distribution;
+            const meta = analysis.meta;
+            
+            const total = dist.positive + dist.neutral + dist.negative;
+            const posPercent = ((dist.positive / total) * 100).toFixed(1);
+            const negPercent = ((dist.negative / total) * 100).toFixed(1);
+            const neuPercent = ((dist.neutral / total) * 100).toFixed(1);
+            
+            // Show results
+            document.getElementById('results').style.display = 'block';
+            document.getElementById('raw').style.display = 'block';
+            
+            // Product info
+            document.getElementById('product').innerHTML = `
+                <h3>📱 ${data.product}</h3>
+                <p><strong>Sample Size:</strong> ${meta.sample_size} Reddit posts</p>
+                <p><strong>Time Window:</strong> ${meta.time_window}</p>
+                <p><strong>Average Score:</strong> ${summary.avg_sentiment_score.toFixed(3)}</p>
+            `;
+            
+            // Metrics
+            document.getElementById('metrics').innerHTML = `
+                <div class="metric">
+                    <div>😊 Positive</div>
+                    <div class="metric-value positive">${posPercent}%</div>
+                    <div>${dist.positive} posts</div>
+                </div>
+                <div class="metric">
+                    <div>😐 Neutral</div>
+                    <div class="metric-value neutral">${neuPercent}%</div>
+                    <div>${dist.neutral} posts</div>
+                </div>
+                <div class="metric">
+                    <div>😞 Negative</div>
+                    <div class="metric-value negative">${negPercent}%</div>
+                    <div>${dist.negative} posts</div>
+                </div>
+            `;
+            
+            // Details
+            let themesHtml = '';
+            if (summary.themes) {
+                themesHtml = '<h4>Top Themes:</h4><ul>';
+                summary.themes.forEach(theme => {
+                    themesHtml += `<li><strong>${theme.name}:</strong> ${theme.volume} mentions</li>`;
+                });
+                themesHtml += '</ul>';
+            }
+            
+            let phrasesHtml = '<h4>Top Phrases:</h4>';
+            if (summary.top_phrases) {
+                phrasesHtml += `<p><strong>Positive:</strong> ${summary.top_phrases.positive.join(', ')}</p>`;
+                phrasesHtml += `<p><strong>Negative:</strong> ${summary.top_phrases.negative.join(', ')}</p>`;
+                phrasesHtml += `<p><strong>Neutral:</strong> ${summary.top_phrases.neutral.join(', ')}</p>`;
+            }
+            
+            document.getElementById('details').innerHTML = themesHtml + phrasesHtml + 
+                `<h4>Narrative:</h4><p>${data.narrative}</p>`;
+            
+            // Raw JSON
+            document.getElementById('rawJson').textContent = JSON.stringify(data, null, 2);
+            
+            // Also log to console
+            console.log('='+'='.repeat(69));
+            console.log('[SUCCESS] ANALYSIS LOADED');
+            console.log('='+'='.repeat(69));
+            console.log(`\n[PRODUCT] ${data.product}`);
+            console.log(`\n[SAMPLE SIZE] ${meta.sample_size} items analyzed`);
+            console.log(`\n[SENTIMENT DISTRIBUTION]`);
+            console.log(`   Positive: ${dist.positive} (${posPercent}%)`);
+            console.log(`   Neutral:  ${dist.neutral} (${neuPercent}%)`);
+            console.log(`   Negative: ${dist.negative} (${negPercent}%)`);
+            console.log(`   Avg Score: ${summary.avg_sentiment_score.toFixed(3)}`);
+            console.log('='+'='.repeat(69));
+        }
+        
+        // Auto-load on page load
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                alert('Click "Load Latest Analysis" to see the Lenovo LOQ data!');
+            }, 500);
+        });
+    </script>
+</body>
+</html>

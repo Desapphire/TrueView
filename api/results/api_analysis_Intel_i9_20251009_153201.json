@@ -1,0 +1,1405 @@
+{
+  "meta": {
+    "product": "Intel i9",
+    "time_window": "last 30 days",
+    "sample_size": 100,
+    "subreddits": [
+      "all"
+    ]
+  },
+  "summary": {
+    "overall_sentiment_distribution": {
+      "positive": 52,
+      "neutral": 25,
+      "negative": 23
+    },
+    "avg_sentiment_score": 0.176,
+    "top_phrases": {
+      "positive": [
+        "asus rog",
+        "core i9",
+        "geforce rtx",
+        "inch ips",
+        "inch ips screen",
+        "intel core",
+        "intel core i9",
+        "intel i9",
+        "ips screen",
+        "turing turzx"
+      ],
+      "neutral": [
+        "gaming b760",
+        "gaming b760 plus",
+        "i9 12900ks",
+        "intel core",
+        "intel core i9",
+        "intel i9",
+        "m5 mbp",
+        "mbp november",
+        "tuf gaming",
+        "tuf gaming b760"
+      ],
+      "negative": [
+        "core i9",
+        "core i9 14900k",
+        "helios neo",
+        "i9 14900k",
+        "intel core",
+        "intel core i9",
+        "samsung ssd",
+        "tanto para",
+        "threaded workflows",
+        "translation lookaside"
+      ]
+    },
+    "themes": [],
+    "trend_by_day": [
+      {
+        "date": "2025-09-12",
+        "count": 8,
+        "avg_sentiment": 0.415
+      },
+      {
+        "date": "2025-09-13",
+        "count": 6,
+        "avg_sentiment": 0.328
+      },
+      {
+        "date": "2025-09-15",
+        "count": 3,
+        "avg_sentiment": 0.197
+      },
+      {
+        "date": "2025-09-17",
+        "count": 3,
+        "avg_sentiment": -0.306
+      },
+      {
+        "date": "2025-09-19",
+        "count": 7,
+        "avg_sentiment": -0.228
+      },
+      {
+        "date": "2025-09-21",
+        "count": 1,
+        "avg_sentiment": 0.525
+      },
+      {
+        "date": "2025-09-22",
+        "count": 2,
+        "avg_sentiment": 0.159
+      },
+      {
+        "date": "2025-09-23",
+        "count": 6,
+        "avg_sentiment": 0.297
+      },
+      {
+        "date": "2025-09-24",
+        "count": 8,
+        "avg_sentiment": -0.022
+      },
+      {
+        "date": "2025-09-25",
+        "count": 1,
+        "avg_sentiment": 0.19
+      },
+      {
+        "date": "2025-09-27",
+        "count": 5,
+        "avg_sentiment": 0.485
+      },
+      {
+        "date": "2025-09-29",
+        "count": 3,
+        "avg_sentiment": 0.808
+      },
+      {
+        "date": "2025-10-01",
+        "count": 6,
+        "avg_sentiment": -0.004
+      },
+      {
+        "date": "2025-10-02",
+        "count": 1,
+        "avg_sentiment": 0.402
+      },
+      {
+        "date": "2025-10-03",
+        "count": 13,
+        "avg_sentiment": 0.194
+      },
+      {
+        "date": "2025-10-06",
+        "count": 12,
+        "avg_sentiment": 0.347
+      },
+      {
+        "date": "2025-10-07",
+        "count": 15,
+        "avg_sentiment": 0.171
+      }
+    ],
+    "actions": {
+      "fix_first": [
+        "Hackintosh Asus Prime Z790-A WiFi, Intel Core i9 14900K, AMD Radeon RX 6650 XT macOS Sequoia Desta v...",
+        "Buying shit because you like the brand is moron tier shit....",
+        "I would say either scam or stolen property from an ex partner. Even looking at sold listings for tho..."
+      ],
+      "amplify": [
+        "DBZ Build V 1.0 Unfinished CPU - Intel Core i9-9900K 4.80 GHz AIO - Thermalright Wonder Vision 360 W...",
+        "USA-CAH Intel i9-14900KF, Asus ROG Maximus Z790 Dark Hero, Teamgroup T-force 48gb 2x24gb 7600Mhz CL3...",
+        "I upgraded to the AMD Ryzen 7 9800X3D from the Intel Core i9-14900K, and it was the best upgrade I e..."
+      ]
+    }
+  },
+  "quotes": [
+    {
+      "sentiment": "positive",
+      "excerpt": "From Excel Spreadsheet to Racing!! Finally Finished My First Sim Rig!! After months of research, purchasing, and assembly my first sim rig is finally complete! This was inspired at the end of 2024 whe...",
+      "permalink": "https://reddit.com/r/simracing/comments/1ng63hj/from_excel_spreadsheet_to_racing_finally_finished/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Your desk, your ritual... PC Hardware Processor Intel Core i9-10900K Motherboard Asus ROG Strix Z490-I Gaming RAM G.Skill Trident Z RGB 3600MHz - 64GB Storage WD Black SN750 2TB x 2 GPU NVIDIA RTX 408...",
+      "permalink": "https://reddit.com/r/Workspaces/comments/1nrtt57/your_desk_your_ritual/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Id meet them at a police station and bring a screwdriver to open it up, and a screenmouse to test it with. Thats way to good to be real.",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nl7dbx/has_to_be_a_scam_right_1150_usd_fb_marketplace/nf3b8ah/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Battlefield 6 Final Specs",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o0ni7r/battlefield_6_final_specs/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "spec requirements showing what fps we can expect at what resolution and settings at native make me so hard",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o0ni7r/battlefield_6_final_specs/nial0gd/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Battlefield 6 Final PC Requirements",
+      "permalink": "https://reddit.com/r/nvidia/comments/1o0nc7k/battlefield_6_final_pc_requirements/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "This is how detailed all system specs should be tbh",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o0ni7r/battlefield_6_final_specs/niamrcv/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "!gif",
+      "permalink": "https://reddit.com/r/simracing/comments/1ng63hj/from_excel_spreadsheet_to_racing_finally_finished/ne1szel/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "Dude, thats my current CPU. It aint trash.",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nxapva/check_your_dumpsters_windows_10_end_of_support/nhm56d1/"
+    }
+  ],
+  "items_scored": [
+    {
+      "id": "1nf8mlm",
+      "type": "post",
+      "subreddit": "macbookpro",
+      "created_utc": "2025-09-12T17:00:18+00:00",
+      "score": 543,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.402,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/macbookpro/comments/1nf8mlm/intel_i9_to_m4_max_still_blown_away/"
+    },
+    {
+      "id": "ndv108z",
+      "type": "comment",
+      "subreddit": "macbookpro",
+      "created_utc": "2025-09-12T18:29:28+00:00",
+      "score": 56,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/macbookpro/comments/1nf8mlm/intel_i9_to_m4_max_still_blown_away/ndv108z/"
+    },
+    {
+      "id": "ndulxjo",
+      "type": "comment",
+      "subreddit": "macbookpro",
+      "created_utc": "2025-09-12T17:16:47+00:00",
+      "score": 20,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.912,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/macbookpro/comments/1nf8mlm/intel_i9_to_m4_max_still_blown_away/ndulxjo/"
+    },
+    {
+      "id": "ndvfis9",
+      "type": "comment",
+      "subreddit": "macbookpro",
+      "created_utc": "2025-09-12T19:40:42+00:00",
+      "score": 25,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.836,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/macbookpro/comments/1nf8mlm/intel_i9_to_m4_max_still_blown_away/ndvfis9/"
+    },
+    {
+      "id": "ndur87e",
+      "type": "comment",
+      "subreddit": "macbookpro",
+      "created_utc": "2025-09-12T17:42:18+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.487,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/macbookpro/comments/1nf8mlm/intel_i9_to_m4_max_still_blown_away/ndur87e/"
+    },
+    {
+      "id": "ndwg6v6",
+      "type": "comment",
+      "subreddit": "macbookpro",
+      "created_utc": "2025-09-12T22:52:57+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/macbookpro/comments/1nf8mlm/intel_i9_to_m4_max_still_blown_away/ndwg6v6/"
+    },
+    {
+      "id": "1nx1l7a",
+      "type": "post",
+      "subreddit": "interestingasfuck",
+      "created_utc": "2025-10-03T15:03:01+00:00",
+      "score": 385,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.637,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/interestingasfuck/comments/1nx1l7a/this_is_what_it_looks_like_when_they_overclock_an/"
+    },
+    {
+      "id": "nhklix4",
+      "type": "comment",
+      "subreddit": "interestingasfuck",
+      "created_utc": "2025-10-03T16:33:39+00:00",
+      "score": 239,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.45,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/interestingasfuck/comments/1nx1l7a/this_is_what_it_looks_like_when_they_overclock_an/nhklix4/"
+    },
+    {
+      "id": "nhk5bxw",
+      "type": "comment",
+      "subreddit": "interestingasfuck",
+      "created_utc": "2025-10-03T15:15:25+00:00",
+      "score": 130,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.459,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/interestingasfuck/comments/1nx1l7a/this_is_what_it_looks_like_when_they_overclock_an/nhk5bxw/"
+    },
+    {
+      "id": "nhk41l5",
+      "type": "comment",
+      "subreddit": "interestingasfuck",
+      "created_utc": "2025-10-03T15:09:13+00:00",
+      "score": 102,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.402,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/interestingasfuck/comments/1nx1l7a/this_is_what_it_looks_like_when_they_overclock_an/nhk41l5/"
+    },
+    {
+      "id": "nhkmzb6",
+      "type": "comment",
+      "subreddit": "interestingasfuck",
+      "created_utc": "2025-10-03T16:40:52+00:00",
+      "score": 22,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.572,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/interestingasfuck/comments/1nx1l7a/this_is_what_it_looks_like_when_they_overclock_an/nhkmzb6/"
+    },
+    {
+      "id": "nhk7zp2",
+      "type": "comment",
+      "subreddit": "interestingasfuck",
+      "created_utc": "2025-10-03T15:28:18+00:00",
+      "score": 77,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/interestingasfuck/comments/1nx1l7a/this_is_what_it_looks_like_when_they_overclock_an/nhk7zp2/"
+    },
+    {
+      "id": "1nzdcv8",
+      "type": "post",
+      "subreddit": "TechHardware",
+      "created_utc": "2025-10-06T08:19:32+00:00",
+      "score": 77,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.969,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechHardware/comments/1nzdcv8/i_upgraded_to_the_amd_ryzen_7_9800x3d_from_the/"
+    },
+    {
+      "id": "ni26ml2",
+      "type": "comment",
+      "subreddit": "TechHardware",
+      "created_utc": "2025-10-06T12:50:48+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.226,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechHardware/comments/1nzdcv8/i_upgraded_to_the_amd_ryzen_7_9800x3d_from_the/ni26ml2/"
+    },
+    {
+      "id": "ni1dl7n",
+      "type": "comment",
+      "subreddit": "TechHardware",
+      "created_utc": "2025-10-06T08:59:54+00:00",
+      "score": 11,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.586,
+      "intent": "feature request",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechHardware/comments/1nzdcv8/i_upgraded_to_the_amd_ryzen_7_9800x3d_from_the/ni1dl7n/"
+    },
+    {
+      "id": "ni487v0",
+      "type": "comment",
+      "subreddit": "TechHardware",
+      "created_utc": "2025-10-06T19:01:30+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.34,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechHardware/comments/1nzdcv8/i_upgraded_to_the_amd_ryzen_7_9800x3d_from_the/ni487v0/"
+    },
+    {
+      "id": "ni1u8da",
+      "type": "comment",
+      "subreddit": "TechHardware",
+      "created_utc": "2025-10-06T11:29:23+00:00",
+      "score": 7,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.836,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechHardware/comments/1nzdcv8/i_upgraded_to_the_amd_ryzen_7_9800x3d_from_the/ni1u8da/"
+    },
+    {
+      "id": "ni2iose",
+      "type": "comment",
+      "subreddit": "TechHardware",
+      "created_utc": "2025-10-06T13:58:40+00:00",
+      "score": 6,
+      "sentiment_label": "neutral",
+      "sentiment_score": -0.026,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechHardware/comments/1nzdcv8/i_upgraded_to_the_amd_ryzen_7_9800x3d_from_the/ni2iose/"
+    },
+    {
+      "id": "1o0ni7r",
+      "type": "post",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-07T18:47:38+00:00",
+      "score": 2326,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.382,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o0ni7r/battlefield_6_final_specs/"
+    },
+    {
+      "id": "nial0gd",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-07T18:53:06+00:00",
+      "score": 1793,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.218,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o0ni7r/battlefield_6_final_specs/nial0gd/"
+    },
+    {
+      "id": "niamrcv",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-07T19:01:31+00:00",
+      "score": 1049,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o0ni7r/battlefield_6_final_specs/niamrcv/"
+    },
+    {
+      "id": "nian2hh",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-07T19:03:07+00:00",
+      "score": 341,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.878,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o0ni7r/battlefield_6_final_specs/nian2hh/"
+    },
+    {
+      "id": "niamsnq",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-07T19:01:42+00:00",
+      "score": 233,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.052,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o0ni7r/battlefield_6_final_specs/niamsnq/"
+    },
+    {
+      "id": "niaosdx",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-07T19:11:58+00:00",
+      "score": 111,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o0ni7r/battlefield_6_final_specs/niaosdx/"
+    },
+    {
+      "id": "1o0nc7k",
+      "type": "post",
+      "subreddit": "nvidia",
+      "created_utc": "2025-10-07T18:41:40+00:00",
+      "score": 1681,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.382,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1o0nc7k/battlefield_6_final_pc_requirements/"
+    },
+    {
+      "id": "niaknnp",
+      "type": "comment",
+      "subreddit": "nvidia",
+      "created_utc": "2025-10-07T18:51:34+00:00",
+      "score": 477,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.176,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1o0nc7k/battlefield_6_final_pc_requirements/niaknnp/"
+    },
+    {
+      "id": "nialpw4",
+      "type": "comment",
+      "subreddit": "nvidia",
+      "created_utc": "2025-10-07T18:56:09+00:00",
+      "score": 204,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.34,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1o0nc7k/battlefield_6_final_pc_requirements/nialpw4/"
+    },
+    {
+      "id": "niakisz",
+      "type": "comment",
+      "subreddit": "nvidia",
+      "created_utc": "2025-10-07T18:51:00+00:00",
+      "score": 25,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1o0nc7k/battlefield_6_final_pc_requirements/niakisz/"
+    },
+    {
+      "id": "niajcnl",
+      "type": "comment",
+      "subreddit": "nvidia",
+      "created_utc": "2025-10-07T18:45:02+00:00",
+      "score": 53,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.848,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1o0nc7k/battlefield_6_final_pc_requirements/niajcnl/"
+    },
+    {
+      "id": "niamxph",
+      "type": "comment",
+      "subreddit": "nvidia",
+      "created_utc": "2025-10-07T19:02:25+00:00",
+      "score": 18,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1o0nc7k/battlefield_6_final_pc_requirements/niamxph/"
+    },
+    {
+      "id": "1ng63hj",
+      "type": "post",
+      "subreddit": "simracing",
+      "created_utc": "2025-09-13T19:13:27+00:00",
+      "score": 2595,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.867,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/simracing/comments/1ng63hj/from_excel_spreadsheet_to_racing_finally_finished/"
+    },
+    {
+      "id": "ne1nf11",
+      "type": "comment",
+      "subreddit": "simracing",
+      "created_utc": "2025-09-13T19:32:11+00:00",
+      "score": 799,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.214,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/simracing/comments/1ng63hj/from_excel_spreadsheet_to_racing_finally_finished/ne1nf11/"
+    },
+    {
+      "id": "ne1szel",
+      "type": "comment",
+      "subreddit": "simracing",
+      "created_utc": "2025-09-13T20:01:52+00:00",
+      "score": 567,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/simracing/comments/1ng63hj/from_excel_spreadsheet_to_racing_finally_finished/ne1szel/"
+    },
+    {
+      "id": "ne1nm8k",
+      "type": "comment",
+      "subreddit": "simracing",
+      "created_utc": "2025-09-13T19:33:13+00:00",
+      "score": 103,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.888,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/simracing/comments/1ng63hj/from_excel_spreadsheet_to_racing_finally_finished/ne1nm8k/"
+    },
+    {
+      "id": "ne1r5za",
+      "type": "comment",
+      "subreddit": "simracing",
+      "created_utc": "2025-09-13T19:52:08+00:00",
+      "score": 79,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/simracing/comments/1ng63hj/from_excel_spreadsheet_to_racing_finally_finished/ne1r5za/"
+    },
+    {
+      "id": "ne1xqsu",
+      "type": "comment",
+      "subreddit": "simracing",
+      "created_utc": "2025-09-13T20:27:23+00:00",
+      "score": 59,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/simracing/comments/1ng63hj/from_excel_spreadsheet_to_racing_finally_finished/ne1xqsu/"
+    },
+    {
+      "id": "1nz84v9",
+      "type": "post",
+      "subreddit": "hackintosh",
+      "created_utc": "2025-10-06T03:10:39+00:00",
+      "score": 199,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.914,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hackintosh/comments/1nz84v9/hackintosh_for_video_editing_intel_core_i9_10940x/"
+    },
+    {
+      "id": "ni0gnx7",
+      "type": "comment",
+      "subreddit": "hackintosh",
+      "created_utc": "2025-10-06T03:52:52+00:00",
+      "score": 20,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hackintosh/comments/1nz84v9/hackintosh_for_video_editing_intel_core_i9_10940x/ni0gnx7/"
+    },
+    {
+      "id": "ni15zkk",
+      "type": "comment",
+      "subreddit": "hackintosh",
+      "created_utc": "2025-10-06T07:40:05+00:00",
+      "score": 9,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.637,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hackintosh/comments/1nz84v9/hackintosh_for_video_editing_intel_core_i9_10940x/ni15zkk/"
+    },
+    {
+      "id": "ni2myjk",
+      "type": "comment",
+      "subreddit": "hackintosh",
+      "created_utc": "2025-10-06T14:21:08+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.837,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hackintosh/comments/1nz84v9/hackintosh_for_video_editing_intel_core_i9_10940x/ni2myjk/"
+    },
+    {
+      "id": "ni0o1uu",
+      "type": "comment",
+      "subreddit": "hackintosh",
+      "created_utc": "2025-10-06T04:51:31+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.294,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hackintosh/comments/1nz84v9/hackintosh_for_video_editing_intel_core_i9_10940x/ni0o1uu/"
+    },
+    {
+      "id": "1noze53",
+      "type": "post",
+      "subreddit": "computadores",
+      "created_utc": "2025-09-24T01:29:04+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/computadores/comments/1noze53/intel_core_i912900ks_com_asus_tuf_gaming_b760plus/"
+    },
+    {
+      "id": "nfvlhvi",
+      "type": "comment",
+      "subreddit": "computadores",
+      "created_utc": "2025-09-24T01:58:10+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/computadores/comments/1noze53/intel_core_i912900ks_com_asus_tuf_gaming_b760plus/nfvlhvi/"
+    },
+    {
+      "id": "nfvlu8v",
+      "type": "comment",
+      "subreddit": "computadores",
+      "created_utc": "2025-09-24T02:00:11+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.1,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/computadores/comments/1noze53/intel_core_i912900ks_com_asus_tuf_gaming_b760plus/nfvlu8v/"
+    },
+    {
+      "id": "nfvsbiy",
+      "type": "comment",
+      "subreddit": "computadores",
+      "created_utc": "2025-09-24T02:40:20+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.1,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/computadores/comments/1noze53/intel_core_i912900ks_com_asus_tuf_gaming_b760plus/nfvsbiy/"
+    },
+    {
+      "id": "nfw1cgp",
+      "type": "comment",
+      "subreddit": "computadores",
+      "created_utc": "2025-09-24T03:41:19+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/computadores/comments/1noze53/intel_core_i912900ks_com_asus_tuf_gaming_b760plus/nfw1cgp/"
+    },
+    {
+      "id": "1not9wl",
+      "type": "post",
+      "subreddit": "buildapc",
+      "created_utc": "2025-09-23T21:00:31+00:00",
+      "score": 9,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.77,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapc/comments/1not9wl/i_have_a_rtx_2060_6gb_with_intel_an_i910900f_cpu/"
+    },
+    {
+      "id": "nfu55k2",
+      "type": "comment",
+      "subreddit": "buildapc",
+      "created_utc": "2025-09-23T21:02:47+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapc/comments/1not9wl/i_have_a_rtx_2060_6gb_with_intel_an_i910900f_cpu/nfu55k2/"
+    },
+    {
+      "id": "nfuek3k",
+      "type": "comment",
+      "subreddit": "buildapc",
+      "created_utc": "2025-09-23T21:50:43+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.844,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapc/comments/1not9wl/i_have_a_rtx_2060_6gb_with_intel_an_i910900f_cpu/nfuek3k/"
+    },
+    {
+      "id": "nfu6rqj",
+      "type": "comment",
+      "subreddit": "buildapc",
+      "created_utc": "2025-09-23T21:10:48+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.202,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapc/comments/1not9wl/i_have_a_rtx_2060_6gb_with_intel_an_i910900f_cpu/nfu6rqj/"
+    },
+    {
+      "id": "nfu5yea",
+      "type": "comment",
+      "subreddit": "buildapc",
+      "created_utc": "2025-09-23T21:06:46+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.224,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapc/comments/1not9wl/i_have_a_rtx_2060_6gb_with_intel_an_i910900f_cpu/nfu5yea/"
+    },
+    {
+      "id": "1nhpe3q",
+      "type": "post",
+      "subreddit": "pchelp",
+      "created_utc": "2025-09-15T15:43:35+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.578,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pchelp/comments/1nhpe3q/upgrading_from_intel_i9_to_a_amd_ryzen_7_do_i/"
+    },
+    {
+      "id": "neek8be",
+      "type": "comment",
+      "subreddit": "pchelp",
+      "created_utc": "2025-09-15T19:59:45+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pchelp/comments/1nhpe3q/upgrading_from_intel_i9_to_a_amd_ryzen_7_do_i/neek8be/"
+    },
+    {
+      "id": "1ntm1bi",
+      "type": "post",
+      "subreddit": "LenovoLegion",
+      "created_utc": "2025-09-29T16:04:17+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.855,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LenovoLegion/comments/1ntm1bi/rtx_5070_intel_core_i9_16_gb_ram_for_1200_gbp_a/"
+    },
+    {
+      "id": "1njhhqs",
+      "type": "post",
+      "subreddit": "AcerPredatorHelios",
+      "created_utc": "2025-09-17T16:13:35+00:00",
+      "score": 9,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.318,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/AcerPredatorHelios/comments/1njhhqs/acer_predator_helios_neo_16_intel_core_i913900hx/"
+    },
+    {
+      "id": "neq8w99",
+      "type": "comment",
+      "subreddit": "AcerPredatorHelios",
+      "created_utc": "2025-09-17T16:21:41+00:00",
+      "score": 4,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/AcerPredatorHelios/comments/1njhhqs/acer_predator_helios_neo_16_intel_core_i913900hx/neq8w99/"
+    },
+    {
+      "id": "nes5bwm",
+      "type": "comment",
+      "subreddit": "AcerPredatorHelios",
+      "created_utc": "2025-09-17T21:48:08+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/AcerPredatorHelios/comments/1njhhqs/acer_predator_helios_neo_16_intel_core_i913900hx/nes5bwm/"
+    },
+    {
+      "id": "1nn5saz",
+      "type": "post",
+      "subreddit": "macbookpro",
+      "created_utc": "2025-09-21T22:34:57+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.525,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/macbookpro/comments/1nn5saz/upgrading_from_2019_intel_i9m4_now_or_wait/"
+    },
+    {
+      "id": "nfkat7v",
+      "type": "comment",
+      "subreddit": "macbookpro",
+      "created_utc": "2025-09-22T07:55:08+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/macbookpro/comments/1nn5saz/upgrading_from_2019_intel_i9m4_now_or_wait/nfkat7v/"
+    },
+    {
+      "id": "nfm05zb",
+      "type": "comment",
+      "subreddit": "macbookpro",
+      "created_utc": "2025-09-22T15:08:19+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/macbookpro/comments/1nn5saz/upgrading_from_2019_intel_i9m4_now_or_wait/nfm05zb/"
+    },
+    {
+      "id": "1o0mo8h",
+      "type": "post",
+      "subreddit": "hardwareswap",
+      "created_utc": "2025-10-07T18:18:05+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.248,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardwareswap/comments/1o0mo8h/usafl_h_geforce_rtx_3080_intel_core_i912900kf/"
+    },
+    {
+      "id": "1noiu9c",
+      "type": "post",
+      "subreddit": "hardwareswap",
+      "created_utc": "2025-09-23T14:26:07+00:00",
+      "score": 6,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.699,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardwareswap/comments/1noiu9c/usatxh_intel_core_i914900k_delidded_copper_ihs/"
+    },
+    {
+      "id": "1ntee4y",
+      "type": "post",
+      "subreddit": "hardwareswap",
+      "created_utc": "2025-09-29T10:26:40+00:00",
+      "score": 8,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.984,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardwareswap/comments/1ntee4y/usacah_intel_i914900kf_asus_rog_maximus_z790_dark/"
+    },
+    {
+      "id": "1nvicpz",
+      "type": "post",
+      "subreddit": "overclocking",
+      "created_utc": "2025-10-01T19:44:17+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.599,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/overclocking/comments/1nvicpz/intel_i914900k_translation_lookaside_buffer/"
+    },
+    {
+      "id": "1nzmyga",
+      "type": "post",
+      "subreddit": "hardwareswap",
+      "created_utc": "2025-10-06T15:54:59+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.905,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardwareswap/comments/1nzmyga/usade_h_asus_rog_strix_scar_18_2024_intel_core_i9/"
+    },
+    {
+      "id": "1ns9wr5",
+      "type": "post",
+      "subreddit": "hardwareswap",
+      "created_utc": "2025-09-27T23:48:35+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.527,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardwareswap/comments/1ns9wr5/usamd_h_high_end_gaming_pc_build_intel_i9_ddr5/"
+    },
+    {
+      "id": "1nf8vhx",
+      "type": "post",
+      "subreddit": "hardwareswap",
+      "created_utc": "2025-09-12T17:09:41+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.647,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardwareswap/comments/1nf8vhx/usaalh_asus_tuf_oc_geforce_rtx_4090_intel/"
+    },
+    {
+      "id": "1nkymk8",
+      "type": "post",
+      "subreddit": "hardwareswap",
+      "created_utc": "2025-09-19T09:09:26+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.848,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardwareswap/comments/1nkymk8/usaca_h_xenia_15g_laptop_w_i713700h_rtx_4070_32gb/"
+    },
+    {
+      "id": "1nx3zb2",
+      "type": "post",
+      "subreddit": "AcerNitro",
+      "created_utc": "2025-10-03T16:31:26+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.851,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/AcerNitro/comments/1nx3zb2/acer_nitro_v_15_156_intel_core_i913900h_ram_32_gb/"
+    },
+    {
+      "id": "1nplfb4",
+      "type": "post",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-09-24T19:23:22+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.874,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1nplfb4/asus_rog_strix_g16_4060_intel_i9/"
+    },
+    {
+      "id": "ng2znm7",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-09-25T06:14:03+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.19,
+      "intent": "usage tip",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1nplfb4/asus_rog_strix_g16_4060_intel_i9/ng2znm7/"
+    },
+    {
+      "id": "1o07qg6",
+      "type": "post",
+      "subreddit": "LaptopDeals",
+      "created_utc": "2025-10-07T07:00:52+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.67,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDeals/comments/1o07qg6/amazon_msi_katana_15_hx_gaming_laptop_156_165hz/"
+    },
+    {
+      "id": "1ni1t3b",
+      "type": "post",
+      "subreddit": "hardwareswap",
+      "created_utc": "2025-09-15T23:35:42+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.013,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardwareswap/comments/1ni1t3b/usaco_h_new_intel_i9_14900k_w_local_cash_paypal/"
+    },
+    {
+      "id": "1o0faf6",
+      "type": "post",
+      "subreddit": "PCDeals",
+      "created_utc": "2025-10-07T13:49:02+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.361,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/PCDeals/comments/1o0faf6/cyberpowerpc_gamer_xtreme_vr_gaming_pc_intel_core/"
+    },
+    {
+      "id": "1nrtt57",
+      "type": "post",
+      "subreddit": "Workspaces",
+      "created_utc": "2025-09-27T12:20:09+00:00",
+      "score": 1831,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.924,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Workspaces/comments/1nrtt57/your_desk_your_ritual/"
+    },
+    {
+      "id": "ngh56ni",
+      "type": "comment",
+      "subreddit": "Workspaces",
+      "created_utc": "2025-09-27T13:22:26+00:00",
+      "score": 30,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.433,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Workspaces/comments/1nrtt57/your_desk_your_ritual/ngh56ni/"
+    },
+    {
+      "id": "ngh78ba",
+      "type": "comment",
+      "subreddit": "Workspaces",
+      "created_utc": "2025-09-27T13:34:26+00:00",
+      "score": 11,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Workspaces/comments/1nrtt57/your_desk_your_ritual/ngh78ba/"
+    },
+    {
+      "id": "nggxgq4",
+      "type": "comment",
+      "subreddit": "Workspaces",
+      "created_utc": "2025-09-27T12:33:37+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.541,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Workspaces/comments/1nrtt57/your_desk_your_ritual/nggxgq4/"
+    },
+    {
+      "id": "ngs4lwc",
+      "type": "comment",
+      "subreddit": "Workspaces",
+      "created_utc": "2025-09-29T05:25:03+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.586,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Workspaces/comments/1nrtt57/your_desk_your_ritual/ngs4lwc/"
+    },
+    {
+      "id": "1nf4lxg",
+      "type": "post",
+      "subreddit": "hardwareswap",
+      "created_utc": "2025-09-12T14:23:07+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.84,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardwareswap/comments/1nf4lxg/usatn_h_intel_i912900k_w_local_cash_paypal/"
+    },
+    {
+      "id": "1npl7pq",
+      "type": "post",
+      "subreddit": "universo_hackintosh",
+      "created_utc": "2025-09-24T19:15:13+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.847,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/universo_hackintosh/comments/1npl7pq/hackintosh_asus_prime_z790a_wifi_intel_core_i9/"
+    },
+    {
+      "id": "1nplg58",
+      "type": "post",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-24T19:24:17+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nplg58/asus_rog_strix_g16_4060_intel_i9/"
+    },
+    {
+      "id": "1nl7dbx",
+      "type": "post",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-19T15:55:15+00:00",
+      "score": 472,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.71,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nl7dbx/has_to_be_a_scam_right_1150_usd_fb_marketplace/"
+    },
+    {
+      "id": "nf3b8ah",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-19T16:00:34+00:00",
+      "score": 979,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.494,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nl7dbx/has_to_be_a_scam_right_1150_usd_fb_marketplace/nf3b8ah/"
+    },
+    {
+      "id": "nf3bayd",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-19T16:00:55+00:00",
+      "score": 223,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.784,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nl7dbx/has_to_be_a_scam_right_1150_usd_fb_marketplace/nf3bayd/"
+    },
+    {
+      "id": "nf3uxm3",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-19T17:34:49+00:00",
+      "score": 56,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.737,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nl7dbx/has_to_be_a_scam_right_1150_usd_fb_marketplace/nf3uxm3/"
+    },
+    {
+      "id": "nf3cjik",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-19T16:06:53+00:00",
+      "score": 104,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.706,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nl7dbx/has_to_be_a_scam_right_1150_usd_fb_marketplace/nf3cjik/"
+    },
+    {
+      "id": "nf3jzae",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-19T16:43:01+00:00",
+      "score": 36,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nl7dbx/has_to_be_a_scam_right_1150_usd_fb_marketplace/nf3jzae/"
+    },
+    {
+      "id": "1nv4r6q",
+      "type": "post",
+      "subreddit": "lianli",
+      "created_utc": "2025-10-01T10:40:37+00:00",
+      "score": 338,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.996,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/lianli/comments/1nv4r6q/dbz_build_v_10_unfinished/"
+    },
+    {
+      "id": "nh6y0v6",
+      "type": "comment",
+      "subreddit": "lianli",
+      "created_utc": "2025-10-01T14:35:07+00:00",
+      "score": 30,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/lianli/comments/1nv4r6q/dbz_build_v_10_unfinished/nh6y0v6/"
+    },
+    {
+      "id": "nh6ie5s",
+      "type": "comment",
+      "subreddit": "lianli",
+      "created_utc": "2025-10-01T13:12:45+00:00",
+      "score": 24,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/lianli/comments/1nv4r6q/dbz_build_v_10_unfinished/nh6ie5s/"
+    },
+    {
+      "id": "nh5y31g",
+      "type": "comment",
+      "subreddit": "lianli",
+      "created_utc": "2025-10-01T10:58:50+00:00",
+      "score": 15,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/lianli/comments/1nv4r6q/dbz_build_v_10_unfinished/nh5y31g/"
+    },
+    {
+      "id": "nhadqzc",
+      "type": "comment",
+      "subreddit": "lianli",
+      "created_utc": "2025-10-02T01:04:18+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.402,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/lianli/comments/1nv4r6q/dbz_build_v_10_unfinished/nhadqzc/"
+    },
+    {
+      "id": "nh6ongu",
+      "type": "comment",
+      "subreddit": "lianli",
+      "created_utc": "2025-10-01T13:47:32+00:00",
+      "score": 8,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/lianli/comments/1nv4r6q/dbz_build_v_10_unfinished/nh6ongu/"
+    },
+    {
+      "id": "1nxapva",
+      "type": "post",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-03T20:47:01+00:00",
+      "score": 547,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.377,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nxapva/check_your_dumpsters_windows_10_end_of_support/"
+    },
+    {
+      "id": "nhm56d1",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-03T21:10:23+00:00",
+      "score": 284,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nxapva/check_your_dumpsters_windows_10_end_of_support/nhm56d1/"
+    },
+    {
+      "id": "nhm4rs7",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-03T21:08:13+00:00",
+      "score": 106,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.309,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nxapva/check_your_dumpsters_windows_10_end_of_support/nhm4rs7/"
+    },
+    {
+      "id": "nhm5lyi",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-03T21:12:40+00:00",
+      "score": 46,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.78,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nxapva/check_your_dumpsters_windows_10_end_of_support/nhm5lyi/"
+    },
+    {
+      "id": "nhmj76p",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-03T22:28:11+00:00",
+      "score": 17,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.511,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nxapva/check_your_dumpsters_windows_10_end_of_support/nhmj76p/"
+    },
+    {
+      "id": "nhmaixw",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-03T21:39:00+00:00",
+      "score": 14,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.54,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nxapva/check_your_dumpsters_windows_10_end_of_support/nhmaixw/"
+    }
+  ]
+}
