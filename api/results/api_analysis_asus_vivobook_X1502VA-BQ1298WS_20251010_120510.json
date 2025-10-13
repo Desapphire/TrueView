@@ -1,0 +1,1445 @@
+{
+  "meta": {
+    "product": "asus vivobook X1502VA-BQ1298WS",
+    "time_window": "last 30 days",
+    "sample_size": 100,
+    "subreddits": [
+      "all"
+    ]
+  },
+  "summary": {
+    "overall_sentiment_distribution": {
+      "positive": 53,
+      "neutral": 25,
+      "negative": 22
+    },
+    "avg_sentiment_score": -0.327,
+    "top_phrases": {
+      "positive": [
+        "asus vivobook",
+        "asus vivobook 15",
+        "asus vivobook s16",
+        "battery life",
+        "core ultra",
+        "intel core",
+        "vivobook 15",
+        "vivobook s16",
+        "windows 10",
+        "windows 11"
+      ],
+      "neutral": [
+        "asus vivobook",
+        "asus vivobook 16x",
+        "asus vivobook s14",
+        "ryzen ai",
+        "thoughts asus",
+        "thoughts asus vivobook",
+        "vivobook 16x",
+        "vivobook s14",
+        "vivobook s14 ryzen",
+        "vivobook x16"
+      ],
+      "negative": [
+        "16 oled",
+        "16 oled creators",
+        "asus vivobook",
+        "asus vivobook 15",
+        "vaio fe16",
+        "vivobook 15",
+        "vivobook 16",
+        "vivobook 16 oled",
+        "vivobook s15 oled",
+        "wi fi"
+      ]
+    },
+    "themes": [],
+    "trend_by_day": [
+      {
+        "date": "2025-09-10",
+        "count": 5,
+        "avg_sentiment": -0.391
+      },
+      {
+        "date": "2025-09-11",
+        "count": 4,
+        "avg_sentiment": 0.315
+      },
+      {
+        "date": "2025-09-13",
+        "count": 1,
+        "avg_sentiment": 0.928
+      },
+      {
+        "date": "2025-09-14",
+        "count": 3,
+        "avg_sentiment": 0.458
+      },
+      {
+        "date": "2025-09-15",
+        "count": 2,
+        "avg_sentiment": 0.723
+      },
+      {
+        "date": "2025-09-17",
+        "count": 11,
+        "avg_sentiment": 0.261
+      },
+      {
+        "date": "2025-09-18",
+        "count": 2,
+        "avg_sentiment": 0.201
+      },
+      {
+        "date": "2025-09-19",
+        "count": 3,
+        "avg_sentiment": 0.39
+      },
+      {
+        "date": "2025-09-20",
+        "count": 3,
+        "avg_sentiment": 0.323
+      },
+      {
+        "date": "2025-09-21",
+        "count": 2,
+        "avg_sentiment": 0.385
+      },
+      {
+        "date": "2025-09-22",
+        "count": 2,
+        "avg_sentiment": -0.489
+      },
+      {
+        "date": "2025-09-23",
+        "count": 6,
+        "avg_sentiment": 0.131
+      },
+      {
+        "date": "2025-09-24",
+        "count": 5,
+        "avg_sentiment": 0.212
+      },
+      {
+        "date": "2025-09-25",
+        "count": 10,
+        "avg_sentiment": 0.334
+      },
+      {
+        "date": "2025-09-26",
+        "count": 2,
+        "avg_sentiment": 0.506
+      },
+      {
+        "date": "2025-09-27",
+        "count": 2,
+        "avg_sentiment": -0.005
+      },
+      {
+        "date": "2025-09-28",
+        "count": 8,
+        "avg_sentiment": 0.394
+      },
+      {
+        "date": "2025-09-29",
+        "count": 2,
+        "avg_sentiment": 0.465
+      },
+      {
+        "date": "2025-09-30",
+        "count": 2,
+        "avg_sentiment": 0.365
+      },
+      {
+        "date": "2025-10-01",
+        "count": 1,
+        "avg_sentiment": 0.35
+      },
+      {
+        "date": "2025-10-03",
+        "count": 9,
+        "avg_sentiment": 0.092
+      },
+      {
+        "date": "2025-10-04",
+        "count": 7,
+        "avg_sentiment": 0.349
+      },
+      {
+        "date": "2025-10-05",
+        "count": 1,
+        "avg_sentiment": -0.586
+      },
+      {
+        "date": "2025-10-06",
+        "count": 3,
+        "avg_sentiment": 0.0
+      },
+      {
+        "date": "2025-10-08",
+        "count": 4,
+        "avg_sentiment": 0.376
+      }
+    ],
+    "actions": {
+      "fix_first": [
+        "Asus Vivobook S15 OLED from Flipkart Came Refurbished, No Windows, No Resolution by Sept 2025! What ...",
+        "So there is someone who understands the use case for this laptop. If you are going with the reviews,...",
+        "Because the reviews say exactly what is wrong with the laptop overheating. The moment you throw some..."
+      ],
+      "amplify": [
+        "Yeah, a little Got this for 800 this week on microcenter sale hp victus with rtx5060 and ryzen 7 ai ...",
+        "What can I do with my old laptop for when Windows 10 stops being supported? I am NOT knowledgeable w...",
+        "ASUS Vivobook 15 M1502YA on offer Amazon DEAL 400. Buy it if you can, if you need a great Golden Age..."
+      ]
+    }
+  },
+  "quotes": [
+    {
+      "sentiment": "positive",
+      "excerpt": "What can I do with my old laptop for when Windows 10 stops being supported? I am NOT knowledgeable with computers at all so I dont know how anything works. What I have at the moment is an Asus VivoBoo...",
+      "permalink": "https://reddit.com/r/computer/comments/1nwn5u3/what_can_i_do_with_my_old_laptop_for_when_windows/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Finally beheaded this 8-year-old ASUS Vivobook S! Hinge cracked last year, immediately replaced it with a little 2-in-1 for portability, but this thing still has more storage and RAM so I wanted to fi...",
+      "permalink": "https://reddit.com/r/halftop/comments/1njfw1m/finally_beheaded_this_8yearold_asus_vivobook_s/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "This function extends to ℝ",
+      "permalink": "https://reddit.com/r/desmos/comments/1nj5yll/holy_unemployment/nenxyuj/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Holy unemployment tan 2ysin2xcos x left0y1.557right",
+      "permalink": "https://reddit.com/r/desmos/comments/1nj5yll/holy_unemployment/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Reading that first half of the title... O_O",
+      "permalink": "https://reddit.com/r/halftop/comments/1njfw1m/finally_beheaded_this_8yearold_asus_vivobook_s/neq8pbn/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Bruh, wtf is this",
+      "permalink": "https://reddit.com/r/GoldenAgeMinecraft/comments/1nxwrav/asus_vivobook_15_m1502ya_on_offer_amazon_deal_400/nhun6lr/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "What came first... cable or graph",
+      "permalink": "https://reddit.com/r/desmos/comments/1nj5yll/holy_unemployment/nenxh2z/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "Bro hit the",
+      "permalink": "https://reddit.com/r/desmos/comments/1nj5yll/holy_unemployment/neocku8/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "Rufus that thing up to Win11",
+      "permalink": "https://reddit.com/r/computer/comments/1nwn5u3/what_can_i_do_with_my_old_laptop_for_when_windows/nhhaw3z/"
+    }
+  ],
+  "items_scored": [
+    {
+      "id": "1nqbi7x",
+      "type": "post",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-25T16:32:18+00:00",
+      "score": 33,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.494,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nqbi7x/just_got_my_oled_asus_vivobook_s16/"
+    },
+    {
+      "id": "ng5wmkq",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-25T17:36:51+00:00",
+      "score": 4,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nqbi7x/just_got_my_oled_asus_vivobook_s16/ng5wmkq/"
+    },
+    {
+      "id": "ng5oh05",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-25T16:58:51+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nqbi7x/just_got_my_oled_asus_vivobook_s16/ng5oh05/"
+    },
+    {
+      "id": "ng5jjf4",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-25T16:35:44+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nqbi7x/just_got_my_oled_asus_vivobook_s16/ng5jjf4/"
+    },
+    {
+      "id": "ng5jmi9",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-25T16:36:08+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nqbi7x/just_got_my_oled_asus_vivobook_s16/ng5jmi9/"
+    },
+    {
+      "id": "ng5xiji",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-25T17:40:59+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.466,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nqbi7x/just_got_my_oled_asus_vivobook_s16/ng5xiji/"
+    },
+    {
+      "id": "1nj5yll",
+      "type": "post",
+      "subreddit": "desmos",
+      "created_utc": "2025-09-17T06:47:54+00:00",
+      "score": 11016,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/desmos/comments/1nj5yll/holy_unemployment/"
+    },
+    {
+      "id": "nenxh2z",
+      "type": "comment",
+      "subreddit": "desmos",
+      "created_utc": "2025-09-17T06:58:16+00:00",
+      "score": 342,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/desmos/comments/1nj5yll/holy_unemployment/nenxh2z/"
+    },
+    {
+      "id": "nenxyuj",
+      "type": "comment",
+      "subreddit": "desmos",
+      "created_utc": "2025-09-17T07:02:58+00:00",
+      "score": 234,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.128,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/desmos/comments/1nj5yll/holy_unemployment/nenxyuj/"
+    },
+    {
+      "id": "nenxzct",
+      "type": "comment",
+      "subreddit": "desmos",
+      "created_utc": "2025-09-17T07:03:06+00:00",
+      "score": 42,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.75,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/desmos/comments/1nj5yll/holy_unemployment/nenxzct/"
+    },
+    {
+      "id": "neocku8",
+      "type": "comment",
+      "subreddit": "desmos",
+      "created_utc": "2025-09-17T09:30:44+00:00",
+      "score": 45,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/desmos/comments/1nj5yll/holy_unemployment/neocku8/"
+    },
+    {
+      "id": "neovecu",
+      "type": "comment",
+      "subreddit": "desmos",
+      "created_utc": "2025-09-17T12:01:56+00:00",
+      "score": 34,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/desmos/comments/1nj5yll/holy_unemployment/neovecu/"
+    },
+    {
+      "id": "1njfw1m",
+      "type": "post",
+      "subreddit": "halftop",
+      "created_utc": "2025-09-17T15:13:59+00:00",
+      "score": 242,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.91,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/halftop/comments/1njfw1m/finally_beheaded_this_8yearold_asus_vivobook_s/"
+    },
+    {
+      "id": "neq8pbn",
+      "type": "comment",
+      "subreddit": "halftop",
+      "created_utc": "2025-09-17T16:20:46+00:00",
+      "score": 31,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.303,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/halftop/comments/1njfw1m/finally_beheaded_this_8yearold_asus_vivobook_s/neq8pbn/"
+    },
+    {
+      "id": "neu0d2f",
+      "type": "comment",
+      "subreddit": "halftop",
+      "created_utc": "2025-09-18T04:32:06+00:00",
+      "score": 4,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/halftop/comments/1njfw1m/finally_beheaded_this_8yearold_asus_vivobook_s/neu0d2f/"
+    },
+    {
+      "id": "neqw4e8",
+      "type": "comment",
+      "subreddit": "halftop",
+      "created_utc": "2025-09-17T18:10:50+00:00",
+      "score": 15,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.572,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/halftop/comments/1njfw1m/finally_beheaded_this_8yearold_asus_vivobook_s/neqw4e8/"
+    },
+    {
+      "id": "neq9ib1",
+      "type": "comment",
+      "subreddit": "halftop",
+      "created_utc": "2025-09-17T16:24:35+00:00",
+      "score": 8,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/halftop/comments/1njfw1m/finally_beheaded_this_8yearold_asus_vivobook_s/neq9ib1/"
+    },
+    {
+      "id": "neu3045",
+      "type": "comment",
+      "subreddit": "halftop",
+      "created_utc": "2025-09-18T04:52:46+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.402,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/halftop/comments/1njfw1m/finally_beheaded_this_8yearold_asus_vivobook_s/neu3045/"
+    },
+    {
+      "id": "1nxwrav",
+      "type": "post",
+      "subreddit": "GoldenAgeMinecraft",
+      "created_utc": "2025-10-04T15:19:40+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.976,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GoldenAgeMinecraft/comments/1nxwrav/asus_vivobook_15_m1502ya_on_offer_amazon_deal_400/"
+    },
+    {
+      "id": "nhun6lr",
+      "type": "comment",
+      "subreddit": "GoldenAgeMinecraft",
+      "created_utc": "2025-10-05T06:40:43+00:00",
+      "score": 7,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.586,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GoldenAgeMinecraft/comments/1nxwrav/asus_vivobook_15_m1502ya_on_offer_amazon_deal_400/nhun6lr/"
+    },
+    {
+      "id": "1nos07v",
+      "type": "post",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-23T20:11:28+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.813,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nos07v/good_for_low_use_laptop_asus_vivobook_16_ryzen_5/"
+    },
+    {
+      "id": "nftw4qg",
+      "type": "comment",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-23T20:20:36+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.349,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nos07v/good_for_low_use_laptop_asus_vivobook_16_ryzen_5/nftw4qg/"
+    },
+    {
+      "id": "nfu1y93",
+      "type": "comment",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-23T20:47:37+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.51,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nos07v/good_for_low_use_laptop_asus_vivobook_16_ryzen_5/nfu1y93/"
+    },
+    {
+      "id": "nfu2s5q",
+      "type": "comment",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-23T20:51:28+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.71,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nos07v/good_for_low_use_laptop_asus_vivobook_16_ryzen_5/nfu2s5q/"
+    },
+    {
+      "id": "nftxb54",
+      "type": "comment",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-23T20:26:05+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.577,
+      "intent": "complaint",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nos07v/good_for_low_use_laptop_asus_vivobook_16_ryzen_5/nftxb54/"
+    },
+    {
+      "id": "1nufnrp",
+      "type": "post",
+      "subreddit": "GalaxyBook",
+      "created_utc": "2025-09-30T15:05:17+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.491,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GalaxyBook/comments/1nufnrp/asus_vivobook_s14_or_samsung_galaxy_book_5/"
+    },
+    {
+      "id": "nh0yjdj",
+      "type": "comment",
+      "subreddit": "GalaxyBook",
+      "created_utc": "2025-09-30T15:54:07+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.238,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GalaxyBook/comments/1nufnrp/asus_vivobook_s14_or_samsung_galaxy_book_5/nh0yjdj/"
+    },
+    {
+      "id": "1nsy36b",
+      "type": "post",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-28T20:02:08+00:00",
+      "score": 4,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.103,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nsy36b/did_i_over_pay_for_this_laptop_asus_vivobook_i/"
+    },
+    {
+      "id": "ngpiwfj",
+      "type": "comment",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-28T20:05:52+00:00",
+      "score": 6,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.103,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nsy36b/did_i_over_pay_for_this_laptop_asus_vivobook_i/ngpiwfj/"
+    },
+    {
+      "id": "ngpjbvm",
+      "type": "comment",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-28T20:07:56+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.981,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nsy36b/did_i_over_pay_for_this_laptop_asus_vivobook_i/ngpjbvm/"
+    },
+    {
+      "id": "ngplkff",
+      "type": "comment",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-28T20:18:39+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.7,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nsy36b/did_i_over_pay_for_this_laptop_asus_vivobook_i/ngplkff/"
+    },
+    {
+      "id": "ngpmp38",
+      "type": "comment",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-28T20:24:05+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.38,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nsy36b/did_i_over_pay_for_this_laptop_asus_vivobook_i/ngpmp38/"
+    },
+    {
+      "id": "1nly8tc",
+      "type": "post",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-20T13:30:32+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.762,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nly8tc/why_is_sdr_better_looking_than_hdr_on_my_asus/"
+    },
+    {
+      "id": "nf8y4r8",
+      "type": "comment",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-20T14:02:47+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.478,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nly8tc/why_is_sdr_better_looking_than_hdr_on_my_asus/nf8y4r8/"
+    },
+    {
+      "id": "nf99qpu",
+      "type": "comment",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-20T15:02:52+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.683,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nly8tc/why_is_sdr_better_looking_than_hdr_on_my_asus/nf99qpu/"
+    },
+    {
+      "id": "1nzi889",
+      "type": "post",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-10-06T12:53:15+00:00",
+      "score": 12,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nzi889/my_first_ever_laptop_asus_vivobook_16x/"
+    },
+    {
+      "id": "ni2g5d4",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-10-06T13:44:54+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nzi889/my_first_ever_laptop_asus_vivobook_16x/ni2g5d4/"
+    },
+    {
+      "id": "ni2gmwi",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-10-06T13:47:35+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nzi889/my_first_ever_laptop_asus_vivobook_16x/ni2gmwi/"
+    },
+    {
+      "id": "1nxhwlw",
+      "type": "post",
+      "subreddit": "resellpur",
+      "created_utc": "2025-10-04T02:10:38+00:00",
+      "score": 5,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/resellpur/comments/1nxhwlw/asus_vivobook_s14_ryzen_9_hx370_strix_point_24gb/"
+    },
+    {
+      "id": "nhnqbyh",
+      "type": "comment",
+      "subreddit": "resellpur",
+      "created_utc": "2025-10-04T03:06:30+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.128,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/resellpur/comments/1nxhwlw/asus_vivobook_s14_ryzen_9_hx370_strix_point_24gb/nhnqbyh/"
+    },
+    {
+      "id": "nhnlltc",
+      "type": "comment",
+      "subreddit": "resellpur",
+      "created_utc": "2025-10-04T02:32:53+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/resellpur/comments/1nxhwlw/asus_vivobook_s14_ryzen_9_hx370_strix_point_24gb/nhnlltc/"
+    },
+    {
+      "id": "1nhxiix",
+      "type": "post",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-15T20:41:08+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.91,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nhxiix/cant_decide_between_asus_vivobook_s16_and_asus/"
+    },
+    {
+      "id": "1nwx396",
+      "type": "post",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-10-03T11:57:31+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.415,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nwx396/if_asus_vivobook_16_oled_for_creators_come_below/"
+    },
+    {
+      "id": "nhji2fk",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-10-03T13:18:16+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "feature request",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nwx396/if_asus_vivobook_16_oled_for_creators_come_below/nhji2fk/"
+    },
+    {
+      "id": "nhjtkew",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-10-03T14:18:08+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.494,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nwx396/if_asus_vivobook_16_oled_for_creators_come_below/nhjtkew/"
+    },
+    {
+      "id": "nhk80nh",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-10-03T15:28:26+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1nwx396/if_asus_vivobook_16_oled_for_creators_come_below/nhk80nh/"
+    },
+    {
+      "id": "1npancf",
+      "type": "post",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-24T12:21:29+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.551,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1npancf/asus_vivobook_s16_intel_core_ultra_5_worth_it_to/"
+    },
+    {
+      "id": "nfxpi9r",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-24T12:25:11+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1npancf/asus_vivobook_s16_intel_core_ultra_5_worth_it_to/nfxpi9r/"
+    },
+    {
+      "id": "nfxr6mq",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-24T12:35:34+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1npancf/asus_vivobook_s16_intel_core_ultra_5_worth_it_to/nfxr6mq/"
+    },
+    {
+      "id": "1ntn39m",
+      "type": "post",
+      "subreddit": "UnboxParadigm",
+      "created_utc": "2025-09-29T16:44:27+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.931,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/UnboxParadigm/comments/1ntn39m/ideapad_pro_5_vs_asus_vivobook_s14s16/"
+    },
+    {
+      "id": "nguwvrk",
+      "type": "comment",
+      "subreddit": "UnboxParadigm",
+      "created_utc": "2025-09-29T17:07:46+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/UnboxParadigm/comments/1ntn39m/ideapad_pro_5_vs_asus_vivobook_s14s16/nguwvrk/"
+    },
+    {
+      "id": "1nd7eyy",
+      "type": "post",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-10T07:07:53+00:00",
+      "score": 6,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.1,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nd7eyy/black_strip_in_asus_vivobook_15/"
+    },
+    {
+      "id": "ndesa58",
+      "type": "comment",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-10T07:56:59+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nd7eyy/black_strip_in_asus_vivobook_15/ndesa58/"
+    },
+    {
+      "id": "ndf5lnb",
+      "type": "comment",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-10T10:07:36+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nd7eyy/black_strip_in_asus_vivobook_15/ndf5lnb/"
+    },
+    {
+      "id": "ndf6pc2",
+      "type": "comment",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-10T10:17:21+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nd7eyy/black_strip_in_asus_vivobook_15/ndf6pc2/"
+    },
+    {
+      "id": "1njjpta",
+      "type": "post",
+      "subreddit": "dubaiclassifieds",
+      "created_utc": "2025-09-17T17:34:58+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.836,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/dubaiclassifieds/comments/1njjpta/wts_asus_vivobook_15/"
+    },
+    {
+      "id": "1nq5rc6",
+      "type": "post",
+      "subreddit": "vitbhopal",
+      "created_utc": "2025-09-25T12:44:00+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.963,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/vitbhopal/comments/1nq5rc6/help_me_choose_lenovo_ideapad_vs_asus_vivobook_16/"
+    },
+    {
+      "id": "ng4mh96",
+      "type": "comment",
+      "subreddit": "vitbhopal",
+      "created_utc": "2025-09-25T13:57:51+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/vitbhopal/comments/1nq5rc6/help_me_choose_lenovo_ideapad_vs_asus_vivobook_16/ng4mh96/"
+    },
+    {
+      "id": "ng4pqvm",
+      "type": "comment",
+      "subreddit": "vitbhopal",
+      "created_utc": "2025-09-25T14:13:54+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/vitbhopal/comments/1nq5rc6/help_me_choose_lenovo_ideapad_vs_asus_vivobook_16/ng4pqvm/"
+    },
+    {
+      "id": "ng8vzf4",
+      "type": "comment",
+      "subreddit": "vitbhopal",
+      "created_utc": "2025-09-26T03:31:41+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/vitbhopal/comments/1nq5rc6/help_me_choose_lenovo_ideapad_vs_asus_vivobook_16/ng8vzf4/"
+    },
+    {
+      "id": "1ne0i3w",
+      "type": "post",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-09-11T05:25:04+00:00",
+      "score": 6,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1ne0i3w/thoughts_on_this_asus_vivobook_x16/"
+    },
+    {
+      "id": "ndl59ff",
+      "type": "comment",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-09-11T05:39:58+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1ne0i3w/thoughts_on_this_asus_vivobook_x16/ndl59ff/"
+    },
+    {
+      "id": "ndl68lx",
+      "type": "comment",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-09-11T05:48:16+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.9,
+      "intent": "feature request",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1ne0i3w/thoughts_on_this_asus_vivobook_x16/ndl68lx/"
+    },
+    {
+      "id": "1nrm8yo",
+      "type": "post",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-27T04:38:55+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.134,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nrm8yo/2025_asus_vivobook_16/"
+    },
+    {
+      "id": "ngfyowp",
+      "type": "comment",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-27T07:15:33+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.143,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nrm8yo/2025_asus_vivobook_16/ngfyowp/"
+    },
+    {
+      "id": "1nxzfr9",
+      "type": "post",
+      "subreddit": "lowendgaming",
+      "created_utc": "2025-10-04T17:05:32+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.785,
+      "intent": "usage tip",
+      "themes": [],
+      "permalink": "https://reddit.com/r/lowendgaming/comments/1nxzfr9/what_games_can_i_play_on_asus_vivobook_go_15/"
+    },
+    {
+      "id": "nhqy5ej",
+      "type": "comment",
+      "subreddit": "lowendgaming",
+      "created_utc": "2025-10-04T17:12:55+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.813,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/lowendgaming/comments/1nxzfr9/what_games_can_i_play_on_asus_vivobook_go_15/nhqy5ej/"
+    },
+    {
+      "id": "nhqza6p",
+      "type": "comment",
+      "subreddit": "lowendgaming",
+      "created_utc": "2025-10-04T17:18:21+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.258,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/lowendgaming/comments/1nxzfr9/what_games_can_i_play_on_asus_vivobook_go_15/nhqza6p/"
+    },
+    {
+      "id": "1np94z4",
+      "type": "post",
+      "subreddit": "TechPop",
+      "created_utc": "2025-09-24T11:02:25+00:00",
+      "score": 8,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.865,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechPop/comments/1np94z4/asus_vivobook_s14_horrible_to_the_power_infinity/"
+    },
+    {
+      "id": "1ngbft6",
+      "type": "post",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-13T23:03:44+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.928,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1ngbft6/asus_vivobook_s14_with_snapdragon_x_processor_is/"
+    },
+    {
+      "id": "ne3kkhb",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-14T02:10:30+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1ngbft6/asus_vivobook_s14_with_snapdragon_x_processor_is/ne3kkhb/"
+    },
+    {
+      "id": "ne4at3d",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-09-14T05:20:09+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.934,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1ngbft6/asus_vivobook_s14_with_snapdragon_x_processor_is/ne4at3d/"
+    },
+    {
+      "id": "1nqy5zv",
+      "type": "post",
+      "subreddit": "TheLaptopGuide",
+      "created_utc": "2025-09-26T10:51:49+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.572,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TheLaptopGuide/comments/1nqy5zv/enable_intel_arc_130t140t_igpu_on_the_asus/"
+    },
+    {
+      "id": "1nl4nr7",
+      "type": "post",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-19T14:11:29+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.358,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nl4nr7/my_asus_vivobook_16x_laptop_hinge_is_breaking_for/"
+    },
+    {
+      "id": "nf32g95",
+      "type": "comment",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-19T15:18:53+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nl4nr7/my_asus_vivobook_16x_laptop_hinge_is_breaking_for/nf32g95/"
+    },
+    {
+      "id": "1nmgxs9",
+      "type": "post",
+      "subreddit": "LaptopDeals",
+      "created_utc": "2025-09-21T02:55:29+00:00",
+      "score": 15,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDeals/comments/1nmgxs9/ebay_asus_vivobook_s_15_laptop_156_28k_2880_x/"
+    },
+    {
+      "id": "nfd3o86",
+      "type": "comment",
+      "subreddit": "LaptopDeals",
+      "created_utc": "2025-09-21T04:01:46+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.769,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDeals/comments/1nmgxs9/ebay_asus_vivobook_s_15_laptop_156_28k_2880_x/nfd3o86/"
+    },
+    {
+      "id": "1npgjoy",
+      "type": "post",
+      "subreddit": "Fedora",
+      "created_utc": "2025-09-24T16:18:28+00:00",
+      "score": 4,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.357,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Fedora/comments/1npgjoy/no_wifi_on_asus_vivobook_14x_fedora_42_kde_live/"
+    },
+    {
+      "id": "1nq6zlh",
+      "type": "post",
+      "subreddit": "BangaloreMarketplace",
+      "created_utc": "2025-09-25T13:36:54+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.975,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/BangaloreMarketplace/comments/1nq6zlh/for_sale_asus_vivobook_s15_oled_laptop/"
+    },
+    {
+      "id": "1nskfoa",
+      "type": "post",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-28T09:56:47+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.593,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nskfoa/is_the_asus_vivobook_rtx_2050_good_for_uni_and/"
+    },
+    {
+      "id": "ngmjud9",
+      "type": "comment",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-28T10:09:22+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.7,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nskfoa/is_the_asus_vivobook_rtx_2050_good_for_uni_and/ngmjud9/"
+    },
+    {
+      "id": "ngmkkpw",
+      "type": "comment",
+      "subreddit": "laptops",
+      "created_utc": "2025-09-28T10:16:39+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/laptops/comments/1nskfoa/is_the_asus_vivobook_rtx_2050_good_for_uni_and/ngmkkpw/"
+    },
+    {
+      "id": "1ndpkrg",
+      "type": "post",
+      "subreddit": "FuckFlipkart",
+      "created_utc": "2025-09-10T20:36:42+00:00",
+      "score": 4,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.972,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/FuckFlipkart/comments/1ndpkrg/asus_vivobook_s15_oled_from_flipkart_came/"
+    },
+    {
+      "id": "ndl8r3y",
+      "type": "comment",
+      "subreddit": "FuckFlipkart",
+      "created_utc": "2025-09-11T06:09:56+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.361,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/FuckFlipkart/comments/1ndpkrg/asus_vivobook_s15_oled_from_flipkart_came/ndl8r3y/"
+    },
+    {
+      "id": "1nwn5u3",
+      "type": "post",
+      "subreddit": "computer",
+      "created_utc": "2025-10-03T02:20:58+00:00",
+      "score": 254,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.976,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/computer/comments/1nwn5u3/what_can_i_do_with_my_old_laptop_for_when_windows/"
+    },
+    {
+      "id": "nhh85h8",
+      "type": "comment",
+      "subreddit": "computer",
+      "created_utc": "2025-10-03T02:32:35+00:00",
+      "score": 169,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.224,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/computer/comments/1nwn5u3/what_can_i_do_with_my_old_laptop_for_when_windows/nhh85h8/"
+    },
+    {
+      "id": "nhhaw3z",
+      "type": "comment",
+      "subreddit": "computer",
+      "created_utc": "2025-10-03T02:49:12+00:00",
+      "score": 37,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/computer/comments/1nwn5u3/what_can_i_do_with_my_old_laptop_for_when_windows/nhhaw3z/"
+    },
+    {
+      "id": "nhhebn7",
+      "type": "comment",
+      "subreddit": "computer",
+      "created_utc": "2025-10-03T03:10:58+00:00",
+      "score": 11,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.882,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/computer/comments/1nwn5u3/what_can_i_do_with_my_old_laptop_for_when_windows/nhhebn7/"
+    },
+    {
+      "id": "nhhh0cf",
+      "type": "comment",
+      "subreddit": "computer",
+      "created_utc": "2025-10-03T03:28:49+00:00",
+      "score": 11,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.853,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/computer/comments/1nwn5u3/what_can_i_do_with_my_old_laptop_for_when_windows/nhhh0cf/"
+    },
+    {
+      "id": "1nkscqr",
+      "type": "post",
+      "subreddit": "ASUS",
+      "created_utc": "2025-09-19T03:03:13+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.812,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nkscqr/asus_vivobook_go_15_microphone_not_working/"
+    },
+    {
+      "id": "1ngzlfo",
+      "type": "post",
+      "subreddit": "AMDLaptops",
+      "created_utc": "2025-09-14T18:56:47+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/AMDLaptops/comments/1ngzlfo/thoughts_on_asus_vivobook_s_16_m5606/"
+    },
+    {
+      "id": "neecvvl",
+      "type": "comment",
+      "subreddit": "AMDLaptops",
+      "created_utc": "2025-09-15T19:24:03+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.537,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/AMDLaptops/comments/1ngzlfo/thoughts_on_asus_vivobook_s_16_m5606/neecvvl/"
+    },
+    {
+      "id": "1nvofue",
+      "type": "post",
+      "subreddit": "ASUS",
+      "created_utc": "2025-10-01T23:46:40+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.35,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1nvofue/asus_vivobook_pro_15_oled_m3500q_wont_start_after/"
+    },
+    {
+      "id": "1o15zn9",
+      "type": "post",
+      "subreddit": "computadores",
+      "created_utc": "2025-10-08T09:41:33+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.296,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/computadores/comments/1o15zn9/asus_vivobook_go_15_ou_vaio_fe16/"
+    },
+    {
+      "id": "1o15xy9",
+      "type": "post",
+      "subreddit": "ASUS",
+      "created_utc": "2025-10-08T09:38:37+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.075,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1o15xy9/asus_vivobook_15_and_roblox/"
+    },
+    {
+      "id": "niea24m",
+      "type": "comment",
+      "subreddit": "ASUS",
+      "created_utc": "2025-10-08T09:57:14+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.884,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1o15xy9/asus_vivobook_15_and_roblox/niea24m/"
+    },
+    {
+      "id": "1o0xfqk",
+      "type": "post",
+      "subreddit": "SuggestALaptop",
+      "created_utc": "2025-10-08T01:28:46+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.84,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/SuggestALaptop/comments/1o0xfqk/need_advice_asus_vivobook_x1404va_fan_issue/"
+    },
+    {
+      "id": "1nneb8p",
+      "type": "post",
+      "subreddit": "developersIndia",
+      "created_utc": "2025-09-22T05:41:41+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/developersIndia/comments/1nneb8p/lenovo_ideapad_or_asus_vivobook_which_one_is/"
+    },
+    {
+      "id": "nfk9njl",
+      "type": "comment",
+      "subreddit": "developersIndia",
+      "created_utc": "2025-09-22T07:43:17+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.378,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/developersIndia/comments/1nneb8p/lenovo_ideapad_or_asus_vivobook_which_one_is/nfk9njl/"
+    },
+    {
+      "id": "nfpjzrf",
+      "type": "comment",
+      "subreddit": "developersIndia",
+      "created_utc": "2025-09-23T03:14:07+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/developersIndia/comments/1nneb8p/lenovo_ideapad_or_asus_vivobook_which_one_is/nfpjzrf/"
+    }
+  ]
+}

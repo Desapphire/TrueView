@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - TrueView Sentiment Analysis</title>
+    <link rel="stylesheet" href="homestyles.css">
+    <link rel="stylesheet" href="dashboardstyles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">TrueView</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link active" data-section="dashboard">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link" data-section="about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="results.html" class="nav-link" data-section="results">Result</a>
+                </li>
+                <li class="nav-item">
+                    <a href="settings.html" class="nav-link" data-section="settings">Settings</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main class="page-content">
+        <h1 class="page-title">Home</h1>
+        <p class="page-subtitle">Real-time Sentiment Analysis Overview</p>
+
+        <div class="dashboard-grid">
+            <!-- Total Posts Analyzed -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">
+                        <span class="card-icon">📊</span>
+                        Posts Analyzed
+                    </div>
+                </div>
+                <div class="card-value" id="totalPosts">--</div>
+                <div class="card-change neutral-change" id="postsChange">
+                    Loading...
+                </div>
+            </div>
+
+            <!-- Sentiment Distribution -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">
+                        <span class="card-icon">😊</span>
+                        Positive Sentiment
+                    </div>
+                </div>
+                <div class="card-value" id="positiveSentiment">--</div>
+                <div class="card-change neutral-change" id="sentimentChange">
+                    Loading...
+                </div>
+            </div>
+
+            <!-- Backend Status -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">
+                        <span class="card-icon">⚡</span>
+                        Backend Status
+                    </div>
+                </div>
+                <div class="card-value" id="backendStatus">--</div>
+                <div style="font-size: 1rem; opacity: 0.8;" id="backendInfo">Checking...</div>
+                <div class="card-change neutral-change" id="statusChange">
+                    ➡️ Connecting...
+                </div>
+            </div>
+
+            <!-- Package Version -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">
+                        <span class="card-icon">🎯</span>
+                        Package Version
+                    </div>
+                </div>
+                <div class="card-value" id="packageVersion">--</div>
+                <div class="card-change neutral-change" id="versionInfo">
+                    Loading...
+                </div>
+            </div>
+
+            <!-- Categories -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">
+                        <span class="card-icon">🌐</span>
+                        Categories
+                    </div>
+                </div>
+                <div class="card-value" id="categoriesCount">--</div>
+                <div style="font-size: 1rem; opacity: 0.8;" id="categoriesInfo">Loading...</div>
+                <div class="card-change neutral-change" id="categoriesChange">
+                    ➡️ Fetching data...
+                </div>
+            </div>
+
+            <!-- System Status -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">
+                        <span class="card-icon">💚</span>
+                        System Status
+                    </div>
+                </div>
+                <div style="text-align: center; margin: 20px 0;">
+                    <svg class="progress-ring" viewBox="0 0 120 120">
+                        <circle class="progress-ring-circle" cx="60" cy="60" r="50"></circle>
+                        <circle class="progress-ring-progress" cx="60" cy="60" r="50"></circle>
+                    </svg>
+                </div>
+                <div style="text-align: center;">
+                    <div class="card-value" style="font-size: 1.5rem;" id="systemStatus">--</div>
+                    <div style="font-size: 1rem; opacity: 0.8;" id="systemInfo">Checking...</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Search Form -->
+        <div class="sentiment-form-container">
+            <div class="form-card">
+                <h3 class="form-title">
+                    <span class="form-icon">🔍</span>
+                    Search Product Sentiment
+                </h3>
+                <div class="form-description">
+                    Enter a product name to analyze sentiment from Reddit discussions (e.g., "iPhone 15", "Ryzen 5600X")
+                </div>
+                
+                <div class="input-group">
+                    <input 
+                        type="text"
+                        id="productInput" 
+                        class="sentiment-textarea" 
+                        placeholder="Enter product name... (e.g., 'iPhone 15', 'AMD Ryzen 5 5600X', 'Tesla Model 3')" 
+                        maxlength="200"
+                        style="height: 60px; resize: none; padding: 15px;">
+                    </input>
+                </div>
+                
+                <button class="analyze-btn" onclick="analyzeProductDashboard()">
+                    <span class="btn-icon">🔍</span>
+                    Search Product
+                </button>
+            </div>
+        </div>
+
+
+        <!-- Quick Actions -->
+        <div class="quick-actions">
+            <a href="results.html" class="action-card">
+                <span class="action-icon">📈</span>
+                <div class="action-title">View Results</div>
+                <div class="action-description">See detailed analysis results</div>
+            </a>
+
+            <a href="#" class="action-card" onclick="startAnalysis()">
+                <span class="action-icon">🔍</span>
+                <div class="action-title">Start Analysis</div>
+                <div class="action-description">Begin new sentiment analysis</div>
+            </a>
+
+            <a href="#" class="action-card" onclick="exportData()">
+                <span class="action-icon">📥</span>
+                <div class="action-title">Export Data</div>
+                <div class="action-description">Download analysis results</div>
+            </a>
+
+            <a href="settings.html" class="action-card">
+                <span class="action-icon">⚙️</span>
+                <div class="action-title">Settings</div>
+                <div class="action-description">Configure analysis parameters</div>
+            </a>
+
+            <a href="#" class="action-card" onclick="viewLogs()">
+                <span class="action-icon">📋</span>
+                <div class="action-title">System Logs</div>
+                <div class="action-description">Monitor system activity</div>
+            </a>
+
+            <a href="#" class="action-card" onclick="refreshData()">
+                <span class="action-icon">🔄</span>
+                <div class="action-title">Refresh</div>
+                <div class="action-description">Update home data</div>
+            </a>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="recent-activity">
+            <div class="activity-header">
+                <span>🕐</span>
+                Recent Activity
+            </div>
+            <div class="activity-list">
+                <div class="activity-item analysis">
+                    <span>🤖</span>
+                    <div>
+                        <div>Completed sentiment analysis on 127 new posts</div>
+                        <div style="font-size: 0.9rem; opacity: 0.8;">r/technology • 92% accuracy</div>
+                    </div>
+                    <div class="activity-time">2 min ago</div>
+                </div>
+
+                <div class="activity-item collection">
+                    <span>📡</span>
+                    <div>
+                        <div>Data collection from Reddit API completed</div>
+                        <div style="font-size: 0.9rem; opacity: 0.8;">1,247 posts collected from 12 subreddits</div>
+                    </div>
+                    <div class="activity-time">15 min ago</div>
+                </div>
+
+                <div class="activity-item export">
+                    <span>📊</span>
+                    <div>
+                        <div>Analysis report exported successfully</div>
+                        <div style="font-size: 0.9rem; opacity: 0.8;">CSV format • 2.3 MB</div>
+                    </div>
+                    <div class="activity-time">1 hour ago</div>
+                </div>
+
+                <div class="activity-item analysis">
+                    <span>⚡</span>
+                    <div>
+                        <div>Model training completed with improved accuracy</div>
+                        <div style="font-size: 0.9rem; opacity: 0.8;">TF-IDF model • 92.5% accuracy (+1.2%)</div>
+                    </div>
+                    <div class="activity-time">3 hours ago</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-brand">
+                    <h3 class="footer-title">TrueView</h3>
+                    <p class="footer-description">Advanced sentiment analysis platform for social media insights and Reddit data analysis.</p>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="dashboard.html" class="footer-link">Home</a></li>
+                    <li><a href="about.html" class="footer-link">About</a></li>
+                    <li><a href="results.html" class="footer-link">Results</a></li>
+                    <li><a href="settings.html" class="footer-link">Settings</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="#" class="footer-link">Documentation</a></li>
+                    <li><a href="#" class="footer-link">API Guide</a></li>
+                    <li><a href="#" class="footer-link">Tutorials</a></li>
+                    <li><a href="https://github.com/Desapphire/Sentiment_Analysis_on_social_media_data" target="_blank" class="footer-link">GitHub</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Support</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:support.trueview@gmail.com" class="footer-link">📧 Email Support</a></li>
+                    <li><a href="mailto:features.trueview@gmail.com" class="footer-link">💡 Feature Requests</a></li>
+                    <li><a href="#" class="footer-link">📚 Help Center</a></li>
+                    <li><a href="#" class="footer-link">🐛 Report Issues</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <div class="footer-copyright">
+                    <p>&copy; 2025 TrueView Analytics. Open Source Project.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/Desapphire/Sentiment_Analysis_on_social_media_data" target="_blank" class="social-link" title="GitHub">
+                        <span>⭐</span>
+                    </a>
+                    <a href="#" class="social-link" title="Documentation">
+                        <span>📖</span>
+                    </a>
+                    <a href="mailto:support.trueview@gmail.com" class="social-link" title="Contact">
+                        <span>✉️</span>
+                    </a>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="api.js"></script>
+    <script src="homejs.js"></script>
+    <script src="dashboardjs.js"></script>
+</body>
+</html>

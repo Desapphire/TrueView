@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "product": "iPhone 15",
+    "time_window": "last 30 days",
+    "sample_size": 8,
+    "subreddits": [
+      "apple",
+      "iphone",
+      "technology"
+    ]
+  },
+  "summary": {
+    "overall_sentiment_distribution": {
+      "positive": 7,
+      "neutral": 1,
+      "negative": 0
+    },
+    "avg_sentiment_score": 0.627,
+    "top_phrases": {
+      "positive": [
+        "12 worth",
+        "12 worth 800",
+        "15 battery",
+        "15 pro",
+        "15 pro tip",
+        "15 vs",
+        "15 worth",
+        "15 worth price",
+        "battery life",
+        "iphone 15"
+      ],
+      "neutral": [
+        "15 overheating",
+        "15 overheating issues",
+        "experiencing overheating",
+        "experiencing overheating gets",
+        "gets really",
+        "gets really hot",
+        "hot charging",
+        "iphone 15",
+        "iphone 15 overheating",
+        "issues experiencing"
+      ],
+      "negative": []
+    },
+    "themes": [
+      {
+        "name": "battery life",
+        "volume": 2,
+        "sentiment_mix": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0
+        },
+        "insights": []
+      },
+      {
+        "name": "price",
+        "volume": 2,
+        "sentiment_mix": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0
+        },
+        "insights": []
+      },
+      {
+        "name": "camera",
+        "volume": 1,
+        "sentiment_mix": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0
+        },
+        "insights": []
+      },
+      {
+        "name": "display",
+        "volume": 1,
+        "sentiment_mix": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0
+        },
+        "insights": []
+      },
+      {
+        "name": "design",
+        "volume": 1,
+        "sentiment_mix": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0
+        },
+        "insights": []
+      }
+    ],
+    "trend_by_day": [
+      {
+        "date": "2025-10-01",
+        "count": 1,
+        "avg_sentiment": 0.751
+      },
+      {
+        "date": "2025-10-02",
+        "count": 1,
+        "avg_sentiment": 0.487
+      },
+      {
+        "date": "2025-10-03",
+        "count": 1,
+        "avg_sentiment": 0.859
+      },
+      {
+        "date": "2025-10-04",
+        "count": 1,
+        "avg_sentiment": 0.0
+      },
+      {
+        "date": "2025-10-05",
+        "count": 1,
+        "avg_sentiment": 0.44
+      },
+      {
+        "date": "2025-10-06",
+        "count": 1,
+        "avg_sentiment": 0.811
+      },
+      {
+        "date": "2025-10-07",
+        "count": 1,
+        "avg_sentiment": 0.872
+      },
+      {
+        "date": "2025-10-08",
+        "count": 1,
+        "avg_sentiment": 0.599
+      }
+    ],
+    "actions": {
+      "fix_first": [],
+      "amplify": [
+        "Just got the new iPhone 15 - battery life is amazing! Ive been using it for a week and the battery e...",
+        "Love the new design! Feels premium and the titanium frame is gorgeous....",
+        "The camera quality is absolutely stunning. Best phone camera Ive ever used...."
+      ]
+    }
+  },
+  "quotes": [
+    {
+      "sentiment": "positive",
+      "excerpt": "iPhone 15 Pro tip disable this feature to save battery Turn off always-on display to extend battery life significantly.",
+      "permalink": "https://reddit.com/r/iphone/demo6"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Just got the new iPhone 15 - battery life is amazing! Ive been using it for a week and the battery easily lasts all day. Very impressed.",
+      "permalink": "https://reddit.com/r/technology/demo1"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Love the new design! Feels premium and the titanium frame is gorgeous.",
+      "permalink": "https://reddit.com/r/apple/demo7"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "iPhone 15 overheating issues Anyone else experiencing overheating? Mine gets really hot during charging.",
+      "permalink": "https://reddit.com/r/apple/demo2"
+    }
+  ],
+  "items_scored": [
+    {
+      "id": "demo1",
+      "type": "post",
+      "subreddit": "technology",
+      "created_utc": "2025-10-07T07:56:19.861423+00:00",
+      "score": 45,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.872,
+      "intent": "praise",
+      "themes": [
+        "battery life"
+      ],
+      "permalink": "https://reddit.com/r/technology/demo1"
+    },
+    {
+      "id": "demo2",
+      "type": "post",
+      "subreddit": "apple",
+      "created_utc": "2025-10-04T07:56:19.861423+00:00",
+      "score": 32,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/apple/demo2"
+    },
+    {
+      "id": "demo3",
+      "type": "comment",
+      "subreddit": "iphone",
+      "created_utc": "2025-10-06T07:56:19.861423+00:00",
+      "score": 28,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.811,
+      "intent": "praise",
+      "themes": [
+        "camera"
+      ],
+      "permalink": "https://reddit.com/r/iphone/demo3"
+    },
+    {
+      "id": "demo4",
+      "type": "post",
+      "subreddit": "apple",
+      "created_utc": "2025-10-02T07:56:19.861423+00:00",
+      "score": 15,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.487,
+      "intent": "other",
+      "themes": [
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/apple/demo4"
+    },
+    {
+      "id": "demo5",
+      "type": "comment",
+      "subreddit": "technology",
+      "created_utc": "2025-10-05T07:56:19.861423+00:00",
+      "score": 22,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [
+        "price"
+      ],
+      "permalink": "https://reddit.com/r/technology/demo5"
+    },
+    {
+      "id": "demo6",
+      "type": "post",
+      "subreddit": "iphone",
+      "created_utc": "2025-10-08T07:56:19.861423+00:00",
+      "score": 67,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.599,
+      "intent": "usage tip",
+      "themes": [
+        "battery life",
+        "display"
+      ],
+      "permalink": "https://reddit.com/r/iphone/demo6"
+    },
+    {
+      "id": "demo7",
+      "type": "comment",
+      "subreddit": "apple",
+      "created_utc": "2025-10-03T07:56:19.861423+00:00",
+      "score": 41,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.859,
+      "intent": "praise",
+      "themes": [
+        "design"
+      ],
+      "permalink": "https://reddit.com/r/apple/demo7"
+    },
+    {
+      "id": "demo8",
+      "type": "post",
+      "subreddit": "technology",
+      "created_utc": "2025-10-01T07:56:19.861423+00:00",
+      "score": 19,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.751,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/technology/demo8"
+    }
+  ]
+}

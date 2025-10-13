@@ -1,0 +1,1418 @@
+{
+  "meta": {
+    "product": "realme 15 Pro 5G",
+    "time_window": "last 30 days",
+    "sample_size": 99,
+    "subreddits": [
+      "all"
+    ]
+  },
+  "summary": {
+    "overall_sentiment_distribution": {
+      "positive": 50,
+      "neutral": 32,
+      "negative": 17
+    },
+    "avg_sentiment_score": 0.149,
+    "top_phrases": {
+      "positive": [
+        "15 pro",
+        "antutu score",
+        "antutu score million",
+        "million points",
+        "million points video",
+        "points video",
+        "realme 15",
+        "score million",
+        "score million points",
+        "snapdragon gen"
+      ],
+      "neutral": [
+        "15 pro",
+        "17 pro",
+        "bech rahe",
+        "pro vs",
+        "rahe hai",
+        "realme 15",
+        "realme 15 pro",
+        "vs iphone",
+        "vs iphone air",
+        "wifi 5g"
+      ],
+      "negative": [
+        "15 pro",
+        "17 pro",
+        "iphone 15",
+        "iphone 15 pro",
+        "iphone 17",
+        "iphone 17 pro",
+        "pro max",
+        "week pretty",
+        "week pretty exclusively",
+        "wht bullshit"
+      ]
+    },
+    "themes": [],
+    "trend_by_day": [
+      {
+        "date": "2025-09-13",
+        "count": 1,
+        "avg_sentiment": 0.996
+      },
+      {
+        "date": "2025-09-14",
+        "count": 14,
+        "avg_sentiment": 0.158
+      },
+      {
+        "date": "2025-09-15",
+        "count": 10,
+        "avg_sentiment": 0.242
+      },
+      {
+        "date": "2025-09-16",
+        "count": 5,
+        "avg_sentiment": 0.165
+      },
+      {
+        "date": "2025-09-17",
+        "count": 1,
+        "avg_sentiment": 0.96
+      },
+      {
+        "date": "2025-09-18",
+        "count": 2,
+        "avg_sentiment": 0.22
+      },
+      {
+        "date": "2025-09-19",
+        "count": 6,
+        "avg_sentiment": 0.143
+      },
+      {
+        "date": "2025-09-20",
+        "count": 6,
+        "avg_sentiment": -0.13
+      },
+      {
+        "date": "2025-09-21",
+        "count": 2,
+        "avg_sentiment": 0.841
+      },
+      {
+        "date": "2025-09-22",
+        "count": 1,
+        "avg_sentiment": -0.236
+      },
+      {
+        "date": "2025-09-23",
+        "count": 2,
+        "avg_sentiment": 0.498
+      },
+      {
+        "date": "2025-09-24",
+        "count": 1,
+        "avg_sentiment": 0.0
+      },
+      {
+        "date": "2025-09-25",
+        "count": 4,
+        "avg_sentiment": 0.195
+      },
+      {
+        "date": "2025-09-27",
+        "count": 2,
+        "avg_sentiment": 0.99
+      },
+      {
+        "date": "2025-09-28",
+        "count": 4,
+        "avg_sentiment": 0.55
+      },
+      {
+        "date": "2025-09-29",
+        "count": 3,
+        "avg_sentiment": 0.217
+      },
+      {
+        "date": "2025-09-30",
+        "count": 6,
+        "avg_sentiment": 0.102
+      },
+      {
+        "date": "2025-10-01",
+        "count": 6,
+        "avg_sentiment": 0.299
+      },
+      {
+        "date": "2025-10-03",
+        "count": 7,
+        "avg_sentiment": 0.205
+      },
+      {
+        "date": "2025-10-05",
+        "count": 4,
+        "avg_sentiment": 0.307
+      },
+      {
+        "date": "2025-10-08",
+        "count": 6,
+        "avg_sentiment": 0.544
+      },
+      {
+        "date": "2025-10-09",
+        "count": 6,
+        "avg_sentiment": 0.432
+      }
+    ],
+    "actions": {
+      "fix_first": [
+        "Launch day 15, 842 cycles, no charge limit except the first week, pretty much exclusively fast charg...",
+        "I think the fold for me would be a gimmick and I also have heard the fold crease gets worse with tim...",
+        "Nothing phones ? I can even run Fortnite at 90Fps Epic graphics with no lag. Why wont freefire 120 w..."
+      ],
+      "amplify": [
+        "Nord 5 15 days review indian unit Link to my original post For context, I was considering both the 1...",
+        "Amazon Great Indian Festival 2025 Ultimate Tech Deals Master Thread Indias favorite online shopping ...",
+        "My Review of the Ulefone Power Armor 29 Pro Thermal It all started with my previous phone the Realme..."
+      ]
+    }
+  },
+  "quotes": [
+    {
+      "sentiment": "positive",
+      "excerpt": "Nord 5 15 days review indian unit Link to my original post For context, I was considering both the 13R the Nord 5 for my purchase but when i realised that i didnt need the performance of the 8gen3 I s...",
+      "permalink": "https://reddit.com/r/oneplusnord/comments/1o13udi/nord_5_15_days_review_indian_unit/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Traded my 15 Pro Max last month for a Fold 7...now back to the Apple with the Air. August 1st I left Apple after being in the ecosystem since the 3GS for the Galaxy Fold 7. I love the phone. Love its ...",
+      "permalink": "https://reddit.com/r/IphoneAir/comments/1nh6mdf/traded_my_15_pro_max_last_month_for_a_fold_7now/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Unboxed the realme 15 Pro 5G Game of Thrones phone Ang laki ng price jump coming from the realme 15 Pro 5G PHP 20,999 intro price with same specs. Eto PHP 39,999. hehe BUT... Super limited daw. I gues...",
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1o26440/unboxed_the_realme_15_pro_5g_game_of_thrones_phone/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "iPhone 17 Pro improved connections over the iPhone 15 Pro? Has anyone moved from the iPhone 15 Pro to this iPhone 17 Pro and can confirm that the new modem and antenna placement helps with signal? Ive...",
+      "permalink": "https://reddit.com/r/iphone/comments/1nue04a/iphone_17_pro_improved_connections_over_the/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Chinese manufacturers kuch zyada hi aggressive ho gaye, Fakekart.",
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1ngkjaz/phone_bech_rahe_hai_ya_chtiya_bana_rahe_hai/ne4vsze/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Launch day 15, 842 cycles, no charge limit except the first week, pretty much exclusively fast charged wired. 88. Id say my only interesting charging habit is I dont always charge to 100, my friends a...",
+      "permalink": "https://reddit.com/r/iphone15/comments/1nlm4xe/80_charge_limit_difference_launch_day_iphone_15/nf6k39n/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "80 charge limit difference, launch day iPhone 15 Pro Maxs",
+      "permalink": "https://reddit.com/r/iphone15/comments/1nlm4xe/80_charge_limit_difference_launch_day_iphone_15/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "WiFi and 5g speeds xiaomi 17 pro vs iPhone air So compared the xiaomi 17 pro vs iPhone air for both WiFi and 5g speeds 1st image is WiFi and second image is 5g. Lets go!",
+      "permalink": "https://reddit.com/r/XiaomiGlobal/comments/1nwv91i/wifi_and_5g_speeds_xiaomi_17_pro_vs_iphone_air/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "Switch from an I Phone 15 Pro I have never used an Android before i just wanted something different",
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1nt0cld/switch_from_an_i_phone_15_pro/"
+    }
+  ],
+  "items_scored": [
+    {
+      "id": "1o26440",
+      "type": "post",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-10-09T13:35:40+00:00",
+      "score": 62,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.459,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1o26440/unboxed_the_realme_15_pro_5g_game_of_thrones_phone/"
+    },
+    {
+      "id": "nilhi8x",
+      "type": "comment",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-10-09T13:51:47+00:00",
+      "score": 20,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1o26440/unboxed_the_realme_15_pro_5g_game_of_thrones_phone/nilhi8x/"
+    },
+    {
+      "id": "nim17mx",
+      "type": "comment",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-10-09T15:31:37+00:00",
+      "score": 10,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1o26440/unboxed_the_realme_15_pro_5g_game_of_thrones_phone/nim17mx/"
+    },
+    {
+      "id": "nily3ov",
+      "type": "comment",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-10-09T15:16:17+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.718,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1o26440/unboxed_the_realme_15_pro_5g_game_of_thrones_phone/nily3ov/"
+    },
+    {
+      "id": "nimcgdq",
+      "type": "comment",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-10-09T16:27:06+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.718,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1o26440/unboxed_the_realme_15_pro_5g_game_of_thrones_phone/nimcgdq/"
+    },
+    {
+      "id": "1nyh71q",
+      "type": "post",
+      "subreddit": "CMFTech",
+      "created_utc": "2025-10-05T06:49:40+00:00",
+      "score": 4,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/CMFTech/comments/1nyh71q/cmf_phone_2_pro_at_145koriginal18k_vs_realme_15/"
+    },
+    {
+      "id": "nhuvpw9",
+      "type": "comment",
+      "subreddit": "CMFTech",
+      "created_utc": "2025-10-05T08:03:00+00:00",
+      "score": 11,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.061,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/CMFTech/comments/1nyh71q/cmf_phone_2_pro_at_145koriginal18k_vs_realme_15/nhuvpw9/"
+    },
+    {
+      "id": "nhuq61c",
+      "type": "comment",
+      "subreddit": "CMFTech",
+      "created_utc": "2025-10-05T07:09:07+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.309,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/CMFTech/comments/1nyh71q/cmf_phone_2_pro_at_145koriginal18k_vs_realme_15/nhuq61c/"
+    },
+    {
+      "id": "nhuxe8w",
+      "type": "comment",
+      "subreddit": "CMFTech",
+      "created_utc": "2025-10-05T08:19:19+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.979,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/CMFTech/comments/1nyh71q/cmf_phone_2_pro_at_145koriginal18k_vs_realme_15/nhuxe8w/"
+    },
+    {
+      "id": "1nidfpx",
+      "type": "post",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-09-16T10:10:45+00:00",
+      "score": 14,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1nidfpx/realme_15_pro_5g_starting_preorder_price_in_ph/"
+    },
+    {
+      "id": "nei42em",
+      "type": "comment",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-09-16T10:54:25+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.431,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1nidfpx/realme_15_pro_5g_starting_preorder_price_in_ph/nei42em/"
+    },
+    {
+      "id": "nejhxl0",
+      "type": "comment",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-09-16T15:36:37+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1nidfpx/realme_15_pro_5g_starting_preorder_price_in_ph/nejhxl0/"
+    },
+    {
+      "id": "1npxxxd",
+      "type": "post",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-25T04:55:05+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1npxxxd/got_realme_p3_pro_for_16999_good_option_for_1517k/"
+    },
+    {
+      "id": "ng2ymub",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-25T06:04:35+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1npxxxd/got_realme_p3_pro_for_16999_good_option_for_1517k/ng2ymub/"
+    },
+    {
+      "id": "ng2rg5h",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-25T05:01:39+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.637,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1npxxxd/got_realme_p3_pro_for_16999_good_option_for_1517k/ng2rg5h/"
+    },
+    {
+      "id": "ng34bt0",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-25T06:58:06+00:00",
+      "score": 4,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.296,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1npxxxd/got_realme_p3_pro_for_16999_good_option_for_1517k/ng34bt0/"
+    },
+    {
+      "id": "1nntort",
+      "type": "post",
+      "subreddit": "Realme",
+      "created_utc": "2025-09-22T18:00:23+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.236,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Realme/comments/1nntort/got_an_update_for_realme_12_pro_plus_you_guys/"
+    },
+    {
+      "id": "1o1ed1i",
+      "type": "post",
+      "subreddit": "gameofthrones",
+      "created_utc": "2025-10-08T15:53:01+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.739,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/gameofthrones/comments/1o1ed1i/got_edition_of_the_realme_15_pro/"
+    },
+    {
+      "id": "1nwkyf7",
+      "type": "post",
+      "subreddit": "Realme",
+      "created_utc": "2025-10-03T00:35:06+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.718,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Realme/comments/1nwkyf7/i_got_a_realme_13_5g/"
+    },
+    {
+      "id": "1nthjye",
+      "type": "post",
+      "subreddit": "GadgetBridgeDotCom",
+      "created_utc": "2025-09-29T13:07:39+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.296,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetBridgeDotCom/comments/1nthjye/realme_15_pro_5g_game_of_thrones_edition_teased/"
+    },
+    {
+      "id": "1no3jow",
+      "type": "post",
+      "subreddit": "Domundi",
+      "created_utc": "2025-09-23T00:43:10+00:00",
+      "score": 6,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Domundi/comments/1no3jow/realme_15_pro_5g_lattekim/"
+    },
+    {
+      "id": "1nhhf9k",
+      "type": "post",
+      "subreddit": "NewsTH",
+      "created_utc": "2025-09-15T09:44:04+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.984,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/NewsTH/comments/1nhhf9k/get_ready_to_meet_the_realme_15_series_a_musthave/"
+    },
+    {
+      "id": "1nhhgui",
+      "type": "post",
+      "subreddit": "Newsthai",
+      "created_utc": "2025-09-15T09:46:46+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.077,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Newsthai/comments/1nhhgui/เตรยมตวพบกบ_realme_15_series_สมารตโฟนคหปารตทตองม/"
+    },
+    {
+      "id": "1ngkjaz",
+      "type": "post",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-14T07:08:00+00:00",
+      "score": 39,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1ngkjaz/phone_bech_rahe_hai_ya_chtiya_bana_rahe_hai/"
+    },
+    {
+      "id": "ne4opxq",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-14T07:23:41+00:00",
+      "score": 82,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1ngkjaz/phone_bech_rahe_hai_ya_chtiya_bana_rahe_hai/ne4opxq/"
+    },
+    {
+      "id": "ne4vsze",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-14T08:30:12+00:00",
+      "score": 24,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.153,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1ngkjaz/phone_bech_rahe_hai_ya_chtiya_bana_rahe_hai/ne4vsze/"
+    },
+    {
+      "id": "ne4vxyt",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-14T08:31:32+00:00",
+      "score": 12,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.202,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1ngkjaz/phone_bech_rahe_hai_ya_chtiya_bana_rahe_hai/ne4vxyt/"
+    },
+    {
+      "id": "ne4xdna",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-14T08:45:30+00:00",
+      "score": 10,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1ngkjaz/phone_bech_rahe_hai_ya_chtiya_bana_rahe_hai/ne4xdna/"
+    },
+    {
+      "id": "ne4xo35",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-14T08:48:18+00:00",
+      "score": 7,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1ngkjaz/phone_bech_rahe_hai_ya_chtiya_bana_rahe_hai/ne4xo35/"
+    },
+    {
+      "id": "1o13udi",
+      "type": "post",
+      "subreddit": "oneplusnord",
+      "created_utc": "2025-10-08T07:19:27+00:00",
+      "score": 81,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.999,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/oneplusnord/comments/1o13udi/nord_5_15_days_review_indian_unit/"
+    },
+    {
+      "id": "niec4vb",
+      "type": "comment",
+      "subreddit": "oneplusnord",
+      "created_utc": "2025-10-08T10:16:54+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.625,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/oneplusnord/comments/1o13udi/nord_5_15_days_review_indian_unit/niec4vb/"
+    },
+    {
+      "id": "nidv28i",
+      "type": "comment",
+      "subreddit": "oneplusnord",
+      "created_utc": "2025-10-08T07:22:11+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/oneplusnord/comments/1o13udi/nord_5_15_days_review_indian_unit/nidv28i/"
+    },
+    {
+      "id": "nidvss5",
+      "type": "comment",
+      "subreddit": "oneplusnord",
+      "created_utc": "2025-10-08T07:29:45+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/oneplusnord/comments/1o13udi/nord_5_15_days_review_indian_unit/nidvss5/"
+    },
+    {
+      "id": "niee3is",
+      "type": "comment",
+      "subreddit": "oneplusnord",
+      "created_utc": "2025-10-08T10:34:28+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.9,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/oneplusnord/comments/1o13udi/nord_5_15_days_review_indian_unit/niee3is/"
+    },
+    {
+      "id": "nijvhf8",
+      "type": "comment",
+      "subreddit": "oneplusnord",
+      "created_utc": "2025-10-09T05:42:50+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.273,
+      "intent": "usage tip",
+      "themes": [],
+      "permalink": "https://reddit.com/r/oneplusnord/comments/1o13udi/nord_5_15_days_review_indian_unit/nijvhf8/"
+    },
+    {
+      "id": "1nfrcbl",
+      "type": "post",
+      "subreddit": "TechnologyNewsIndia",
+      "created_utc": "2025-09-13T07:31:41+00:00",
+      "score": 10,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.996,
+      "intent": "feature request",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechnologyNewsIndia/comments/1nfrcbl/ultimate_guide_to_buying_smartphones_in_flipkart/"
+    },
+    {
+      "id": "neap4px",
+      "type": "comment",
+      "subreddit": "TechnologyNewsIndia",
+      "created_utc": "2025-09-15T05:02:09+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": -0.019,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechnologyNewsIndia/comments/1nfrcbl/ultimate_guide_to_buying_smartphones_in_flipkart/neap4px/"
+    },
+    {
+      "id": "ne49iif",
+      "type": "comment",
+      "subreddit": "TechnologyNewsIndia",
+      "created_utc": "2025-09-14T05:08:59+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.361,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechnologyNewsIndia/comments/1nfrcbl/ultimate_guide_to_buying_smartphones_in_flipkart/ne49iif/"
+    },
+    {
+      "id": "ne8gcot",
+      "type": "comment",
+      "subreddit": "TechnologyNewsIndia",
+      "created_utc": "2025-09-14T20:50:09+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechnologyNewsIndia/comments/1nfrcbl/ultimate_guide_to_buying_smartphones_in_flipkart/ne8gcot/"
+    },
+    {
+      "id": "1nkk7c9",
+      "type": "post",
+      "subreddit": "Realme",
+      "created_utc": "2025-09-18T20:59:29+00:00",
+      "score": 14,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Realme/comments/1nkk7c9/good_option_for_my_father_at_15k/"
+    },
+    {
+      "id": "nezzo2o",
+      "type": "comment",
+      "subreddit": "Realme",
+      "created_utc": "2025-09-19T02:08:16+00:00",
+      "score": 5,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Realme/comments/1nkk7c9/good_option_for_my_father_at_15k/nezzo2o/"
+    },
+    {
+      "id": "nezddrg",
+      "type": "comment",
+      "subreddit": "Realme",
+      "created_utc": "2025-09-18T23:59:09+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Realme/comments/1nkk7c9/good_option_for_my_father_at_15k/nezddrg/"
+    },
+    {
+      "id": "nf04bx6",
+      "type": "comment",
+      "subreddit": "Realme",
+      "created_utc": "2025-09-19T02:35:24+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Realme/comments/1nkk7c9/good_option_for_my_father_at_15k/nf04bx6/"
+    },
+    {
+      "id": "nf0scvi",
+      "type": "comment",
+      "subreddit": "Realme",
+      "created_utc": "2025-09-19T05:22:14+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Realme/comments/1nkk7c9/good_option_for_my_father_at_15k/nf0scvi/"
+    },
+    {
+      "id": "nf1cuht",
+      "type": "comment",
+      "subreddit": "Realme",
+      "created_utc": "2025-09-19T08:32:14+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Realme/comments/1nkk7c9/good_option_for_my_father_at_15k/nf1cuht/"
+    },
+    {
+      "id": "1nj7hgd",
+      "type": "post",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-17T08:27:23+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.96,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1nj7hgd/which_one/"
+    },
+    {
+      "id": "1nkzo6l",
+      "type": "post",
+      "subreddit": "Realme",
+      "created_utc": "2025-09-19T10:14:24+00:00",
+      "score": 18,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.713,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Realme/comments/1nkzo6l/should_i_update/"
+    },
+    {
+      "id": "nf1r0ww",
+      "type": "comment",
+      "subreddit": "Realme",
+      "created_utc": "2025-09-19T10:45:31+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.296,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Realme/comments/1nkzo6l/should_i_update/nf1r0ww/"
+    },
+    {
+      "id": "1nh5w93",
+      "type": "post",
+      "subreddit": "freefire",
+      "created_utc": "2025-09-14T23:12:09+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.819,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/freefire/comments/1nh5w93/confirmed_120_fps_free_fire_phones_updated/"
+    },
+    {
+      "id": "neagq7q",
+      "type": "comment",
+      "subreddit": "freefire",
+      "created_utc": "2025-09-15T03:54:10+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.099,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/freefire/comments/1nh5w93/confirmed_120_fps_free_fire_phones_updated/neagq7q/"
+    },
+    {
+      "id": "neatvoe",
+      "type": "comment",
+      "subreddit": "freefire",
+      "created_utc": "2025-09-15T05:44:19+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.866,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/freefire/comments/1nh5w93/confirmed_120_fps_free_fire_phones_updated/neatvoe/"
+    },
+    {
+      "id": "nedeesf",
+      "type": "comment",
+      "subreddit": "freefire",
+      "created_utc": "2025-09-15T16:38:11+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/freefire/comments/1nh5w93/confirmed_120_fps_free_fire_phones_updated/nedeesf/"
+    },
+    {
+      "id": "neecz46",
+      "type": "comment",
+      "subreddit": "freefire",
+      "created_utc": "2025-09-15T19:24:29+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/freefire/comments/1nh5w93/confirmed_120_fps_free_fire_phones_updated/neecz46/"
+    },
+    {
+      "id": "nei0aze",
+      "type": "comment",
+      "subreddit": "freefire",
+      "created_utc": "2025-09-16T10:22:49+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.607,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/freefire/comments/1nh5w93/confirmed_120_fps_free_fire_phones_updated/nei0aze/"
+    },
+    {
+      "id": "1nv9z3l",
+      "type": "post",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-10-01T14:37:59+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.798,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1nv9z3l/phone_for_around_15_17k/"
+    },
+    {
+      "id": "nh79s43",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-10-01T15:32:19+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1nv9z3l/phone_for_around_15_17k/nh79s43/"
+    },
+    {
+      "id": "1nrtgjj",
+      "type": "post",
+      "subreddit": "ulefone",
+      "created_utc": "2025-09-27T12:02:01+00:00",
+      "score": 9,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.998,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ulefone/comments/1nrtgjj/my_review_of_the_ulefone_power_armor_29_pro/"
+    },
+    {
+      "id": "nghjic8",
+      "type": "comment",
+      "subreddit": "ulefone",
+      "created_utc": "2025-09-27T14:42:46+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.982,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ulefone/comments/1nrtgjj/my_review_of_the_ulefone_power_armor_29_pro/nghjic8/"
+    },
+    {
+      "id": "1ngntao",
+      "type": "post",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-14T10:28:49+00:00",
+      "score": 9,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1ngntao/is_this_good_under_16k/"
+    },
+    {
+      "id": "ne5n5w3",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-09-14T12:32:33+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.214,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1ngntao/is_this_good_under_16k/ne5n5w3/"
+    },
+    {
+      "id": "1nolxlq",
+      "type": "post",
+      "subreddit": "Smartphones",
+      "created_utc": "2025-09-23T16:22:54+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.996,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Smartphones/comments/1nolxlq/what_phone_for_wifekideventually_me/"
+    },
+    {
+      "id": "1nn3td7",
+      "type": "post",
+      "subreddit": "dealsOffersFreebies",
+      "created_utc": "2025-09-21T21:11:15+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.973,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/dealsOffersFreebies/comments/1nn3td7/big_diwali_sale_started_mega_thread_for/"
+    },
+    {
+      "id": "1np1c9r",
+      "type": "post",
+      "subreddit": "Realme",
+      "created_utc": "2025-09-24T03:03:29+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Realme/comments/1np1c9r/got_this_update/"
+    },
+    {
+      "id": "1nn4rrz",
+      "type": "post",
+      "subreddit": "dealsforindia",
+      "created_utc": "2025-09-21T21:50:51+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.709,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/dealsforindia/comments/1nn4rrz/amzon_sale_started_best_offers_on_smartphones/"
+    },
+    {
+      "id": "1ni7sln",
+      "type": "post",
+      "subreddit": "TechnologyNewsIndia",
+      "created_utc": "2025-09-16T04:21:19+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.999,
+      "intent": "feature request",
+      "themes": [],
+      "permalink": "https://reddit.com/r/TechnologyNewsIndia/comments/1ni7sln/amazon_great_indian_festival_2025_ultimate_tech/"
+    },
+    {
+      "id": "1nlm4xe",
+      "type": "post",
+      "subreddit": "iphone15",
+      "created_utc": "2025-09-20T02:09:04+00:00",
+      "score": 986,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone15/comments/1nlm4xe/80_charge_limit_difference_launch_day_iphone_15/"
+    },
+    {
+      "id": "nf6icl2",
+      "type": "comment",
+      "subreddit": "iphone15",
+      "created_utc": "2025-09-20T02:19:49+00:00",
+      "score": 58,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.55,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone15/comments/1nlm4xe/80_charge_limit_difference_launch_day_iphone_15/nf6icl2/"
+    },
+    {
+      "id": "nf6k39n",
+      "type": "comment",
+      "subreddit": "iphone15",
+      "created_utc": "2025-09-20T02:31:32+00:00",
+      "score": 20,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.74,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone15/comments/1nlm4xe/80_charge_limit_difference_launch_day_iphone_15/nf6k39n/"
+    },
+    {
+      "id": "nf6l64p",
+      "type": "comment",
+      "subreddit": "iphone15",
+      "created_utc": "2025-09-20T02:38:47+00:00",
+      "score": 17,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.292,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone15/comments/1nlm4xe/80_charge_limit_difference_launch_day_iphone_15/nf6l64p/"
+    },
+    {
+      "id": "nf6mfr2",
+      "type": "comment",
+      "subreddit": "iphone15",
+      "created_utc": "2025-09-20T02:47:22+00:00",
+      "score": 12,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.296,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone15/comments/1nlm4xe/80_charge_limit_difference_launch_day_iphone_15/nf6mfr2/"
+    },
+    {
+      "id": "nf6od8p",
+      "type": "comment",
+      "subreddit": "iphone15",
+      "created_utc": "2025-09-20T03:00:36+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone15/comments/1nlm4xe/80_charge_limit_difference_launch_day_iphone_15/nf6od8p/"
+    },
+    {
+      "id": "1nwv91i",
+      "type": "post",
+      "subreddit": "XiaomiGlobal",
+      "created_utc": "2025-10-03T10:20:07+00:00",
+      "score": 106,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/XiaomiGlobal/comments/1nwv91i/wifi_and_5g_speeds_xiaomi_17_pro_vs_iphone_air/"
+    },
+    {
+      "id": "nhisj6y",
+      "type": "comment",
+      "subreddit": "XiaomiGlobal",
+      "created_utc": "2025-10-03T10:28:10+00:00",
+      "score": 20,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.294,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/XiaomiGlobal/comments/1nwv91i/wifi_and_5g_speeds_xiaomi_17_pro_vs_iphone_air/nhisj6y/"
+    },
+    {
+      "id": "nhji3n8",
+      "type": "comment",
+      "subreddit": "XiaomiGlobal",
+      "created_utc": "2025-10-03T13:18:27+00:00",
+      "score": 8,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/XiaomiGlobal/comments/1nwv91i/wifi_and_5g_speeds_xiaomi_17_pro_vs_iphone_air/nhji3n8/"
+    },
+    {
+      "id": "nhk783v",
+      "type": "comment",
+      "subreddit": "XiaomiGlobal",
+      "created_utc": "2025-10-03T15:24:37+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.42,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/XiaomiGlobal/comments/1nwv91i/wifi_and_5g_speeds_xiaomi_17_pro_vs_iphone_air/nhk783v/"
+    },
+    {
+      "id": "nhk9r67",
+      "type": "comment",
+      "subreddit": "XiaomiGlobal",
+      "created_utc": "2025-10-03T15:36:50+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/XiaomiGlobal/comments/1nwv91i/wifi_and_5g_speeds_xiaomi_17_pro_vs_iphone_air/nhk9r67/"
+    },
+    {
+      "id": "nhki6i0",
+      "type": "comment",
+      "subreddit": "XiaomiGlobal",
+      "created_utc": "2025-10-03T16:17:18+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/XiaomiGlobal/comments/1nwv91i/wifi_and_5g_speeds_xiaomi_17_pro_vs_iphone_air/nhki6i0/"
+    },
+    {
+      "id": "1nv0yb6",
+      "type": "post",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-10-01T06:33:29+00:00",
+      "score": 55,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.839,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1nv0yb6/received_my_realme_p3_pro/"
+    },
+    {
+      "id": "nh57z8c",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-10-01T06:41:05+00:00",
+      "score": 11,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.599,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1nv0yb6/received_my_realme_p3_pro/nh57z8c/"
+    },
+    {
+      "id": "nh5b9y3",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-10-01T07:13:21+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1nv0yb6/received_my_realme_p3_pro/nh5b9y3/"
+    },
+    {
+      "id": "nh5dj86",
+      "type": "comment",
+      "subreddit": "GadgetsIndia",
+      "created_utc": "2025-10-01T07:36:43+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.758,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GadgetsIndia/comments/1nv0yb6/received_my_realme_p3_pro/nh5dj86/"
+    },
+    {
+      "id": "1nue04a",
+      "type": "post",
+      "subreddit": "iphone",
+      "created_utc": "2025-09-30T14:01:02+00:00",
+      "score": 73,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone/comments/1nue04a/iphone_17_pro_improved_connections_over_the/"
+    },
+    {
+      "id": "nh0d22f",
+      "type": "comment",
+      "subreddit": "iphone",
+      "created_utc": "2025-09-30T14:08:48+00:00",
+      "score": 18,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone/comments/1nue04a/iphone_17_pro_improved_connections_over_the/nh0d22f/"
+    },
+    {
+      "id": "nh0e4em",
+      "type": "comment",
+      "subreddit": "iphone",
+      "created_utc": "2025-09-30T14:14:11+00:00",
+      "score": 40,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.889,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone/comments/1nue04a/iphone_17_pro_improved_connections_over_the/nh0e4em/"
+    },
+    {
+      "id": "nh0nqpi",
+      "type": "comment",
+      "subreddit": "iphone",
+      "created_utc": "2025-09-30T15:01:44+00:00",
+      "score": 11,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone/comments/1nue04a/iphone_17_pro_improved_connections_over_the/nh0nqpi/"
+    },
+    {
+      "id": "nh0crg3",
+      "type": "comment",
+      "subreddit": "iphone",
+      "created_utc": "2025-09-30T14:07:17+00:00",
+      "score": 16,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.639,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone/comments/1nue04a/iphone_17_pro_improved_connections_over_the/nh0crg3/"
+    },
+    {
+      "id": "nh0ink4",
+      "type": "comment",
+      "subreddit": "iphone",
+      "created_utc": "2025-09-30T14:36:51+00:00",
+      "score": 8,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iphone/comments/1nue04a/iphone_17_pro_improved_connections_over_the/nh0ink4/"
+    },
+    {
+      "id": "1nt0cld",
+      "type": "post",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-09-28T21:33:55+00:00",
+      "score": 105,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1nt0cld/switch_from_an_i_phone_15_pro/"
+    },
+    {
+      "id": "ngq1vrl",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-09-28T21:39:15+00:00",
+      "score": 23,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.904,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1nt0cld/switch_from_an_i_phone_15_pro/ngq1vrl/"
+    },
+    {
+      "id": "ngrbm8o",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-09-29T02:03:03+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1nt0cld/switch_from_an_i_phone_15_pro/ngrbm8o/"
+    },
+    {
+      "id": "ngq2qhx",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-09-28T21:43:36+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.67,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1nt0cld/switch_from_an_i_phone_15_pro/ngq2qhx/"
+    },
+    {
+      "id": "ngrrllw",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-09-29T03:44:40+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.527,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1nt0cld/switch_from_an_i_phone_15_pro/ngrrllw/"
+    },
+    {
+      "id": "ngqdz8d",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-09-28T22:44:30+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.627,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1nt0cld/switch_from_an_i_phone_15_pro/ngqdz8d/"
+    },
+    {
+      "id": "1nh6mdf",
+      "type": "post",
+      "subreddit": "IphoneAir",
+      "created_utc": "2025-09-14T23:45:09+00:00",
+      "score": 63,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.686,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IphoneAir/comments/1nh6mdf/traded_my_15_pro_max_last_month_for_a_fold_7now/"
+    },
+    {
+      "id": "ne9dkbm",
+      "type": "comment",
+      "subreddit": "IphoneAir",
+      "created_utc": "2025-09-14T23:48:59+00:00",
+      "score": 6,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.226,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IphoneAir/comments/1nh6mdf/traded_my_15_pro_max_last_month_for_a_fold_7now/ne9dkbm/"
+    },
+    {
+      "id": "ne9dlci",
+      "type": "comment",
+      "subreddit": "IphoneAir",
+      "created_utc": "2025-09-14T23:49:09+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.128,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IphoneAir/comments/1nh6mdf/traded_my_15_pro_max_last_month_for_a_fold_7now/ne9dlci/"
+    },
+    {
+      "id": "ne9ilvk",
+      "type": "comment",
+      "subreddit": "IphoneAir",
+      "created_utc": "2025-09-15T00:19:55+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.649,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IphoneAir/comments/1nh6mdf/traded_my_15_pro_max_last_month_for_a_fold_7now/ne9ilvk/"
+    },
+    {
+      "id": "neb2hi8",
+      "type": "comment",
+      "subreddit": "IphoneAir",
+      "created_utc": "2025-09-15T07:06:05+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.852,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IphoneAir/comments/1nh6mdf/traded_my_15_pro_max_last_month_for_a_fold_7now/neb2hi8/"
+    },
+    {
+      "id": "nef862x",
+      "type": "comment",
+      "subreddit": "IphoneAir",
+      "created_utc": "2025-09-15T22:03:25+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.412,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IphoneAir/comments/1nh6mdf/traded_my_15_pro_max_last_month_for_a_fold_7now/nef862x/"
+    }
+  ]
+}

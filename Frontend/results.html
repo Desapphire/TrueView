@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results - TrueView Sentiment Analysis</title>
+    <link rel="stylesheet" href="homestyles.css">
+    <link rel="stylesheet" href="resultsstyles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">TrueView</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link" data-section="dashboard">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link" data-section="about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="results.html" class="nav-link active" data-section="results">Result</a>
+                </li>
+                <li class="nav-item">
+                    <a href="settings.html" class="nav-link" data-section="settings">Settings</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main class="page-content">
+        <h1 class="page-title">Analysis Results</h1>
+        <p class="page-subtitle">Comprehensive Sentiment Analysis Report</p>
+
+        <!-- Detailed Analysis Section (shown when coming from home) -->
+        <div class="detailed-analysis" id="detailedAnalysis" style="display: none;">
+            <div class="analysis-header">
+                <h2 class="analysis-title">
+                    <span class="analysis-icon">🔍</span>
+                    Detailed Text Analysis
+                </h2>
+                <div class="analysis-meta">
+                    <span id="analysisTimestamp">Analyzed just now</span>
+                </div>
+            </div>
+
+            <!-- Original Text Display -->
+            <div class="text-display-card">
+                <h3 class="card-title">
+                    <span class="card-icon">📝</span>
+                    Analyzed Text
+                </h3>
+                <div class="analyzed-text" id="analyzedTextDisplay"></div>
+                <div class="text-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Words:</span>
+                        <span class="stat-value" id="wordCount">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Characters:</span>
+                        <span class="stat-value" id="characterCount">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Sentences:</span>
+                        <span class="stat-value" id="sentenceCount">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detailed Metrics -->
+            <div class="detailed-metrics">
+                <div class="metric-card sentiment-positive">
+                    <div class="metric-header">
+                        <span class="metric-icon">😊</span>
+                        <span class="metric-title">Positive Sentiment</span>
+                    </div>
+                    <div class="metric-value" id="positiveDetail">0%</div>
+                    <div class="metric-description">Indicates happiness, satisfaction, and positive emotions</div>
+                </div>
+
+                <div class="metric-card sentiment-neutral">
+                    <div class="metric-header">
+                        <span class="metric-icon">😐</span>
+                        <span class="metric-title">Neutral Sentiment</span>
+                    </div>
+                    <div class="metric-value" id="neutralDetail">0%</div>
+                    <div class="metric-description">Indicates objective, factual, or balanced content</div>
+                </div>
+
+                <div class="metric-card sentiment-negative">
+                    <div class="metric-header">
+                        <span class="metric-icon">😞</span>
+                        <span class="metric-title">Negative Sentiment</span>
+                    </div>
+                    <div class="metric-value" id="negativeDetail">0%</div>
+                    <div class="metric-description">Indicates dissatisfaction, criticism, or negative emotions</div>
+                </div>
+
+                <div class="metric-card confidence-level">
+                    <div class="metric-header">
+                        <span class="metric-icon">🎯</span>
+                        <span class="metric-title">Confidence Level</span>
+                    </div>
+                    <div class="metric-value" id="confidenceDetail">0%</div>
+                    <div class="metric-description">Model's certainty in the sentiment classification</div>
+                </div>
+            </div>
+
+            <div class="analysis-actions">
+                <button class="action-btn" onclick="exportDetailedAnalysis()">📊 Export Detailed Report</button>
+                <button class="action-btn" onclick="compareAnalysis()">🔄 Compare Analysis</button>
+                <a href="dashboard.html" class="action-btn">🔍 Analyze New Text</a>
+            </div>
+        </div>
+
+        <div class="results-grid">
+            <div class="result-card">
+                <h3 class="result-title">
+                    <span class="result-icon">📊</span>
+                    Overall Sentiment
+                </h3>
+                <div class="sentiment-summary">
+                    <div class="sentiment-item">
+                        <div class="sentiment-value positive">45%</div>
+                        <div class="sentiment-label">Positive</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill positive" style="width: 45%; background: #4ade80;"></div>
+                        </div>
+                    </div>
+                    <div class="sentiment-item">
+                        <div class="sentiment-value negative">25%</div>
+                        <div class="sentiment-label">Negative</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill negative" style="width: 25%; background: #f87171;"></div>
+                        </div>
+                    </div>
+                    <div class="sentiment-item">
+                        <div class="sentiment-value neutral">30%</div>
+                        <div class="sentiment-label">Neutral</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill neutral" style="width: 30%; background: #fbbf24;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-card">
+                <h3 class="result-title">
+                    <span class="result-icon">📈</span>
+                    Analysis Stats
+                </h3>
+                <div style="font-size: 1.1rem; line-height: 1.8;">
+                    <p><strong>Total Posts Analyzed:</strong> 1,247</p>
+                    <p><strong>Processing Time:</strong> 2.3 seconds</p>
+                    <p><strong>Accuracy Score:</strong> 92.5%</p>
+                    <p><strong>Data Source:</strong> Reddit API</p>
+                    <p><strong>Model Used:</strong> TF-IDF + Logistic Regression</p>
+                    <p><strong>Last Updated:</strong> 2 minutes ago</p>
+                </div>
+            </div>
+
+            <div class="result-card">
+                <h3 class="result-title">
+                    <span class="result-icon">🎯</span>
+                    Top Keywords
+                </h3>
+                <div style="font-size: 1.1rem; line-height: 1.8;">
+                    <p><strong>Positive:</strong> great, awesome, love, excellent, amazing</p>
+                    <p><strong>Negative:</strong> terrible, hate, worst, bad, awful</p>
+                    <p><strong>Neutral:</strong> okay, average, normal, standard, typical</p>
+                    <p><strong>Most Frequent:</strong> good, nice, fine, decent, cool</p>
+                </div>
+            </div>
+
+            <div class="result-card">
+                <h3 class="result-title">
+                    <span class="result-icon">⏱️</span>
+                    Performance Metrics
+                </h3>
+                <div style="font-size: 1.1rem; line-height: 1.8;">
+                    <p><strong>Precision:</strong> 91.2%</p>
+                    <p><strong>Recall:</strong> 89.8%</p>
+                    <p><strong>F1-Score:</strong> 90.5%</p>
+                    <p><strong>Processing Speed:</strong> 543 posts/second</p>
+                    <p><strong>Memory Usage:</strong> 245 MB</p>
+                    <p><strong>Model Size:</strong> 12.3 MB</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- General Results Section -->
+        <div class="section-divider" id="generalResults">
+            <h2 class="section-title">
+                <span class="section-icon">📊</span>
+                General Analysis Overview
+            </h2>
+        </div>
+
+        <div class="data-table">
+            <div class="table-header">
+                📝 Sample Analyzed Posts
+            </div>
+            <div class="table-content">
+                <div class="sample-posts">
+                    <div class="post-item positive">
+                        <div class="post-content">"This new feature is absolutely amazing! I love how intuitive and user-friendly it is."</div>
+                        <div class="post-meta">
+                            <span>Sentiment: Positive (95% confidence)</span>
+                            <span>r/technology • 5 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="post-item negative">
+                        <div class="post-content">"Completely disappointed with this update. It's buggy and slow, worst experience ever."</div>
+                        <div class="post-meta">
+                            <span>Sentiment: Negative (88% confidence)</span>
+                            <span>r/software • 12 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="post-item neutral">
+                        <div class="post-content">"The interface looks okay, nothing special but it gets the job done I suppose."</div>
+                        <div class="post-meta">
+                            <span>Sentiment: Neutral (76% confidence)</span>
+                            <span>r/reviews • 18 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="post-item positive">
+                        <div class="post-content">"Fantastic work by the development team! This is exactly what we needed."</div>
+                        <div class="post-meta">
+                            <span>Sentiment: Positive (92% confidence)</span>
+                            <span>r/programming • 25 minutes ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button class="action-btn" onclick="exportResults()">📊 Export Report</button>
+            <button class="action-btn" onclick="refreshAnalysis()">🔄 Refresh Analysis</button>
+            <button class="action-btn" onclick="viewDetails()">📋 View Details</button>
+            <a href="dashboard.html" class="action-btn">📈 Back to Home</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-brand">
+                    <h3 class="footer-title">TrueView</h3>
+                    <p class="footer-description">Advanced sentiment analysis platform for social media insights and Reddit data analysis.</p>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="dashboard.html" class="footer-link">Home</a></li>
+                    <li><a href="about.html" class="footer-link">About</a></li>
+                    <li><a href="results.html" class="footer-link">Results</a></li>
+                    <li><a href="settings.html" class="footer-link">Settings</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="#" class="footer-link">Documentation</a></li>
+                    <li><a href="#" class="footer-link">API Guide</a></li>
+                    <li><a href="#" class="footer-link">Tutorials</a></li>
+                    <li><a href="https://github.com/Desapphire/Sentiment_Analysis_on_social_media_data" target="_blank" class="footer-link">GitHub</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Support</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:support.trueview@gmail.com" class="footer-link">📧 Email Support</a></li>
+                    <li><a href="mailto:features.trueview@gmail.com" class="footer-link">💡 Feature Requests</a></li>
+                    <li><a href="#" class="footer-link">📚 Help Center</a></li>
+                    <li><a href="#" class="footer-link">🐛 Report Issues</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <div class="footer-copyright">
+                    <p>&copy; 2025 TrueView Analytics. Open Source Project.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/Desapphire/Sentiment_Analysis_on_social_media_data" target="_blank" class="social-link" title="GitHub">
+                        <span>⭐</span>
+                    </a>
+                    <a href="#" class="social-link" title="Documentation">
+                        <span>📖</span>
+                    </a>
+                    <a href="mailto:support.trueview@gmail.com" class="social-link" title="Contact">
+                        <span>✉️</span>
+                    </a>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="api.js"></script>
+    <script src="homejs.js"></script>
+    <script src="resultsjs.js"></script>
+</body>
+</html>

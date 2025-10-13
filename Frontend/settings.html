@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head              <!-- Model Settings -->v class="settings-grid">
+            <!-- Model Settings -->set="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - TrueView Sentiment Analysis</title>
+    <link rel="stylesheet" href="homestyles.css">
+    <link rel="stylesheet" href="settingsstyles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">TrueView</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link" data-section="dashboard">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link" data-section="about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="results.html" class="nav-link" data-section="results">Result</a>
+                </li>
+                <li class="nav-item">
+                    <a href="settings.html" class="nav-link active" data-section="settings">Settings</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main class="page-content">
+        <h1 class="page-title">Settings</h1>
+        <p class="page-subtitle">Configure your sentiment analysis preferences</p>
+
+        <div class="settings-grid">
+            <!-- User Profile Settings
+            <div class="settings-card">
+                <h3 class="card-title">
+                    <span class="card-icon">�</span>
+                 
+                </h3> -->
+
+
+            <!-- Model Settings -->
+            <div class="settings-card">
+                <h3 class="card-title">
+                    <span class="card-icon">🤖</span>
+                    Model Configuration
+                </h3>
+                
+                <div class="setting-item">
+                    <label class="setting-label">Analysis Model</label>
+                    <div class="setting-description">Choose the sentiment analysis model</div>
+                    <select class="setting-select">
+                        <option value="tfidf" selected>TF-IDF + Logistic Regression</option>
+                        <option value="bert">BERT Transformer</option>
+                        <option value="lstm">LSTM Neural Network</option>
+                        <option value="ensemble">Ensemble Model</option>
+                    </select>
+                </div>
+
+                <div class="setting-item">
+                    <label class="setting-label">Confidence Threshold <span class="range-value" id="confidenceValue">75%</span></label>
+                    <div class="setting-description">Minimum confidence level for predictions</div>
+                    <input type="range" class="range-input" min="50" max="95" value="75" id="confidenceRange">
+                </div>
+
+                <div class="setting-item">
+                    <label class="setting-label">Text Preprocessing</label>
+                    <div class="setting-description">Enable advanced text cleaning and normalization</div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <label class="setting-label">Multi-language Support</label>
+                    <div class="setting-description">Analyze posts in multiple languages</div>
+                    <label class="toggle-switch">
+                        <input type="checkbox">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Display Settings -->
+            <div class="settings-card">
+                <h3 class="card-title">
+                    <span class="card-icon">🎨</span>
+                    Display Preferences
+                </h3>
+                
+                <div class="setting-item">
+                    <label class="setting-label">Home Theme</label>
+                    <div class="setting-description">Choose your preferred color scheme</div>
+                    <select class="setting-select">
+                        <option value="dark" selected>Dark Theme</option>
+                        <option value="light">Light Theme</option>
+                        <option value="auto">Auto (System)</option>
+                    </select>
+                </div>
+
+                <div class="setting-item">
+                    <label class="setting-label">Results per Page <span class="range-value" id="resultsValue">25</span></label>
+                    <div class="setting-description">Number of results to display per page</div>
+                    <input type="range" class="range-input" min="10" max="100" value="25" id="resultsRange">
+                </div>
+
+                <div class="setting-item">
+                    <label class="setting-label">Real-time Updates</label>
+                    <div class="setting-description">Show live analysis updates on home page</div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <label class="setting-label">Animations</label>
+                    <div class="setting-description">Enable smooth transitions and animations</div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Export & Notifications -->
+            <div class="settings-card">
+                <h3 class="card-title">
+                    <span class="card-icon">📋</span>
+                    Export & Notifications
+                </h3>
+                
+                <div class="setting-item">
+                    <label class="setting-label">Default Export Format</label>
+                    <div class="setting-description">Choose the default format for exporting results</div>
+                    <select class="setting-select">
+                        <option value="csv">CSV (Spreadsheet)</option>
+                        <option value="json" selected>JSON (Data)</option>
+                        <option value="pdf">PDF (Report)</option>
+                        <option value="xlsx">Excel (XLSX)</option>
+                    </select>
+                </div>
+
+                <div class="setting-item">
+                    <label class="setting-label">Email Notifications</label>
+                    <div class="setting-description">Receive email alerts for analysis completion</div>
+                    <label class="toggle-switch">
+                        <input type="checkbox">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <label class="setting-label">Auto-Export</label>
+                    <div class="setting-description">Automatically export results after analysis</div>
+                    <label class="toggle-switch">
+                        <input type="checkbox">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <label class="setting-label">Data Retention <span class="range-value" id="retentionValue">30 days</span></label>
+                    <div class="setting-description">How long to keep analysis data</div>
+                    <input type="range" class="range-input" min="7" max="90" value="30" id="retentionRange">
+                </div>
+            </div>
+
+            <!-- Contact & Support -->
+            <div class="settings-card">
+                <h3 class="card-title">
+                    <span class="card-icon">📞</span>
+                    Contact & Support
+                </h3>
+                
+                <div class="contact-section">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <div class="contact-label">Email Support</div>
+                            <div class="contact-value">support.trueview@gmail.com</div>
+                            <div class="contact-description">For technical issues and general inquiries</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">💡</div>
+                        <div class="contact-details">
+                            <div class="contact-label">Feature Requests</div>
+                            <div class="contact-value">features.trueview@gmail.com</div>
+                            <div class="contact-description">Suggest new features or improvements</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">🌐</div>
+                        <div class="contact-details">
+                            <div class="contact-label">GitHub Repository</div>
+                            <div class="contact-value">
+                                <a href="https://github.com/Desapphire/Sentiment_Analysis_on_social_media_data" target="_blank" class="contact-link">
+                                    View Source Code
+                                </a>
+                            </div>
+                            <div class="contact-description">Open source project - contribute or report issues</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📚</div>
+                        <div class="contact-details">
+                            <div class="contact-label">Documentation</div>
+                            <div class="contact-value">
+                                <a href="#" class="contact-link">User Guide & API Docs</a>
+                            </div>
+                            <div class="contact-description">Complete documentation and tutorials</div>
+                        </div>
+                    </div>
+
+                    <div class="response-time">
+                        <div class="response-info">
+                            <span class="response-icon">⏱️</span>
+                            <span>Average response time: 24-48 hours</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Status and Actions -->
+        <div class="settings-card" style="margin-top: 30px;">
+            <h3 class="card-title">
+                <span class="card-icon">⚙️</span>
+                System Status
+            </h3>
+            
+            <div class="status-indicator">
+                <div class="status-dot"></div>
+                <span>All systems operational • Last updated: 2 minutes ago</span>
+            </div>
+            
+            <div class="button-group">
+                <button class="btn btn-primary" onclick="saveSettings()">💾 Save Settings</button>
+                <button class="btn btn-secondary" onclick="resetSettings()">🔄 Reset to Defaults</button>
+                <button class="btn btn-secondary" onclick="testConnection()">🔍 Test Connection</button>
+                <a href="dashboard.html" class="btn btn-secondary">📈 Back to Home</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-brand">
+                    <h3 class="footer-title">TrueView</h3>
+                    <p class="footer-description">Advanced sentiment analysis platform for social media insights and Reddit data analysis.</p>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="dashboard.html" class="footer-link">Home</a></li>
+                    <li><a href="about.html" class="footer-link">About</a></li>
+                    <li><a href="results.html" class="footer-link">Results</a></li>
+                    <li><a href="settings.html" class="footer-link">Settings</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="#" class="footer-link">Documentation</a></li>
+                    <li><a href="#" class="footer-link">API Guide</a></li>
+                    <li><a href="#" class="footer-link">Tutorials</a></li>
+                    <li><a href="https://github.com/Desapphire/Sentiment_Analysis_on_social_media_data" target="_blank" class="footer-link">GitHub</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Support</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:support.trueview@gmail.com" class="footer-link">📧 Email Support</a></li>
+                    <li><a href="mailto:features.trueview@gmail.com" class="footer-link">💡 Feature Requests</a></li>
+                    <li><a href="#" class="footer-link">📚 Help Center</a></li>
+                    <li><a href="#" class="footer-link">🐛 Report Issues</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <div class="footer-copyright">
+                    <p>&copy; 2025 TrueView Analytics. Open Source Project.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/Desapphire/Sentiment_Analysis_on_social_media_data" target="_blank" class="social-link" title="GitHub">
+                        <span>⭐</span>
+                    </a>
+                    <a href="#" class="social-link" title="Documentation">
+                        <span>📖</span>
+                    </a>
+                    <a href="mailto:support.trueview@gmail.com" class="social-link" title="Contact">
+                        <span>✉️</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="homejs.js"></script></script>
+    <script src="settingsjs.js"></script>
+</body>
+</html>

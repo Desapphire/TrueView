@@ -1,0 +1,163 @@
+{
+  "product": "Acer Nitro VG271U M3 27\" Gaming Monitor",
+  "specs": "WQHD 2560x1440, 180Hz, 0.5ms, IPS, HDR10, 95% DCI-P3",
+  "category": "electronics",
+  "analysis_date": "2025-10-09T13:49:28.062273",
+  "summary": {
+    "total_reviews": 20,
+    "sentiment_distribution": {
+      "positive": 11,
+      "neutral": 1,
+      "negative": 8
+    },
+    "avg_sentiment_score": 0.529,
+    "themes": {
+      "thermal_issues": 5,
+      "display_quality": 10,
+      "gaming_performance": 11,
+      "build_quality": 6
+    }
+  },
+  "reviews": [
+    {
+      "id": "1",
+      "text": "Amazing monitor! 180Hz refresh rate is buttery smooth for gaming. Colors are vibrant with 95% DCI-P3. No issues at all.",
+      "upvotes": 58,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.7424
+    },
+    {
+      "id": "2",
+      "text": "The monitor gets hot after a few hours of gaming. Concerned about the heat buildup on the back panel.",
+      "upvotes": 24,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6
+    },
+    {
+      "id": "3",
+      "text": "Excellent value for money. Sharp 1440p display, fast response time, and HDR10 looks great. Highly recommend!",
+      "upvotes": 62,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.9229
+    },
+    {
+      "id": "4",
+      "text": "Terrible backlight bleeding in the corners. Dark scenes look awful. Very disappointed with the quality.",
+      "upvotes": 18,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6
+    },
+    {
+      "id": "5",
+      "text": "Perfect for competitive gaming. 0.5ms response time is no joke. No ghosting or motion blur. Love it!",
+      "upvotes": 71,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.8268
+    },
+    {
+      "id": "6",
+      "text": "The built-in speakers are terrible. Sound quality is poor and tinny. Need external speakers.",
+      "upvotes": 15,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6
+    },
+    {
+      "id": "7",
+      "text": "Great monitor but gets warm during extended use. Not too hot though, just warm. Works perfectly otherwise.",
+      "upvotes": 45,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.9194
+    },
+    {
+      "id": "8",
+      "text": "Colors are stunning! The IPS panel delivers excellent viewing angles. HDR content looks amazing.",
+      "upvotes": 54,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.8858
+    },
+    {
+      "id": "9",
+      "text": "Monitor died after 3 months. Screen went black and won't turn on. Defective unit. Avoid!",
+      "upvotes": 8,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6
+    },
+    {
+      "id": "10",
+      "text": "Decent monitor for the price. Nothing special but does the job. Average build quality.",
+      "upvotes": 28,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
+      "id": "11",
+      "text": "The 180Hz refresh rate is a game changer. Smooth gameplay with no screen tearing. Best upgrade ever!",
+      "upvotes": 67,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.5093
+    },
+    {
+      "id": "12",
+      "text": "Overheating issues after firmware update. Monitor gets too hot and shuts down randomly.",
+      "upvotes": 12,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6
+    },
+    {
+      "id": "13",
+      "text": "Excellent gaming monitor. Fast, responsive, and beautiful colors. No overheating problems at all.",
+      "upvotes": 59,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.7351
+    },
+    {
+      "id": "14",
+      "text": "The stand is wobbly and cheap feeling. Monitor itself is good but the stand needs improvement.",
+      "upvotes": 22,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6
+    },
+    {
+      "id": "15",
+      "text": "Best monitor in this price range. 1440p at 180Hz is perfect for FPS games. Zero complaints!",
+      "upvotes": 73,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.7574
+    },
+    {
+      "id": "16",
+      "text": "Dead pixels out of the box. Quality control is terrible. Had to return it.",
+      "upvotes": 6,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6
+    },
+    {
+      "id": "17",
+      "text": "Good monitor overall. Colors are accurate, response time is fast. Gets slightly warm but acceptable.",
+      "upvotes": 48,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.587
+    },
+    {
+      "id": "18",
+      "text": "The HDR10 support is impressive. Bright, vivid colors and deep blacks. Great for both gaming and movies.",
+      "upvotes": 56,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.9186
+    },
+    {
+      "id": "19",
+      "text": "Laggy and slow response in fast-paced games. Not living up to the 0.5ms claim. Disappointed.",
+      "upvotes": 14,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.4767
+    },
+    {
+      "id": "20",
+      "text": "Solid monitor with great specs. No issues after 6 months of heavy gaming. Reliable and fast.",
+      "upvotes": 64,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.5423
+    }
+  ]
+}

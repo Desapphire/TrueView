@@ -1,55 +1,26 @@
-# Reddit Sentiment Classification & Analysis
+# Reddit Sentiment Analysis
 
-This project builds and evaluates a **comprehensive sentiment analysis system** for Reddit social media data. It includes data collection, preprocessing, machine learning model training, and a web interface for real-time sentiment prediction using **scikit-learn** and **Flask**.
+## Project Overview
 
----
+This project implements a comprehensive sentiment analysis system for social media data collection and processing. The system is designed to extract textual data from Reddit using the PRAW (Python Reddit API Wrapper) and prepare it for sentiment analysis workflows.
 
-## 🌟 Features
+### Current Implementation
 
-- **Data Collection**: Automated extraction of Reddit posts using PRAW API
-- **Text Preprocessing**: Advanced cleaning and normalization of Reddit text data
-- **Machine Learning**: TF-IDF Vectorization with Logistic Regression classifier
-- **Model Training**: Hyperparameter tuning using `RandomizedSearchCV`
-- **Web Interface**: Interactive TrueView sentiment analysis interface
-- **Model Persistence**: Saves trained models as `.pkl` files for deployment
-- **Real-time Prediction**: Flask web app for live sentiment analysis
+- **Data Collection**: Automated extraction of Reddit posts using the PRAW API
+- **Data Storage**: Structured data persistence in Excel format for downstream processing
+- **Modular Architecture**: Extensible framework for future sentiment analysis implementations
 
----
+## Prerequisites
 
-## 📂 Project Structure
+- Python 3.8 or higher
+- Reddit API credentials (obtainable from [Reddit App Preferences](https://www.reddit.com/prefs/apps))
 
-```
-reddit python/
-├── app.py                     # Flask web application
-├── collect_reddit.py          # Reddit data collection script
-├── label_sentiment.py         # Sentiment labeling implementation
-├── index.html                 # Original web interface
-├── index2.html               # TrueView web interface
-├── style.css                 # TrueView custom styles
-├── styles.css                # Original styles
-├── requirements.txt          # Project dependencies
-├── reddit_posts_raw.xlsx     # Raw dataset (generated)
-├── reddit_posts_labeled.xlsx # Labeled dataset (generated)
-├── TfidVectorizer.ipynb      # TF-IDF analysis notebook
-├── model/
-│   ├── sentiment_model.pkl   # Trained ML model
-│   └── vectorizer.pkl        # TF-IDF vectorizer
-├── preprocessing/
-│   └── Data_clean.ipynb      # Data cleaning notebook
-├── Normalization/
-│   └── reddit_pipeline_clean_cells.ipynb
-└── README.md                 # Project documentation
-```
+## Installation
 
----
-
-## ⚙️ Requirements
-
-Install all dependencies:
-
-```bash
-pip install -r requirements.txt
-```
+1. **Install Dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
 
 **Required Libraries:**
 ```bash
