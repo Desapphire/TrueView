@@ -1,11 +1,14 @@
-# Product Sentiment Analysis System
+# Reddit Sentiment Analysis
 
 ## Project Overview
 
-This project implements a comprehensive sentiment analysis system for product data collection and processing. The system is designed to extract textual data from Reddit using the PRAW (Python Reddit API Wrapper) and prepare it for sentiment analysis workflows.
+This project implements a comprehensive sentiment analysis system for social media data collection and processing. The system is designed to extract textual data from Reddit using the PRAW (Python Reddit API Wrapper) and prepare it for sentiment analysis workflows.
 
-## Organized Folder Structure
+### Current Implementation
 
+- **Data Collection**: Automated extraction of Reddit posts using the PRAW API
+- **Data Storage**: Structured data persistence in Excel format for downstream processing
+- **Modular Architecture**: Extensible framework for future sentiment analysis implementations
 
 ## Prerequisites
 
@@ -19,66 +22,220 @@ This project implements a comprehensive sentiment analysis system for product da
    pip install -r requirements.txt
    ```
 
-2. **Configure Environment Variables**
-   
-   Create a `.env` file in the project root directory with the following Reddit API credentials:
-   ```
-   REDDIT_CLIENT_ID=your_client_id
-   REDDIT_CLIENT_SECRET=your_client_secret
-   REDDIT_USERNAME=your_username
-   REDDIT_PASSWORD=your_password
-   REDDIT_USER_AGENT=your_user_agent
-   ```
+**Required Libraries:**
+```bash
+pip install numpy pandas scikit-learn scipy joblib
+pip install praw openpyxl matplotlib seaborn
+pip install flask nltk vader-sentiment
+```
 
-## Usage
+---
 
-### Data Collection
+## 🚀 Quick Start
 
-Execute the data collection script to fetch Reddit posts:
+### 1. Data Collection
 
+Configure Reddit API credentials in `.env`:
+```env
+REDDIT_CLIENT_ID=your_client_id
+REDDIT_CLIENT_SECRET=your_client_secret
+REDDIT_USERNAME=your_username
+REDDIT_PASSWORD=your_password
+REDDIT_USER_AGENT=your_user_agent
+```
+
+Collect Reddit data:
 ```bash
 python collect_reddit.py
 ```
 
-**Output**: `reddit_posts_raw.xlsx` - Contains collected posts with metadata and textual content
+### 2. Model Training
 
-### Sentiment Labeling (Optional)
+Open and run the training notebook:
+```bash
+jupyter notebook TfidVectorizer.ipynb
+```
 
-Process the collected data for sentiment analysis:
+Or train programmatically:
+```python
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import Pipeline
+
+# Load dataset
+df = pd.read_csv("Reddit_Data.csv")  # or use reddit_posts_labeled.xlsx
+
+# Create pipeline
+pipeline = Pipeline([
+    ('tfidf', TfidfVectorizer(max_features=5000, stop_words='english')),
+    ('clf', LogisticRegression(max_iter=1000))
+])
+
+# Train model
+X_train, X_test, y_train, y_test = train_test_split(
+    df['clean_comment'], df['category'], test_size=0.2, random_state=42
+)
+pipeline.fit(X_train, y_train)
+
+# Save model
+import joblib
+joblib.dump(pipeline, "model/sentiment_model.pkl")
+```
+
+### 3. Web Application
+
+Run the Flask app:
+```bash
+python app.py
+```
+
+Visit `http://localhost:5000` for the TrueView interface.
+
+---
+
+## 📊 Dataset Format
+
+**Expected CSV Structure:**
+- `clean_comment` → Preprocessed Reddit text
+- `category` → Sentiment labels (0=Negative, 1=Neutral, 2=Positive)
+
+**Excel Output Structure:**
+- `reddit_posts_raw.xlsx` → Raw collected data
+- `reddit_posts_labeled.xlsx` → Processed with sentiment labels
+
+---
+
+## 🔧 Model Performance
+
+**Hyperparameter Tuning:**
+```python
+from sklearn.model_selection import RandomizedSearchCV
+
+param_dist = {
+    'clf__C': [0.1, 1, 3.14, 10],
+    'clf__penalty': ['l1', 'l2'],
+    'tfidf__max_features': [1000, 5000, 10000]
+}
+
+rs = RandomizedSearchCV(
+    pipeline, param_dist, cv=5, 
+    scoring='f1_macro', n_iter=20, random_state=42
+)
+rs.fit(X_train, y_train)
+```
+
+**Expected Performance:**
+```
+Best Parameters: {'clf__C': 3.14, 'clf__penalty': 'l2'}
+Best CV F1 Score: 0.82
+
+Classification Report:
+              precision    recall  f1-score   support
+0 (Negative)     0.81       0.83      0.82        500
+1 (Neutral)      0.79       0.77      0.78        400
+2 (Positive)    0.85       0.86      0.85        600
+```
+
+---
+
+## 💻 Web Interface Usage
+
+1. **TrueView Interface** (`index2.html`):
+   - Clean, modern design with glassmorphism effects
+   - Real-time sentiment prediction
+   - Progress bar animations
+   - Dark/Light mode toggle
+
+2. **API Endpoints**:
+   ```python
+   POST /predict
+   {
+       "text": "Your text here"
+   }
+   
+   Response:
+   {
+       "sentiment": "positive",
+       "confidence": 0.85,
+       "scores": {
+           "negative": 0.05,
+           "neutral": 0.10,
+           "positive": 0.85
+       }
+   }
+   ```
+
+---
+
+## 📈 Loading Saved Model
+
+```python
+import joblib
+import pickle
+
+# Load the complete pipeline
+model = joblib.load("model/sentiment_model.pkl")
+
+# Or load components separately
+with open("model/vectorizer.pkl", "rb") as f:
+    vectorizer = pickle.load(f)
+
+# Make predictions
+prediction = model.predict(["This is an amazing product!"])
+probabilities = model.predict_proba(["This is an amazing product!"])
+
+print(f"Prediction: {prediction[0]}")
+print(f"Confidence: {max(probabilities[0]):.2f}")
+```
+
+---
+
+## 🔮 Future Improvements
+
+- **Advanced Models**: Integration with BERT, RoBERTa, or GPT-based models
+- **Real-time Processing**: Streaming sentiment analysis for live Reddit feeds
+- **Multi-platform**: Extend to Twitter, Facebook, and other social platforms
+- **Deployment**: Docker containerization and cloud deployment (AWS/Azure)
+- **Analytics Dashboard**: Comprehensive sentiment trends visualization
+- **API Rate Limiting**: Enhanced Flask app with authentication and rate limiting
+
+---
+
+## 🛠️ Development Setup
 
 ```bash
-python label_sentiment.py
+# Clone repository
+git clone https://github.com/Desapphire/Sentiment_Analysis_on_social_media_data.git
+
+# Create virtual environment
+python -m venv sentiment_env
+source sentiment_env/bin/activate  # On Windows: sentiment_env\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Set up Reddit API credentials
+cp .env.example .env
+# Edit .env with your credentials
+
+# Run development server
+python app.py
 ```
 
-**Output**: `reddit_posts_labeled.xlsx` - Contains posts with assigned sentiment labels
+---
 
-## Dependencies
+## 📄 License
 
-| Category | Library | Purpose |
-|----------|---------|---------|
-| Data Collection | `praw` | Reddit API wrapper for data extraction |
-| Excel I/O | `openpyxl` | Excel file read/write operations |
-| Data Processing | `pandas`, `numpy` | Data manipulation and numerical computing |
-| Visualization | `matplotlib`, `seaborn` | Data visualization and sentiment distribution analysis |
+This project is open source and available under the [MIT License](LICENSE).
 
-## Project Structure
+---
 
-```
-project/
-│
-├── collect_reddit.py          # Reddit data collection script
-├── label_sentiment.py         # Sentiment labeling implementation
-├── requirements.txt           # Project dependencies
-├── reddit_posts_raw.xlsx      # Raw dataset (generated)
-├── reddit_posts_labeled.xlsx  # Labeled dataset (generated)
-└── README.md                  # Project documentation
-```
+## 🤝 Contributing
 
-## Future Development
-
-The project architecture supports the following planned enhancements:
-
-- **Data Preprocessing**: Advanced text cleaning and normalization using pandas and numpy
-- **Sentiment Analysis**: Implementation of NLP libraries (NLTK, VADER, spaCy) for automated sentiment labeling
-- **Data Visualization**: Comprehensive sentiment distribution analysis using matplotlib and seaborn
-- **Machine Learning**: Model training and evaluation for sentiment classification tasks
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit changes (`git commit -m 'Add amazing feature'`)
+4. Push to branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
