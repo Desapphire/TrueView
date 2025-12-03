@@ -1,0 +1,1410 @@
+{
+  "meta": {
+    "product": "GIGABYTE NVIDIA Geforce RTX 4060 Windforce OC Graphics Card",
+    "time_window": "last 30 days",
+    "sample_size": 100,
+    "subreddits": [
+      "all"
+    ]
+  },
+  "summary": {
+    "overall_sentiment_distribution": {
+      "positive": 53,
+      "neutral": 21,
+      "negative": 26
+    },
+    "avg_sentiment_score": 0.035,
+    "top_phrases": {
+      "positive": [
+        "blowing phone",
+        "dont know",
+        "dont want",
+        "geforce rtx",
+        "oops comments",
+        "pc setup",
+        "rx 7600",
+        "shouldve baby",
+        "shouldve baby proofed",
+        "update post"
+      ],
+      "neutral": [
+        "like new",
+        "upgraded 3080",
+        "upgraded 3080 ive",
+        "walmart sells",
+        "walmart sells gpus",
+        "whats happening",
+        "whats happening dell",
+        "windows just",
+        "windows just isnt",
+        "x86 platform"
+      ],
+      "negative": [
+        "8gb vram",
+        "cat piss",
+        "cat pissed",
+        "distilled water",
+        "makes feel",
+        "woke output",
+        "woke output idk",
+        "wonder did",
+        "wonder did end",
+        "work fuck"
+      ]
+    },
+    "themes": [],
+    "trend_by_day": [
+      {
+        "date": "2025-09-15",
+        "count": 6,
+        "avg_sentiment": 0.021
+      },
+      {
+        "date": "2025-09-16",
+        "count": 5,
+        "avg_sentiment": 0.498
+      },
+      {
+        "date": "2025-09-17",
+        "count": 5,
+        "avg_sentiment": 0.053
+      },
+      {
+        "date": "2025-09-18",
+        "count": 16,
+        "avg_sentiment": 0.057
+      },
+      {
+        "date": "2025-09-22",
+        "count": 5,
+        "avg_sentiment": 0.248
+      },
+      {
+        "date": "2025-09-23",
+        "count": 6,
+        "avg_sentiment": -0.022
+      },
+      {
+        "date": "2025-09-24",
+        "count": 3,
+        "avg_sentiment": 0.623
+      },
+      {
+        "date": "2025-09-25",
+        "count": 1,
+        "avg_sentiment": -0.753
+      },
+      {
+        "date": "2025-09-27",
+        "count": 6,
+        "avg_sentiment": 0.46
+      },
+      {
+        "date": "2025-09-28",
+        "count": 6,
+        "avg_sentiment": -0.107
+      },
+      {
+        "date": "2025-09-29",
+        "count": 12,
+        "avg_sentiment": 0.2
+      },
+      {
+        "date": "2025-09-30",
+        "count": 3,
+        "avg_sentiment": 0.268
+      },
+      {
+        "date": "2025-10-02",
+        "count": 4,
+        "avg_sentiment": 0.218
+      },
+      {
+        "date": "2025-10-03",
+        "count": 2,
+        "avg_sentiment": 0.542
+      },
+      {
+        "date": "2025-10-06",
+        "count": 5,
+        "avg_sentiment": 0.033
+      },
+      {
+        "date": "2025-10-08",
+        "count": 4,
+        "avg_sentiment": -0.112
+      },
+      {
+        "date": "2025-10-09",
+        "count": 5,
+        "avg_sentiment": 0.382
+      },
+      {
+        "date": "2025-10-10",
+        "count": 6,
+        "avg_sentiment": 0.317
+      }
+    ],
+    "actions": {
+      "fix_first": [
+        "Cat pissed on GPU! Need help making the failing GPU last. Zotac RTX 3060 12GB OC As mentioned in the...",
+        "Bad news for Arc, Arc Seems as good as dead or at least this news is not very favorable If Tom Peter...",
+        "Pulled the trigger this morning at work. Fuck it. If the supers are available at around a grand at l..."
+      ],
+      "amplify": [
+        "Final Update AIO for threatening to take my sister to court after her toddler destroyed my 2,000 gam...",
+        "Well, Im an AMD fan but I picked up the 5070 for 407. I play at 1440p with no RT so hopefully the 12...",
+        "Rtx 5060 is one the best graphics cards I have used. I bought a rtx 5060 at my local Walmart and I h..."
+      ]
+    }
+  },
+  "quotes": [
+    {
+      "sentiment": "positive",
+      "excerpt": "Walmart clearance W Found it at my local walmart for 1400, pretty sure its the cheapest Ill ever find a 5090 on a retail store, upgrading from a 5080 since I couldnt pass on the price.",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nzqwhk/walmart_clearance_w/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Final Update AIO for threatening to take my sister to court after her toddler destroyed my 2,000 gaming setup because she said I shouldve baby-proofed my apartment? I am still NOT the Original Poster....",
+      "permalink": "https://reddit.com/r/BestofRedditorUpdates/comments/1o1w84c/final_update_aio_for_threatening_to_take_my/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Giveaway Time! Battlefield 6 is out, powered by NVIDIA DLSS 4, and you can comment on this post to win codes for the game or a custom Battlefield 6 GeForce RTX 5090! 6 Winners total Its Battlefield 6 ...",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o3618i/giveaway_time_battlefield_6_is_out_powered_by/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Anybody else print game covers to make fake physical copies for the shelf?",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o1perl/anybody_else_print_game_covers_to_make_fake/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "ok this is gonna sound crazy but. get two large bottles of distilled water. unplug pc. remove gpu. then dunk the gpu in the distilled water. let it sit an hour. dump and do it again for 30 mins. then ...",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nhvj89/cat_pissed_on_gpu_need_help_making_the_failing/neefa3o/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Nope. Youre the guy now though. Ill send you my library so you can get to work.",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o1perl/anybody_else_print_game_covers_to_make_fake/nii4u18/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "Nvidia and Intel announce jointly developed Intel x86 RTX SOCs for PCs with Nvidia graphics, also custom Nvidia data center x86 processors Nvidia buys 5 billion in Intel stock in seismic deal",
+      "permalink": "https://reddit.com/r/hardware/comments/1nk5cb2/nvidia_and_intel_announce_jointly_developed_intel/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "Intel Arc graphics face a murky future after Nvidias 5B RTX mashup",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nkerq5/intel_arc_graphics_face_a_murky_future_after/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "!gif",
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o1perl/anybody_else_print_game_covers_to_make_fake/nii3vor/"
+    }
+  ],
+  "items_scored": [
+    {
+      "id": "1o3618i",
+      "type": "post",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-10T16:41:39+00:00",
+      "score": 4691,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.811,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o3618i/giveaway_time_battlefield_6_is_out_powered_by/"
+    },
+    {
+      "id": "nisvg2y",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-10T16:56:41+00:00",
+      "score": 232,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.118,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o3618i/giveaway_time_battlefield_6_is_out_powered_by/nisvg2y/"
+    },
+    {
+      "id": "nisu6xk",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-10T16:50:40+00:00",
+      "score": 1033,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.71,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o3618i/giveaway_time_battlefield_6_is_out_powered_by/nisu6xk/"
+    },
+    {
+      "id": "nisuvqn",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-10T16:54:00+00:00",
+      "score": 207,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.42,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o3618i/giveaway_time_battlefield_6_is_out_powered_by/nisuvqn/"
+    },
+    {
+      "id": "nisudkj",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-10T16:51:34+00:00",
+      "score": 222,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.077,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o3618i/giveaway_time_battlefield_6_is_out_powered_by/nisudkj/"
+    },
+    {
+      "id": "nisubi5",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-10T16:51:17+00:00",
+      "score": 167,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o3618i/giveaway_time_battlefield_6_is_out_powered_by/nisubi5/"
+    },
+    {
+      "id": "1nu690h",
+      "type": "post",
+      "subreddit": "IndianPCHardware",
+      "created_utc": "2025-09-30T06:54:22+00:00",
+      "score": 11,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.202,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianPCHardware/comments/1nu690h/budget_build/"
+    },
+    {
+      "id": "ngz02e5",
+      "type": "comment",
+      "subreddit": "IndianPCHardware",
+      "created_utc": "2025-09-30T08:01:22+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.237,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianPCHardware/comments/1nu690h/budget_build/ngz02e5/"
+    },
+    {
+      "id": "ngz08l5",
+      "type": "comment",
+      "subreddit": "IndianPCHardware",
+      "created_utc": "2025-09-30T08:03:08+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.839,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianPCHardware/comments/1nu690h/budget_build/ngz08l5/"
+    },
+    {
+      "id": "1nt922y",
+      "type": "post",
+      "subreddit": "IndianPCGamers",
+      "created_utc": "2025-09-29T04:40:19+00:00",
+      "score": 19,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.052,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianPCGamers/comments/1nt922y/help_me_choose/"
+    },
+    {
+      "id": "ngs07s4",
+      "type": "comment",
+      "subreddit": "IndianPCGamers",
+      "created_utc": "2025-09-29T04:47:30+00:00",
+      "score": 4,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianPCGamers/comments/1nt922y/help_me_choose/ngs07s4/"
+    },
+    {
+      "id": "ngs0eg5",
+      "type": "comment",
+      "subreddit": "IndianPCGamers",
+      "created_utc": "2025-09-29T04:49:00+00:00",
+      "score": 4,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianPCGamers/comments/1nt922y/help_me_choose/ngs0eg5/"
+    },
+    {
+      "id": "ngs0n3a",
+      "type": "comment",
+      "subreddit": "IndianPCGamers",
+      "created_utc": "2025-09-29T04:50:58+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianPCGamers/comments/1nt922y/help_me_choose/ngs0n3a/"
+    },
+    {
+      "id": "ngs5qo7",
+      "type": "comment",
+      "subreddit": "IndianPCGamers",
+      "created_utc": "2025-09-29T05:35:19+00:00",
+      "score": 3,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.557,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianPCGamers/comments/1nt922y/help_me_choose/ngs5qo7/"
+    },
+    {
+      "id": "ngs1a0h",
+      "type": "comment",
+      "subreddit": "IndianPCGamers",
+      "created_utc": "2025-09-29T04:56:14+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianPCGamers/comments/1nt922y/help_me_choose/ngs1a0h/"
+    },
+    {
+      "id": "1nk5cb2",
+      "type": "post",
+      "subreddit": "hardware",
+      "created_utc": "2025-09-18T11:09:53+00:00",
+      "score": 2400,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nk5cb2/nvidia_and_intel_announce_jointly_developed_intel/"
+    },
+    {
+      "id": "nev8o7q",
+      "type": "comment",
+      "subreddit": "hardware",
+      "created_utc": "2025-09-18T11:14:28+00:00",
+      "score": 854,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.273,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nk5cb2/nvidia_and_intel_announce_jointly_developed_intel/nev8o7q/"
+    },
+    {
+      "id": "nev9d2b",
+      "type": "comment",
+      "subreddit": "hardware",
+      "created_utc": "2025-09-18T11:19:33+00:00",
+      "score": 250,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.459,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nk5cb2/nvidia_and_intel_announce_jointly_developed_intel/nev9d2b/"
+    },
+    {
+      "id": "nevcpjg",
+      "type": "comment",
+      "subreddit": "hardware",
+      "created_utc": "2025-09-18T11:43:06+00:00",
+      "score": 346,
+      "sentiment_label": "neutral",
+      "sentiment_score": -0.002,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nk5cb2/nvidia_and_intel_announce_jointly_developed_intel/nevcpjg/"
+    },
+    {
+      "id": "nev8tpr",
+      "type": "comment",
+      "subreddit": "hardware",
+      "created_utc": "2025-09-18T11:15:37+00:00",
+      "score": 493,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.34,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nk5cb2/nvidia_and_intel_announce_jointly_developed_intel/nev8tpr/"
+    },
+    {
+      "id": "nevbbsb",
+      "type": "comment",
+      "subreddit": "hardware",
+      "created_utc": "2025-09-18T11:33:37+00:00",
+      "score": 108,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.826,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nk5cb2/nvidia_and_intel_announce_jointly_developed_intel/nevbbsb/"
+    },
+    {
+      "id": "1ntdgv9",
+      "type": "post",
+      "subreddit": "nvidia",
+      "created_utc": "2025-09-29T09:27:01+00:00",
+      "score": 479,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.684,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1ntdgv9/nvidia_geforce_rtx_50_super_series_expected/"
+    },
+    {
+      "id": "ngtfs2q",
+      "type": "comment",
+      "subreddit": "nvidia",
+      "created_utc": "2025-09-29T12:33:12+00:00",
+      "score": 388,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.636,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1ntdgv9/nvidia_geforce_rtx_50_super_series_expected/ngtfs2q/"
+    },
+    {
+      "id": "ngtf57q",
+      "type": "comment",
+      "subreddit": "nvidia",
+      "created_utc": "2025-09-29T12:29:09+00:00",
+      "score": 116,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.497,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1ntdgv9/nvidia_geforce_rtx_50_super_series_expected/ngtf57q/"
+    },
+    {
+      "id": "ngtbza8",
+      "type": "comment",
+      "subreddit": "nvidia",
+      "created_utc": "2025-09-29T12:08:24+00:00",
+      "score": 198,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.459,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1ntdgv9/nvidia_geforce_rtx_50_super_series_expected/ngtbza8/"
+    },
+    {
+      "id": "ngte8ph",
+      "type": "comment",
+      "subreddit": "nvidia",
+      "created_utc": "2025-09-29T12:23:19+00:00",
+      "score": 69,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.745,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1ntdgv9/nvidia_geforce_rtx_50_super_series_expected/ngte8ph/"
+    },
+    {
+      "id": "ngts2hl",
+      "type": "comment",
+      "subreddit": "nvidia",
+      "created_utc": "2025-09-29T13:45:06+00:00",
+      "score": 36,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/nvidia/comments/1ntdgv9/nvidia_geforce_rtx_50_super_series_expected/ngts2hl/"
+    },
+    {
+      "id": "1nkerq5",
+      "type": "post",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-18T17:33:44+00:00",
+      "score": 1144,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nkerq5/intel_arc_graphics_face_a_murky_future_after/"
+    },
+    {
+      "id": "neybsse",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-18T20:35:52+00:00",
+      "score": 408,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nkerq5/intel_arc_graphics_face_a_murky_future_after/neybsse/"
+    },
+    {
+      "id": "nexs2wg",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-18T19:02:35+00:00",
+      "score": 483,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.445,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nkerq5/intel_arc_graphics_face_a_murky_future_after/nexs2wg/"
+    },
+    {
+      "id": "neymuhj",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-18T21:30:13+00:00",
+      "score": 84,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nkerq5/intel_arc_graphics_face_a_murky_future_after/neymuhj/"
+    },
+    {
+      "id": "neyk0pn",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-18T21:15:48+00:00",
+      "score": 25,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.402,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nkerq5/intel_arc_graphics_face_a_murky_future_after/neyk0pn/"
+    },
+    {
+      "id": "1nnmi0a",
+      "type": "post",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-22T13:28:26+00:00",
+      "score": 328,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nnmi0a/gpu_pny_nvidia_geforce_rtx_5080_oc_triple_fan_929/"
+    },
+    {
+      "id": "nflgzx6",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-22T13:30:41+00:00",
+      "score": 178,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nnmi0a/gpu_pny_nvidia_geforce_rtx_5080_oc_triple_fan_929/nflgzx6/"
+    },
+    {
+      "id": "nflvr4t",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-22T14:46:57+00:00",
+      "score": 47,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.4,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nnmi0a/gpu_pny_nvidia_geforce_rtx_5080_oc_triple_fan_929/nflvr4t/"
+    },
+    {
+      "id": "nflh7rl",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-22T13:31:54+00:00",
+      "score": 47,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.273,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nnmi0a/gpu_pny_nvidia_geforce_rtx_5080_oc_triple_fan_929/nflh7rl/"
+    },
+    {
+      "id": "nflgzbw",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-22T13:30:35+00:00",
+      "score": 84,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.251,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nnmi0a/gpu_pny_nvidia_geforce_rtx_5080_oc_triple_fan_929/nflgzbw/"
+    },
+    {
+      "id": "newnqtc",
+      "type": "comment",
+      "subreddit": "intel",
+      "created_utc": "2025-09-18T15:51:07+00:00",
+      "score": 69,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.831,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/intel/comments/1nk5aq7/nvidia_and_intel_announce_jointly_developed_intel/newnqtc/"
+    },
+    {
+      "id": "nevjskz",
+      "type": "comment",
+      "subreddit": "intel",
+      "created_utc": "2025-09-18T12:28:06+00:00",
+      "score": 57,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/intel/comments/1nk5aq7/nvidia_and_intel_announce_jointly_developed_intel/nevjskz/"
+    },
+    {
+      "id": "nevvrot",
+      "type": "comment",
+      "subreddit": "intel",
+      "created_utc": "2025-09-18T13:35:01+00:00",
+      "score": 84,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/intel/comments/1nk5aq7/nvidia_and_intel_announce_jointly_developed_intel/nevvrot/"
+    },
+    {
+      "id": "new2sz0",
+      "type": "comment",
+      "subreddit": "intel",
+      "created_utc": "2025-09-18T14:11:08+00:00",
+      "score": 28,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.784,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/intel/comments/1nk5aq7/nvidia_and_intel_announce_jointly_developed_intel/new2sz0/"
+    },
+    {
+      "id": "newtmx7",
+      "type": "comment",
+      "subreddit": "intel",
+      "created_utc": "2025-09-18T16:19:17+00:00",
+      "score": 10,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.103,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/intel/comments/1nk5aq7/nvidia_and_intel_announce_jointly_developed_intel/newtmx7/"
+    },
+    {
+      "id": "1o1perl",
+      "type": "post",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-08T22:31:00+00:00",
+      "score": 6242,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.477,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o1perl/anybody_else_print_game_covers_to_make_fake/"
+    },
+    {
+      "id": "nii4u18",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-08T22:42:09+00:00",
+      "score": 4729,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o1perl/anybody_else_print_game_covers_to_make_fake/nii4u18/"
+    },
+    {
+      "id": "nii3e1e",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-08T22:33:33+00:00",
+      "score": 628,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.45,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o1perl/anybody_else_print_game_covers_to_make_fake/nii3e1e/"
+    },
+    {
+      "id": "nii3vor",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-08T22:36:29+00:00",
+      "score": 820,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1o1perl/anybody_else_print_game_covers_to_make_fake/nii3vor/"
+    },
+    {
+      "id": "1nzqwhk",
+      "type": "post",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-06T18:20:13+00:00",
+      "score": 5616,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.402,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nzqwhk/walmart_clearance_w/"
+    },
+    {
+      "id": "ni413oj",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-06T18:26:09+00:00",
+      "score": 4349,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.681,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nzqwhk/walmart_clearance_w/ni413oj/"
+    },
+    {
+      "id": "ni40yji",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-06T18:25:26+00:00",
+      "score": 1403,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.681,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nzqwhk/walmart_clearance_w/ni40yji/"
+    },
+    {
+      "id": "ni42ygy",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-06T18:35:24+00:00",
+      "score": 1530,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.599,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nzqwhk/walmart_clearance_w/ni42ygy/"
+    },
+    {
+      "id": "ni41pbc",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-10-06T18:29:08+00:00",
+      "score": 474,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.527,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nzqwhk/walmart_clearance_w/ni41pbc/"
+    },
+    {
+      "id": "1njeo3m",
+      "type": "post",
+      "subreddit": "gadgets",
+      "created_utc": "2025-09-17T14:28:12+00:00",
+      "score": 627,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/gadgets/comments/1njeo3m/frameworks_new_upgradable_gpu_for_laptops/"
+    },
+    {
+      "id": "neq8xzt",
+      "type": "comment",
+      "subreddit": "gadgets",
+      "created_utc": "2025-09-17T16:21:55+00:00",
+      "score": 141,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.052,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/gadgets/comments/1njeo3m/frameworks_new_upgradable_gpu_for_laptops/neq8xzt/"
+    },
+    {
+      "id": "nertvi2",
+      "type": "comment",
+      "subreddit": "gadgets",
+      "created_utc": "2025-09-17T20:51:13+00:00",
+      "score": 16,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/gadgets/comments/1njeo3m/frameworks_new_upgradable_gpu_for_laptops/nertvi2/"
+    },
+    {
+      "id": "nesbw6k",
+      "type": "comment",
+      "subreddit": "gadgets",
+      "created_utc": "2025-09-17T22:24:04+00:00",
+      "score": 5,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/gadgets/comments/1njeo3m/frameworks_new_upgradable_gpu_for_laptops/nesbw6k/"
+    },
+    {
+      "id": "nesaei1",
+      "type": "comment",
+      "subreddit": "gadgets",
+      "created_utc": "2025-09-17T22:15:42+00:00",
+      "score": 5,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/gadgets/comments/1njeo3m/frameworks_new_upgradable_gpu_for_laptops/nesaei1/"
+    },
+    {
+      "id": "1nwfbwu",
+      "type": "post",
+      "subreddit": "hardware",
+      "created_utc": "2025-10-02T20:39:37+00:00",
+      "score": 401,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nwfbwu/chinese_company_fengpo_launches_geforce_rtx_3080/"
+    },
+    {
+      "id": "nhfyxtt",
+      "type": "comment",
+      "subreddit": "hardware",
+      "created_utc": "2025-10-02T22:10:12+00:00",
+      "score": 118,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.214,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nwfbwu/chinese_company_fengpo_launches_geforce_rtx_3080/nhfyxtt/"
+    },
+    {
+      "id": "nhft9ir",
+      "type": "comment",
+      "subreddit": "hardware",
+      "created_utc": "2025-10-02T21:40:13+00:00",
+      "score": 22,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nwfbwu/chinese_company_fengpo_launches_geforce_rtx_3080/nhft9ir/"
+    },
+    {
+      "id": "nhhkj58",
+      "type": "comment",
+      "subreddit": "hardware",
+      "created_utc": "2025-10-03T03:52:41+00:00",
+      "score": 20,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.459,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nwfbwu/chinese_company_fengpo_launches_geforce_rtx_3080/nhhkj58/"
+    },
+    {
+      "id": "nhfmcnu",
+      "type": "comment",
+      "subreddit": "hardware",
+      "created_utc": "2025-10-02T21:04:16+00:00",
+      "score": 100,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.659,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nwfbwu/chinese_company_fengpo_launches_geforce_rtx_3080/nhfmcnu/"
+    },
+    {
+      "id": "nhgjjv8",
+      "type": "comment",
+      "subreddit": "hardware",
+      "created_utc": "2025-10-03T00:08:17+00:00",
+      "score": 11,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.625,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/hardware/comments/1nwfbwu/chinese_company_fengpo_launches_geforce_rtx_3080/nhgjjv8/"
+    },
+    {
+      "id": "1o1w84c",
+      "type": "post",
+      "subreddit": "BestofRedditorUpdates",
+      "created_utc": "2025-10-09T04:00:10+00:00",
+      "score": 4767,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.999,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/BestofRedditorUpdates/comments/1o1w84c/final_update_aio_for_threatening_to_take_my/"
+    },
+    {
+      "id": "nijk2fy",
+      "type": "comment",
+      "subreddit": "BestofRedditorUpdates",
+      "created_utc": "2025-10-09T04:05:14+00:00",
+      "score": 1923,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.545,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/BestofRedditorUpdates/comments/1o1w84c/final_update_aio_for_threatening_to_take_my/nijk2fy/"
+    },
+    {
+      "id": "nijlpcz",
+      "type": "comment",
+      "subreddit": "BestofRedditorUpdates",
+      "created_utc": "2025-10-09T04:18:19+00:00",
+      "score": 3643,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.224,
+      "intent": "feature request",
+      "themes": [],
+      "permalink": "https://reddit.com/r/BestofRedditorUpdates/comments/1o1w84c/final_update_aio_for_threatening_to_take_my/nijlpcz/"
+    },
+    {
+      "id": "nijljrw",
+      "type": "comment",
+      "subreddit": "BestofRedditorUpdates",
+      "created_utc": "2025-10-09T04:17:03+00:00",
+      "score": 747,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/BestofRedditorUpdates/comments/1o1w84c/final_update_aio_for_threatening_to_take_my/nijljrw/"
+    },
+    {
+      "id": "nijtfwc",
+      "type": "comment",
+      "subreddit": "BestofRedditorUpdates",
+      "created_utc": "2025-10-09T05:23:50+00:00",
+      "score": 668,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.807,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/BestofRedditorUpdates/comments/1o1w84c/final_update_aio_for_threatening_to_take_my/nijtfwc/"
+    },
+    {
+      "id": "1nibvmn",
+      "type": "post",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-16T08:32:22+00:00",
+      "score": 197,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.178,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nibvmn/gpu_asus_tuf_gaming_geforce_rtx_5070_12gb_gddr7/"
+    },
+    {
+      "id": "nehp6ig",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-16T08:32:54+00:00",
+      "score": 54,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.84,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nibvmn/gpu_asus_tuf_gaming_geforce_rtx_5070_12gb_gddr7/nehp6ig/"
+    },
+    {
+      "id": "nehw9v7",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-16T09:45:11+00:00",
+      "score": 17,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.976,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nibvmn/gpu_asus_tuf_gaming_geforce_rtx_5070_12gb_gddr7/nehw9v7/"
+    },
+    {
+      "id": "nehtbnj",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-16T09:15:33+00:00",
+      "score": 38,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nibvmn/gpu_asus_tuf_gaming_geforce_rtx_5070_12gb_gddr7/nehtbnj/"
+    },
+    {
+      "id": "nehurnn",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-16T09:30:15+00:00",
+      "score": 25,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.494,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nibvmn/gpu_asus_tuf_gaming_geforce_rtx_5070_12gb_gddr7/nehurnn/"
+    },
+    {
+      "id": "1nsc57i",
+      "type": "post",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-28T01:43:48+00:00",
+      "score": 188,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nsc57i/gpu_msi_nvidia_geforce_rtx_5060_ti_dual_fan_16gb/"
+    },
+    {
+      "id": "ngl0r16",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-28T02:17:00+00:00",
+      "score": 142,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.542,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nsc57i/gpu_msi_nvidia_geforce_rtx_5060_ti_dual_fan_16gb/ngl0r16/"
+    },
+    {
+      "id": "ngl1qnf",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-28T02:23:21+00:00",
+      "score": 20,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.25,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nsc57i/gpu_msi_nvidia_geforce_rtx_5060_ti_dual_fan_16gb/ngl1qnf/"
+    },
+    {
+      "id": "ngl040o",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-28T02:12:57+00:00",
+      "score": 18,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.273,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nsc57i/gpu_msi_nvidia_geforce_rtx_5060_ti_dual_fan_16gb/ngl040o/"
+    },
+    {
+      "id": "ngoyc3m",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-28T18:27:50+00:00",
+      "score": 5,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nsc57i/gpu_msi_nvidia_geforce_rtx_5060_ti_dual_fan_16gb/ngoyc3m/"
+    },
+    {
+      "id": "ngl32n9",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-28T02:32:08+00:00",
+      "score": 9,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nsc57i/gpu_msi_nvidia_geforce_rtx_5060_ti_dual_fan_16gb/ngl32n9/"
+    },
+    {
+      "id": "1nosknw",
+      "type": "post",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-23T20:33:18+00:00",
+      "score": 203,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nosknw/gpu_pny_nvidia_rtx_pro_6000_blackwell_workstation/"
+    },
+    {
+      "id": "nftzdoc",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-23T20:35:47+00:00",
+      "score": 462,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.511,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nosknw/gpu_pny_nvidia_rtx_pro_6000_blackwell_workstation/nftzdoc/"
+    },
+    {
+      "id": "nfu03l9",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-23T20:39:11+00:00",
+      "score": 255,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.698,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nosknw/gpu_pny_nvidia_rtx_pro_6000_blackwell_workstation/nfu03l9/"
+    },
+    {
+      "id": "nfu07rn",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-23T20:39:43+00:00",
+      "score": 60,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.077,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nosknw/gpu_pny_nvidia_rtx_pro_6000_blackwell_workstation/nfu07rn/"
+    },
+    {
+      "id": "nftzejc",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-23T20:35:54+00:00",
+      "score": 48,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.457,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nosknw/gpu_pny_nvidia_rtx_pro_6000_blackwell_workstation/nftzejc/"
+    },
+    {
+      "id": "nfu3h3e",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-23T20:54:44+00:00",
+      "score": 28,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.103,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1nosknw/gpu_pny_nvidia_rtx_pro_6000_blackwell_workstation/nfu3h3e/"
+    },
+    {
+      "id": "1nhvj89",
+      "type": "post",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-15T19:28:23+00:00",
+      "score": 4380,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.917,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nhvj89/cat_pissed_on_gpu_need_help_making_the_failing/"
+    },
+    {
+      "id": "neefa3o",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-15T19:35:50+00:00",
+      "score": 5259,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.141,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nhvj89/cat_pissed_on_gpu_need_help_making_the_failing/neefa3o/"
+    },
+    {
+      "id": "neep6k4",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-15T20:23:20+00:00",
+      "score": 1435,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.202,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nhvj89/cat_pissed_on_gpu_need_help_making_the_failing/neep6k4/"
+    },
+    {
+      "id": "neeub8p",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-15T20:48:09+00:00",
+      "score": 400,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.827,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nhvj89/cat_pissed_on_gpu_need_help_making_the_failing/neeub8p/"
+    },
+    {
+      "id": "neegahn",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-15T19:40:48+00:00",
+      "score": 51,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.559,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nhvj89/cat_pissed_on_gpu_need_help_making_the_failing/neegahn/"
+    },
+    {
+      "id": "nef5u99",
+      "type": "comment",
+      "subreddit": "pcmasterrace",
+      "created_utc": "2025-09-15T21:50:45+00:00",
+      "score": 51,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.402,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/pcmasterrace/comments/1nhvj89/cat_pissed_on_gpu_need_help_making_the_failing/nef5u99/"
+    },
+    {
+      "id": "nfzlp0p",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-24T18:07:48+00:00",
+      "score": 104,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.67,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1npjd8q/gpu_pny_nvidia_geforce_rtx_5080_oc_triple_fan_929/nfzlp0p/"
+    },
+    {
+      "id": "nfzsxvb",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-24T18:43:04+00:00",
+      "score": 102,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.315,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1npjd8q/gpu_pny_nvidia_geforce_rtx_5080_oc_triple_fan_929/nfzsxvb/"
+    },
+    {
+      "id": "nfzpvpt",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-24T18:28:08+00:00",
+      "score": 65,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.883,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1npjd8q/gpu_pny_nvidia_geforce_rtx_5080_oc_triple_fan_929/nfzpvpt/"
+    },
+    {
+      "id": "ng1xezb",
+      "type": "comment",
+      "subreddit": "buildapcsales",
+      "created_utc": "2025-09-25T01:36:48+00:00",
+      "score": 19,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.753,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapcsales/comments/1npjd8q/gpu_pny_nvidia_geforce_rtx_5080_oc_triple_fan_929/ng1xezb/"
+    },
+    {
+      "id": "1nrl1tk",
+      "type": "post",
+      "subreddit": "buildapc",
+      "created_utc": "2025-09-27T03:32:07+00:00",
+      "score": 89,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.922,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapc/comments/1nrl1tk/rtx_5060_is_one_the_best_graphics_cards_i_have/"
+    },
+    {
+      "id": "ngf9d1e",
+      "type": "comment",
+      "subreddit": "buildapc",
+      "created_utc": "2025-09-27T03:38:41+00:00",
+      "score": 185,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.784,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapc/comments/1nrl1tk/rtx_5060_is_one_the_best_graphics_cards_i_have/ngf9d1e/"
+    },
+    {
+      "id": "ngg5b56",
+      "type": "comment",
+      "subreddit": "buildapc",
+      "created_utc": "2025-09-27T08:21:01+00:00",
+      "score": 55,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.149,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapc/comments/1nrl1tk/rtx_5060_is_one_the_best_graphics_cards_i_have/ngg5b56/"
+    },
+    {
+      "id": "ngfamgr",
+      "type": "comment",
+      "subreddit": "buildapc",
+      "created_utc": "2025-09-27T03:47:56+00:00",
+      "score": 79,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.707,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapc/comments/1nrl1tk/rtx_5060_is_one_the_best_graphics_cards_i_have/ngfamgr/"
+    },
+    {
+      "id": "ngfqayo",
+      "type": "comment",
+      "subreddit": "buildapc",
+      "created_utc": "2025-09-27T05:58:05+00:00",
+      "score": 10,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.498,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapc/comments/1nrl1tk/rtx_5060_is_one_the_best_graphics_cards_i_have/ngfqayo/"
+    },
+    {
+      "id": "ngfcq1b",
+      "type": "comment",
+      "subreddit": "buildapc",
+      "created_utc": "2025-09-27T04:03:47+00:00",
+      "score": 18,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/buildapc/comments/1nrl1tk/rtx_5060_is_one_the_best_graphics_cards_i_have/ngfcq1b/"
+    }
+  ]
+}

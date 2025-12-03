@@ -27,7 +27,9 @@ def initialize_system():
             package = pickle.load(f)
         print(f"[SUCCESS] Loaded complete package v{package['version']}")
         
-        # Set embedded lexicon in globals
+        # Set embedded lexicon in globals (if available)
+        if 'lexicon' in package:
+            globals()['embedded_lexicon'] = package['lexicon']
         
         # Execute analyzer code from package
         exec(package['analyzer_code'], globals())
@@ -80,22 +82,44 @@ def health_check():
 @app.route('/package-info', methods=['GET'])
 def package_info():
     """Get information about the loaded package"""
-    if not package:
-        return jsonify({"error": "Package not loaded"}), 500
-    
-    return jsonify({
-        "version": package.get('version'),
-        "created": package.get('created'),
-        "description": package.get('description'),
-        "categories": package['metadata']['categories'],
-        "features": package['config']['features'],
-        "sentiment_rules": {
-            "positive_exceptions": len(package['metadata']['sentiment_rules']['positive_exceptions']),
-            "neutral_phrases": len(package['metadata']['sentiment_rules']['neutral_phrases']),
-            "negative_triggers": len(package['metadata']['sentiment_rules']['negative_triggers']),
-            "sarcasm_patterns": len(package['metadata']['sentiment_rules']['sarcasm_patterns'])
-        }
-    })
+    try:
+        if not package:
+            return jsonify({
+                "error": "Package not loaded",
+                "debug_info": {
+                    "package_loaded": False,
+                    "analyzer_loaded": analyzer is not None
+                }
+            }), 500
+        
+        return jsonify({
+            "version": package.get('version'),
+            "created": package.get('created'),
+            "description": package.get('description'),
+            "categories": package.get('metadata', {}).get('categories', []),
+            "features": package.get('config', {}).get('features', {}),
+            "sentiment_rules": {
+                "positive_exceptions": len(package.get('metadata', {}).get('sentiment_rules', {}).get('positive_exceptions', [])),
+                "neutral_phrases": len(package.get('metadata', {}).get('sentiment_rules', {}).get('neutral_phrases', [])),
+                "negative_triggers": len(package.get('metadata', {}).get('sentiment_rules', {}).get('negative_triggers', [])),
+                "sarcasm_patterns": len(package.get('metadata', {}).get('sentiment_rules', {}).get('sarcasm_patterns', []))
+            },
+            "debug_info": {
+                "package_loaded": True,
+                "analyzer_loaded": analyzer is not None,
+                "package_keys": list(package.keys()) if package else []
+            }
+        })
+    except Exception as e:
+        import traceback
+        return jsonify({
+            "error": f"Error retrieving package info: {str(e)}",
+            "traceback": traceback.format_exc(),
+            "debug_info": {
+                "package_loaded": package is not None,
+                "analyzer_loaded": analyzer is not None
+            }
+        }), 500
 
 
 @app.route('/analyze-text', methods=['POST'])
@@ -301,3 +325,11 @@ def not_found(error):
 @app.errorhandler(500)
 def internal_error(error):
     return jsonify({"error": "Internal server error"}), 500
+
+
+if __name__ == '__main__':
+    # Initialize the system before running
+    initialize_system()
+    
+    # Run the Flask app
+    app.run(host='127.0.0.1', port=5000, debug=True)

@@ -1,0 +1,18 @@
+# Data Collection
+praw==7.7.1
+
+# Data Processing and Management
+pandas==2.0.3
+numpy
+matplotlib
+seaborn
+
+# Natural Language Processing (NLP)
+transformers==4.30.2
+torch
+nltk
+textblob
+spacy
+
+# Backend
+Flask==3.1.2
