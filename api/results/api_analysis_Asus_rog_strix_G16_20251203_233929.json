@@ -1,0 +1,1370 @@
+{
+  "meta": {
+    "product": "Asus rog strix G16",
+    "time_window": "last 30 days",
+    "sample_size": 95,
+    "subreddits": [
+      "all"
+    ]
+  },
+  "summary": {
+    "overall_sentiment_distribution": {
+      "positive": 52,
+      "neutral": 29,
+      "negative": 14
+    },
+    "avg_sentiment_score": 0.477,
+    "top_phrases": {
+      "positive": [
+        "5070 ti",
+        "asus rog",
+        "asus rog strix",
+        "g16 2025",
+        "like new",
+        "rog strix",
+        "rog strix g16",
+        "strix g16",
+        "strix g16 2025",
+        "used like"
+      ],
+      "neutral": [
+        "asus rog",
+        "asus rog strix",
+        "açık kaynak",
+        "por la",
+        "qd oled",
+        "que quieras",
+        "rog strix",
+        "rog strix g16",
+        "sizzling noise",
+        "strix g16"
+      ],
+      "negative": [
+        "asus rog",
+        "asus rog strix",
+        "gaming prevent",
+        "prevent overheating",
+        "rog strix",
+        "rog strix g16",
+        "ryzen laptop",
+        "service center",
+        "strix g16",
+        "strix g16 2025"
+      ]
+    },
+    "themes": [],
+    "trend_by_day": [
+      {
+        "date": "2025-11-04",
+        "count": 5,
+        "avg_sentiment": 0.083
+      },
+      {
+        "date": "2025-11-05",
+        "count": 1,
+        "avg_sentiment": 0.586
+      },
+      {
+        "date": "2025-11-06",
+        "count": 3,
+        "avg_sentiment": -0.04
+      },
+      {
+        "date": "2025-11-07",
+        "count": 1,
+        "avg_sentiment": 0.0
+      },
+      {
+        "date": "2025-11-08",
+        "count": 15,
+        "avg_sentiment": 0.383
+      },
+      {
+        "date": "2025-11-09",
+        "count": 1,
+        "avg_sentiment": 0.0
+      },
+      {
+        "date": "2025-11-10",
+        "count": 1,
+        "avg_sentiment": 0.0
+      },
+      {
+        "date": "2025-11-17",
+        "count": 5,
+        "avg_sentiment": 0.369
+      },
+      {
+        "date": "2025-11-18",
+        "count": 9,
+        "avg_sentiment": 0.491
+      },
+      {
+        "date": "2025-11-19",
+        "count": 1,
+        "avg_sentiment": 0.66
+      },
+      {
+        "date": "2025-11-20",
+        "count": 14,
+        "avg_sentiment": 0.33
+      },
+      {
+        "date": "2025-11-21",
+        "count": 7,
+        "avg_sentiment": 0.186
+      },
+      {
+        "date": "2025-11-22",
+        "count": 1,
+        "avg_sentiment": 0.886
+      },
+      {
+        "date": "2025-11-23",
+        "count": 2,
+        "avg_sentiment": 0.286
+      },
+      {
+        "date": "2025-11-24",
+        "count": 6,
+        "avg_sentiment": 0.359
+      },
+      {
+        "date": "2025-11-25",
+        "count": 4,
+        "avg_sentiment": 0.897
+      },
+      {
+        "date": "2025-11-27",
+        "count": 5,
+        "avg_sentiment": 0.063
+      },
+      {
+        "date": "2025-11-28",
+        "count": 1,
+        "avg_sentiment": 0.913
+      },
+      {
+        "date": "2025-11-29",
+        "count": 2,
+        "avg_sentiment": 0.595
+      },
+      {
+        "date": "2025-11-30",
+        "count": 1,
+        "avg_sentiment": -0.6
+      },
+      {
+        "date": "2025-12-01",
+        "count": 8,
+        "avg_sentiment": 0.078
+      },
+      {
+        "date": "2025-12-02",
+        "count": 2,
+        "avg_sentiment": -0.705
+      }
+    ],
+    "actions": {
+      "fix_first": [
+        "Damn thats horrible, whats your region? Ive got strix g16 too and fortunately Ive not faced this iss...",
+        "Ryzen laptop processors with integrated graphics often struggle to wake from sleep and often require...",
+        "ASUS ROG Strix G16 died with burning smell Hey Guys, ASUS ROG Strix G614JV i7 13th hx, 4060 Purchase..."
+      ],
+      "amplify": [
+        "Thats unlikely. Buyers remorse is quite common for pricy items and amazon checks them quite good if ...",
+        "NEED ADVICE - Spent nearly INR 2 lakhs recently on ASUS ROG G16 Ultra core 9 275HX RTX 5060. Stutter...",
+        "Ugh we love Blue and Yellow, try to suport brick and mortar in general as much a possible. But our l..."
+      ]
+    }
+  },
+  "quotes": [
+    {
+      "sentiment": "positive",
+      "excerpt": "ROG Strix G16 2025 RTX 5080 with Custom Upgrades! After lurking and saving since selling my last machine, I finally pulled the trigger and joined the modern gaming laptop club - say hello to my new RO...",
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1orak0m/rog_strix_g16_2025_rtx_5080_with_custom_upgrades/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "NEED ADVICE - Spent nearly INR 2 lakhs recently on ASUS ROG G16 Ultra core 9 275HX RTX 5060. Stutters Randomly ASUS Says Normal. Need Evidence From Other Owners. Anyone Else Facing This? Hi all, Im lo...",
+      "permalink": "https://reddit.com/r/IndianGaming/comments/1p80b35/need_advice_spent_nearly_inr_2_lakhs_recently_on/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Lenovo Legion Pro 7i vs ASUS ROG Strix G16 Ive narrowed it down to between these 2 computers. The Lenovo with the OLED screen, Intel Ultra 9 275HX with a 5080 vs the ROG Strix AMD 9955HX3D 5070 Ti. Th...",
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p258vw/lenovo_legion_pro_7i_vs_asus_rog_strix_g16/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "This used to happen with me on windows 10 when I force installed intel chipset drivers even when not supported. It was the scheduler acting up, may be try reinstalling chipset drivers even",
+      "permalink": "https://reddit.com/r/IndianGaming/comments/1p80b35/need_advice_spent_nearly_inr_2_lakhs_recently_on/nr1hyuv/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "this is a serious problem in asus laptops something related to task scheduling i remember seeing a big tech youtuber making a video on this issue see the below video from ltt",
+      "permalink": "https://reddit.com/r/IndianGaming/comments/1p80b35/need_advice_spent_nearly_inr_2_lakhs_recently_on/nr1icg1/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "FWIW you can talk the Lenovo reps on chat down to closer to 2300 for 9955hx3d 5080 64GB RAM combo...I am not a teacher lol.",
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p258vw/lenovo_legion_pro_7i_vs_asus_rog_strix_g16/npusnp3/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "BestBuy Open Box ASUS ROG Strix G16 Gaming Laptop 16 FHD 165Hz Display AMD Ryzen 9 HX NVIDIA GeForce RTX 5070 Ti 16GB RAM 1TB SSD Eclipse Gray. Now 1,277.99 After 36 Off",
+      "permalink": "https://reddit.com/r/LaptopDeals/comments/1onuzv1/bestbuy_open_box_asus_rog_strix_g16_gaming_laptop/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "Rog strix vs lenovo legion Im a first year CS student. Just need a laptop that should last a decade. ASUS ROG Strix G16,Samrtchoice, AMD Ryzen 9 8940HX, Gaming LaptopRTX 5050-8GB16GB RAM1TB SSDFHD1616...",
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1orfery/rog_strix_vs_lenovo_legion/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "My Asus Rog strix G16 is making cracking and sizzling noise! So my Rog strix G16 is suddenly making loud crackling and sizzling noise. Especially when just starting up or doing something intensive. It...",
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1orif6k/my_asus_rog_strix_g16_is_making_cracking_and/"
+    }
+  ],
+  "items_scored": [
+    {
+      "id": "1orak0m",
+      "type": "post",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-08T00:00:57+00:00",
+      "score": 248,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.924,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1orak0m/rog_strix_g16_2025_rtx_5080_with_custom_upgrades/"
+    },
+    {
+      "id": "nnovypi",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-08T00:40:50+00:00",
+      "score": 20,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.884,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1orak0m/rog_strix_g16_2025_rtx_5080_with_custom_upgrades/nnovypi/"
+    },
+    {
+      "id": "nnozcke",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-08T01:02:15+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.802,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1orak0m/rog_strix_g16_2025_rtx_5080_with_custom_upgrades/nnozcke/"
+    },
+    {
+      "id": "nnozi82",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-08T01:03:17+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.584,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1orak0m/rog_strix_g16_2025_rtx_5080_with_custom_upgrades/nnozi82/"
+    },
+    {
+      "id": "nnpbc4r",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-08T02:20:42+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1orak0m/rog_strix_g16_2025_rtx_5080_with_custom_upgrades/nnpbc4r/"
+    },
+    {
+      "id": "nnpkqpr",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-08T03:23:11+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1orak0m/rog_strix_g16_2025_rtx_5080_with_custom_upgrades/nnpkqpr/"
+    },
+    {
+      "id": "1p80b35",
+      "type": "post",
+      "subreddit": "IndianGaming",
+      "created_utc": "2025-11-27T11:49:32+00:00",
+      "score": 117,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.954,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianGaming/comments/1p80b35/need_advice_spent_nearly_inr_2_lakhs_recently_on/"
+    },
+    {
+      "id": "nr1hyuv",
+      "type": "comment",
+      "subreddit": "IndianGaming",
+      "created_utc": "2025-11-27T12:02:18+00:00",
+      "score": 62,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.241,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianGaming/comments/1p80b35/need_advice_spent_nearly_inr_2_lakhs_recently_on/nr1hyuv/"
+    },
+    {
+      "id": "nr1icg1",
+      "type": "comment",
+      "subreddit": "IndianGaming",
+      "created_utc": "2025-11-27T12:05:28+00:00",
+      "score": 28,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.459,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianGaming/comments/1p80b35/need_advice_spent_nearly_inr_2_lakhs_recently_on/nr1icg1/"
+    },
+    {
+      "id": "nr1jsyh",
+      "type": "comment",
+      "subreddit": "IndianGaming",
+      "created_utc": "2025-11-27T12:17:23+00:00",
+      "score": 11,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.1,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianGaming/comments/1p80b35/need_advice_spent_nearly_inr_2_lakhs_recently_on/nr1jsyh/"
+    },
+    {
+      "id": "nr1i1p3",
+      "type": "comment",
+      "subreddit": "IndianGaming",
+      "created_utc": "2025-11-27T12:02:59+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.16,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/IndianGaming/comments/1p80b35/need_advice_spent_nearly_inr_2_lakhs_recently_on/nr1i1p3/"
+    },
+    {
+      "id": "1p258vw",
+      "type": "post",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-20T14:56:34+00:00",
+      "score": 32,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.832,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p258vw/lenovo_legion_pro_7i_vs_asus_rog_strix_g16/"
+    },
+    {
+      "id": "npusnp3",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-20T15:14:20+00:00",
+      "score": 23,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.325,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p258vw/lenovo_legion_pro_7i_vs_asus_rog_strix_g16/npusnp3/"
+    },
+    {
+      "id": "npuseep",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-20T15:13:04+00:00",
+      "score": 8,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p258vw/lenovo_legion_pro_7i_vs_asus_rog_strix_g16/npuseep/"
+    },
+    {
+      "id": "npusrnj",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-20T15:14:53+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.421,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p258vw/lenovo_legion_pro_7i_vs_asus_rog_strix_g16/npusrnj/"
+    },
+    {
+      "id": "npuwmof",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-20T15:33:56+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p258vw/lenovo_legion_pro_7i_vs_asus_rog_strix_g16/npuwmof/"
+    },
+    {
+      "id": "npv5e89",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-20T16:16:05+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p258vw/lenovo_legion_pro_7i_vs_asus_rog_strix_g16/npv5e89/"
+    },
+    {
+      "id": "1orfery",
+      "type": "post",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-11-08T03:51:49+00:00",
+      "score": 12,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1orfery/rog_strix_vs_lenovo_legion/"
+    },
+    {
+      "id": "nnqa1u7",
+      "type": "comment",
+      "subreddit": "LaptopDealsIndia",
+      "created_utc": "2025-11-08T06:50:50+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.502,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDealsIndia/comments/1orfery/rog_strix_vs_lenovo_legion/nnqa1u7/"
+    },
+    {
+      "id": "1p36m09",
+      "type": "post",
+      "subreddit": "Monitors",
+      "created_utc": "2025-11-21T18:39:34+00:00",
+      "score": 11,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Monitors/comments/1p36m09/msi_mag_272qp_qdoled_x50_vs_asus_rog_strix/"
+    },
+    {
+      "id": "nq2e94j",
+      "type": "comment",
+      "subreddit": "Monitors",
+      "created_utc": "2025-11-21T18:44:33+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.666,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Monitors/comments/1p36m09/msi_mag_272qp_qdoled_x50_vs_asus_rog_strix/nq2e94j/"
+    },
+    {
+      "id": "nq4ppq3",
+      "type": "comment",
+      "subreddit": "Monitors",
+      "created_utc": "2025-11-22T02:44:14+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.886,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Monitors/comments/1p36m09/msi_mag_272qp_qdoled_x50_vs_asus_rog_strix/nq4ppq3/"
+    },
+    {
+      "id": "1orif6k",
+      "type": "post",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-08T06:36:36+00:00",
+      "score": 12,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1orif6k/my_asus_rog_strix_g16_is_making_cracking_and/"
+    },
+    {
+      "id": "nnqbvnw",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-08T07:08:40+00:00",
+      "score": 10,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1orif6k/my_asus_rog_strix_g16_is_making_cracking_and/nnqbvnw/"
+    },
+    {
+      "id": "nnql53u",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-08T08:42:37+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.557,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1orif6k/my_asus_rog_strix_g16_is_making_cracking_and/nnql53u/"
+    },
+    {
+      "id": "nnqrji7",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-08T09:49:28+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1orif6k/my_asus_rog_strix_g16_is_making_cracking_and/nnqrji7/"
+    },
+    {
+      "id": "nnvnfex",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-09T04:04:46+00:00",
+      "score": 4,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1orif6k/my_asus_rog_strix_g16_is_making_cracking_and/nnvnfex/"
+    },
+    {
+      "id": "nns9286",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-08T16:11:18+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1orif6k/my_asus_rog_strix_g16_is_making_cracking_and/nns9286/"
+    },
+    {
+      "id": "1pbiemp",
+      "type": "post",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-12-01T17:09:34+00:00",
+      "score": 14,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1pbiemp/asus_rog_strix_g16_died_with_burning_smell/"
+    },
+    {
+      "id": "nrr1lqc",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-12-01T18:31:02+00:00",
+      "score": 8,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.494,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1pbiemp/asus_rog_strix_g16_died_with_burning_smell/nrr1lqc/"
+    },
+    {
+      "id": "nrqyyog",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-12-01T18:18:11+00:00",
+      "score": 4,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "usage tip",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1pbiemp/asus_rog_strix_g16_died_with_burning_smell/nrqyyog/"
+    },
+    {
+      "id": "nrt6avf",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-12-02T01:23:05+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.811,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1pbiemp/asus_rog_strix_g16_died_with_burning_smell/nrt6avf/"
+    },
+    {
+      "id": "nrubdab",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-12-02T05:49:08+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1pbiemp/asus_rog_strix_g16_died_with_burning_smell/nrubdab/"
+    },
+    {
+      "id": "nrqm3w9",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-12-01T17:14:41+00:00",
+      "score": 4,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.077,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1pbiemp/asus_rog_strix_g16_died_with_burning_smell/nrqm3w9/"
+    },
+    {
+      "id": "1p2lb01",
+      "type": "post",
+      "subreddit": "indotech",
+      "created_utc": "2025-11-21T01:21:39+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/indotech/comments/1p2lb01/kipas_gpu_laptop_asus_rog_strix_g16_2023_berhenti/"
+    },
+    {
+      "id": "npyvg4x",
+      "type": "comment",
+      "subreddit": "indotech",
+      "created_utc": "2025-11-21T04:21:06+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/indotech/comments/1p2lb01/kipas_gpu_laptop_asus_rog_strix_g16_2023_berhenti/npyvg4x/"
+    },
+    {
+      "id": "npy5rwr",
+      "type": "comment",
+      "subreddit": "indotech",
+      "created_utc": "2025-11-21T01:45:05+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/indotech/comments/1p2lb01/kipas_gpu_laptop_asus_rog_strix_g16_2023_berhenti/npy5rwr/"
+    },
+    {
+      "id": "npyix2u",
+      "type": "comment",
+      "subreddit": "indotech",
+      "created_utc": "2025-11-21T03:02:16+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/indotech/comments/1p2lb01/kipas_gpu_laptop_asus_rog_strix_g16_2023_berhenti/npyix2u/"
+    },
+    {
+      "id": "npykes5",
+      "type": "comment",
+      "subreddit": "indotech",
+      "created_utc": "2025-11-21T03:11:10+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/indotech/comments/1p2lb01/kipas_gpu_laptop_asus_rog_strix_g16_2023_berhenti/npykes5/"
+    },
+    {
+      "id": "1p065k2",
+      "type": "post",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-18T07:57:23+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.924,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p065k2/asus_rog_strix_g16_i9_4070/"
+    },
+    {
+      "id": "nphem21",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-18T12:42:52+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p065k2/asus_rog_strix_g16_i9_4070/nphem21/"
+    },
+    {
+      "id": "npgm2ke",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-18T08:19:36+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p065k2/asus_rog_strix_g16_i9_4070/npgm2ke/"
+    },
+    {
+      "id": "1p5js8g",
+      "type": "post",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-24T15:21:12+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.759,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p5js8g/35_hrs_of_battery_life_in_asus_rog_strix_g16_2025/"
+    },
+    {
+      "id": "nqjitfq",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-24T15:27:13+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p5js8g/35_hrs_of_battery_life_in_asus_rog_strix_g16_2025/nqjitfq/"
+    },
+    {
+      "id": "nqjo6fn",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-24T15:54:25+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p5js8g/35_hrs_of_battery_life_in_asus_rog_strix_g16_2025/nqjo6fn/"
+    },
+    {
+      "id": "nqkd7bo",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-24T17:58:23+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.813,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p5js8g/35_hrs_of_battery_life_in_asus_rog_strix_g16_2025/nqkd7bo/"
+    },
+    {
+      "id": "1p224u9",
+      "type": "post",
+      "subreddit": "ASUS",
+      "created_utc": "2025-11-20T12:40:43+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.782,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1p224u9/is_the_asus_rog_strix_2015_a_good_option_to_buy/"
+    },
+    {
+      "id": "npu57uw",
+      "type": "comment",
+      "subreddit": "ASUS",
+      "created_utc": "2025-11-20T13:02:09+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.842,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1p224u9/is_the_asus_rog_strix_2015_a_good_option_to_buy/npu57uw/"
+    },
+    {
+      "id": "npupd6k",
+      "type": "comment",
+      "subreddit": "ASUS",
+      "created_utc": "2025-11-20T14:57:26+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.731,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1p224u9/is_the_asus_rog_strix_2015_a_good_option_to_buy/npupd6k/"
+    },
+    {
+      "id": "npuvcni",
+      "type": "comment",
+      "subreddit": "ASUS",
+      "created_utc": "2025-11-20T15:27:41+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.662,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1p224u9/is_the_asus_rog_strix_2015_a_good_option_to_buy/npuvcni/"
+    },
+    {
+      "id": "npvjb59",
+      "type": "comment",
+      "subreddit": "ASUS",
+      "created_utc": "2025-11-20T17:23:11+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUS/comments/1p224u9/is_the_asus_rog_strix_2015_a_good_option_to_buy/npvjb59/"
+    },
+    {
+      "id": "1oqamod",
+      "type": "post",
+      "subreddit": "LinuxTurkey",
+      "created_utc": "2025-11-06T20:54:33+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.34,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LinuxTurkey/comments/1oqamod/asus_rog_laptoplarda_linux_deneyimi_nasıldır/"
+    },
+    {
+      "id": "nnhhyfn",
+      "type": "comment",
+      "subreddit": "LinuxTurkey",
+      "created_utc": "2025-11-06T21:05:08+00:00",
+      "score": 5,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.459,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LinuxTurkey/comments/1oqamod/asus_rog_laptoplarda_linux_deneyimi_nasıldır/nnhhyfn/"
+    },
+    {
+      "id": "nnjxnp1",
+      "type": "comment",
+      "subreddit": "LinuxTurkey",
+      "created_utc": "2025-11-07T06:00:19+00:00",
+      "score": 3,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LinuxTurkey/comments/1oqamod/asus_rog_laptoplarda_linux_deneyimi_nasıldır/nnjxnp1/"
+    },
+    {
+      "id": "nnhikas",
+      "type": "comment",
+      "subreddit": "LinuxTurkey",
+      "created_utc": "2025-11-06T21:08:07+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LinuxTurkey/comments/1oqamod/asus_rog_laptoplarda_linux_deneyimi_nasıldır/nnhikas/"
+    },
+    {
+      "id": "no0vubo",
+      "type": "comment",
+      "subreddit": "LinuxTurkey",
+      "created_utc": "2025-11-10T00:16:35+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LinuxTurkey/comments/1oqamod/asus_rog_laptoplarda_linux_deneyimi_nasıldır/no0vubo/"
+    },
+    {
+      "id": "1p4hl7e",
+      "type": "post",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-23T08:28:25+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.572,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p4hl7e/rog_strix_g16_2024_w_key_malfunctioning_thoughts/"
+    },
+    {
+      "id": "nqbv016",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-23T08:32:03+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p4hl7e/rog_strix_g16_2024_w_key_malfunctioning_thoughts/nqbv016/"
+    },
+    {
+      "id": "1ozvlax",
+      "type": "post",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-17T23:10:51+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.502,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1ozvlax/asus_strix_g16_vs_scar_16_better_gpu_vs_better/"
+    },
+    {
+      "id": "npersfk",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-18T00:22:02+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.842,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1ozvlax/asus_strix_g16_vs_scar_16_better_gpu_vs_better/npersfk/"
+    },
+    {
+      "id": "npexyji",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-18T00:57:51+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.707,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1ozvlax/asus_strix_g16_vs_scar_16_better_gpu_vs_better/npexyji/"
+    },
+    {
+      "id": "npekrb1",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-17T23:41:19+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1ozvlax/asus_strix_g16_vs_scar_16_better_gpu_vs_better/npekrb1/"
+    },
+    {
+      "id": "npl9x9w",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-19T00:48:32+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.66,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1ozvlax/asus_strix_g16_vs_scar_16_better_gpu_vs_better/npl9x9w/"
+    },
+    {
+      "id": "npum9f2",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-20T14:40:59+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.802,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p229xj/is_the_asus_rog_strix_2015_a_good_option_to_buy/npum9f2/"
+    },
+    {
+      "id": "npuhhrv",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-20T14:14:42+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p229xj/is_the_asus_rog_strix_2015_a_good_option_to_buy/npuhhrv/"
+    },
+    {
+      "id": "npvqqoq",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-20T17:59:19+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p229xj/is_the_asus_rog_strix_2015_a_good_option_to_buy/npvqqoq/"
+    },
+    {
+      "id": "1p0nel7",
+      "type": "post",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-18T20:46:33+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.586,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p0nel7/asus_rog_strix_g16_rtx_5060_ryzen_9_8940hx_is/"
+    },
+    {
+      "id": "npk44bu",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-18T20:59:23+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.836,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p0nel7/asus_rog_strix_g16_rtx_5060_ryzen_9_8940hx_is/npk44bu/"
+    },
+    {
+      "id": "npkelqk",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-18T21:51:29+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.945,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p0nel7/asus_rog_strix_g16_rtx_5060_ryzen_9_8940hx_is/npkelqk/"
+    },
+    {
+      "id": "npkiyfw",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-18T22:13:52+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p0nel7/asus_rog_strix_g16_rtx_5060_ryzen_9_8940hx_is/npkiyfw/"
+    },
+    {
+      "id": "1onuzv1",
+      "type": "post",
+      "subreddit": "LaptopDeals",
+      "created_utc": "2025-11-04T01:54:26+00:00",
+      "score": 21,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDeals/comments/1onuzv1/bestbuy_open_box_asus_rog_strix_g16_gaming_laptop/"
+    },
+    {
+      "id": "nn0nv6k",
+      "type": "comment",
+      "subreddit": "LaptopDeals",
+      "created_utc": "2025-11-04T06:26:49+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.951,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDeals/comments/1onuzv1/bestbuy_open_box_asus_rog_strix_g16_gaming_laptop/nn0nv6k/"
+    },
+    {
+      "id": "nn0a2gp",
+      "type": "comment",
+      "subreddit": "LaptopDeals",
+      "created_utc": "2025-11-04T04:33:32+00:00",
+      "score": 5,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.536,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDeals/comments/1onuzv1/bestbuy_open_box_asus_rog_strix_g16_gaming_laptop/nn0a2gp/"
+    },
+    {
+      "id": "nn1s7hs",
+      "type": "comment",
+      "subreddit": "LaptopDeals",
+      "created_utc": "2025-11-04T13:16:10+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDeals/comments/1onuzv1/bestbuy_open_box_asus_rog_strix_g16_gaming_laptop/nn1s7hs/"
+    },
+    {
+      "id": "nn7g6or",
+      "type": "comment",
+      "subreddit": "LaptopDeals",
+      "created_utc": "2025-11-05T08:35:58+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.586,
+      "intent": "feature request",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDeals/comments/1onuzv1/bestbuy_open_box_asus_rog_strix_g16_gaming_laptop/nn7g6or/"
+    },
+    {
+      "id": "nn086ml",
+      "type": "comment",
+      "subreddit": "LaptopDeals",
+      "created_utc": "2025-11-04T04:19:59+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LaptopDeals/comments/1onuzv1/bestbuy_open_box_asus_rog_strix_g16_gaming_laptop/nn086ml/"
+    },
+    {
+      "id": "1p5strr",
+      "type": "post",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-24T20:52:52+00:00",
+      "score": 9,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.585,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p5strr/what_should_i_buy_asus_rog_strix_g16_2025_vs_asus/"
+    },
+    {
+      "id": "nqltihg",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-24T22:18:10+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p5strr/what_should_i_buy_asus_rog_strix_g16_2025_vs_asus/nqltihg/"
+    },
+    {
+      "id": "1ozgq52",
+      "type": "post",
+      "subreddit": "PakGamers",
+      "created_utc": "2025-11-17T13:47:55+00:00",
+      "score": 5,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/PakGamers/comments/1ozgq52/asus_rog_strix_g16_in_lahore/"
+    },
+    {
+      "id": "npbev37",
+      "type": "comment",
+      "subreddit": "PakGamers",
+      "created_utc": "2025-11-17T13:57:10+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/PakGamers/comments/1ozgq52/asus_rog_strix_g16_in_lahore/npbev37/"
+    },
+    {
+      "id": "npbgz41",
+      "type": "comment",
+      "subreddit": "PakGamers",
+      "created_utc": "2025-11-17T14:09:37+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.586,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/PakGamers/comments/1ozgq52/asus_rog_strix_g16_in_lahore/npbgz41/"
+    },
+    {
+      "id": "1p9i51l",
+      "type": "post",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-29T06:46:07+00:00",
+      "score": 11,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.875,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p9i51l/asus_rog_strix_g16_gaming_laptop_is_now_at_all/"
+    },
+    {
+      "id": "nrdp6hm",
+      "type": "comment",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-29T14:02:15+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.314,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p9i51l/asus_rog_strix_g16_gaming_laptop_is_now_at_all/nrdp6hm/"
+    },
+    {
+      "id": "1p6igrb",
+      "type": "post",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-25T17:23:27+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.944,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p6igrb/good_deal_on_amazon_right_now_on_asus_g16_used/"
+    },
+    {
+      "id": "nqqic6o",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-25T17:29:06+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.942,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p6igrb/good_deal_on_amazon_right_now_on_asus_g16_used/nqqic6o/"
+    },
+    {
+      "id": "nqrgwy7",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-25T20:18:24+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.735,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p6igrb/good_deal_on_amazon_right_now_on_asus_g16_used/nqrgwy7/"
+    },
+    {
+      "id": "nqrlgvi",
+      "type": "comment",
+      "subreddit": "GamingLaptops",
+      "created_utc": "2025-11-25T20:41:09+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.969,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/GamingLaptops/comments/1p6igrb/good_deal_on_amazon_right_now_on_asus_g16_used/nqrlgvi/"
+    },
+    {
+      "id": "nnqdhru",
+      "type": "comment",
+      "subreddit": "LenovoLegion",
+      "created_utc": "2025-11-08T07:24:52+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LenovoLegion/comments/1orffim/rog_strix_vs_lenovo_legion/nnqdhru/"
+    },
+    {
+      "id": "nnryowa",
+      "type": "comment",
+      "subreddit": "LenovoLegion",
+      "created_utc": "2025-11-08T15:15:42+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.625,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/LenovoLegion/comments/1orffim/rog_strix_vs_lenovo_legion/nnryowa/"
+    },
+    {
+      "id": "1p8vp04",
+      "type": "post",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-28T14:07:12+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.913,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1p8vp04/rog_strix_g16_overheating_after_motherboard/"
+    },
+    {
+      "id": "1paufio",
+      "type": "post",
+      "subreddit": "ASUSROG",
+      "created_utc": "2025-11-30T21:44:52+00:00",
+      "score": 15,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/ASUSROG/comments/1paufio/asus_rog_strix_g16_2025_model_g615jmras742025/"
+    },
+    {
+      "id": "1pbcdj2",
+      "type": "post",
+      "subreddit": "techsupport",
+      "created_utc": "2025-12-01T13:10:22+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.792,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/techsupport/comments/1pbcdj2/inconsistency_when_turning_on_asus_strix_g16/"
+    },
+    {
+      "id": "nrpdsne",
+      "type": "comment",
+      "subreddit": "techsupport",
+      "created_utc": "2025-12-01T13:13:41+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.619,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/techsupport/comments/1pbcdj2/inconsistency_when_turning_on_asus_strix_g16/nrpdsne/"
+    },
+    {
+      "id": "nrqmntx",
+      "type": "comment",
+      "subreddit": "techsupport",
+      "created_utc": "2025-12-01T17:17:30+00:00",
+      "score": 2,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/techsupport/comments/1pbcdj2/inconsistency_when_turning_on_asus_strix_g16/nrqmntx/"
+    },
+    {
+      "id": "nrqt1dn",
+      "type": "comment",
+      "subreddit": "techsupport",
+      "created_utc": "2025-12-01T17:49:20+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/techsupport/comments/1pbcdj2/inconsistency_when_turning_on_asus_strix_g16/nrqt1dn/"
+    }
+  ]
+}

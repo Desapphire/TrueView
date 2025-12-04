@@ -1,0 +1,1424 @@
+{
+  "meta": {
+    "product": "samsung s25 ultra",
+    "time_window": "last 30 days",
+    "sample_size": 102,
+    "subreddits": [
+      "all"
+    ]
+  },
+  "summary": {
+    "overall_sentiment_distribution": {
+      "positive": 66,
+      "neutral": 20,
+      "negative": 16
+    },
+    "avg_sentiment_score": 0.299,
+    "top_phrases": {
+      "positive": [
+        "100 galaxy",
+        "100 galaxy s25",
+        "black friday",
+        "galaxy s25",
+        "galaxy s25 ultra",
+        "galaxy s26",
+        "galaxy s26 ultra",
+        "s25 ultra",
+        "s26 ultra",
+        "samsung galaxy"
+      ],
+      "neutral": [
+        "buy phones",
+        "s25 ultra",
+        "ultra damn",
+        "ultra damn like",
+        "ultra leaker",
+        "ultra leaker compares",
+        "ultra pair",
+        "ultra pair buds",
+        "upped game",
+        "upped game sorry"
+      ],
+      "negative": [
+        "10 pro",
+        "base s25",
+        "galaxy s25",
+        "galaxy s25 ultra",
+        "new sd",
+        "new sd chip",
+        "pixel 10",
+        "pixel 10 pro",
+        "s25 ultra",
+        "sd chip"
+      ]
+    },
+    "themes": [],
+    "trend_by_day": [
+      {
+        "date": "2025-11-05",
+        "count": 6,
+        "avg_sentiment": 0.474
+      },
+      {
+        "date": "2025-11-08",
+        "count": 3,
+        "avg_sentiment": 0.097
+      },
+      {
+        "date": "2025-11-11",
+        "count": 11,
+        "avg_sentiment": 0.383
+      },
+      {
+        "date": "2025-11-12",
+        "count": 2,
+        "avg_sentiment": 0.931
+      },
+      {
+        "date": "2025-11-13",
+        "count": 1,
+        "avg_sentiment": 0.872
+      },
+      {
+        "date": "2025-11-14",
+        "count": 2,
+        "avg_sentiment": 0.318
+      },
+      {
+        "date": "2025-11-17",
+        "count": 6,
+        "avg_sentiment": -0.219
+      },
+      {
+        "date": "2025-11-18",
+        "count": 8,
+        "avg_sentiment": 0.371
+      },
+      {
+        "date": "2025-11-21",
+        "count": 5,
+        "avg_sentiment": 0.425
+      },
+      {
+        "date": "2025-11-23",
+        "count": 11,
+        "avg_sentiment": 0.298
+      },
+      {
+        "date": "2025-11-26",
+        "count": 12,
+        "avg_sentiment": 0.316
+      },
+      {
+        "date": "2025-11-27",
+        "count": 1,
+        "avg_sentiment": 0.836
+      },
+      {
+        "date": "2025-11-28",
+        "count": 6,
+        "avg_sentiment": 0.369
+      },
+      {
+        "date": "2025-11-29",
+        "count": 9,
+        "avg_sentiment": 0.404
+      },
+      {
+        "date": "2025-11-30",
+        "count": 1,
+        "avg_sentiment": 0.691
+      },
+      {
+        "date": "2025-12-01",
+        "count": 18,
+        "avg_sentiment": 0.179
+      }
+    ],
+    "actions": {
+      "fix_first": [
+        "The base model is even worse. The same camera hardware as the S22. That is absolutely ridiculous. Wh...",
+        "Could be anything but normal. Get it to the service center before it gets worse and they blame you...",
+        "The fake devices from China come with that fake receipt..."
+      ],
+      "amplify": [
+        "I dont have the S25 Ultra. I had the S24 Ultra. But I can answer because Im a comparison freak and c...",
+        "Why Samsung S25 Ultra is the best Android? Okay, so this post might stir things up, but Ive been a S...",
+        "I would pick S23 Ultra if you Want the Spen and an amazing zoom for pictures , if you dont, ignore t..."
+      ]
+    }
+  },
+  "quotes": [
+    {
+      "sentiment": "positive",
+      "excerpt": "CA I got scammed buying a Samsung S25 Ultra on Facebook Marketplace - please learn from my mitake I got scammed buying a Samsung S25 Ultra on Facebook Marketplace please learn from my mistake. Hey eve...",
+      "permalink": "https://reddit.com/r/Scams/comments/1p4dt4r/ca_i_got_scammed_buying_a_samsung_s25_ultra_on/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "Is it worth upgrading to the S25 Ultra now or wait till the S26 ultra Currently i have the S24 i have always wanted the ultra phones for the pen, enhances battery and camera but never have because of ...",
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p0e6dm/is_it_worth_upgrading_to_the_s25_ultra_now_or/"
+    },
+    {
+      "sentiment": "positive",
+      "excerpt": "If you met locally, chances are another one pops up again after a while.",
+      "permalink": "https://reddit.com/r/Scams/comments/1p4dt4r/ca_i_got_scammed_buying_a_samsung_s25_ultra_on/nqcgv94/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "So still no reason to upgrade from my S23 Ultra?",
+      "permalink": "https://reddit.com/r/Android/comments/1pb4kv4/samsung_galaxy_s26_s26_plus_and_s26_ultra_leaker/nro0sau/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "S25 ultra for 750 is a banger phone Black froday deal, but for 1200... yeah NO!",
+      "permalink": "https://reddit.com/r/Android/comments/1pb4kv4/samsung_galaxy_s26_s26_plus_and_s26_ultra_leaker/nro1ytj/"
+    },
+    {
+      "sentiment": "negative",
+      "excerpt": "Spicy pillow or glue failure get it straight into samsung",
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ozcgto/back_glass_of_my_s25_ultra_is_slightly_coming_off/npani05/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "S25 ultra Damn what do i like this phone, use the iphone 17Pm as a daily but holy moly this thing is a living beast",
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ouckeu/s25_ultra/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "Samsung Galaxy S26, S26 Plus and S26 Ultra Leaker compares almost all specs with Galaxy S25 counterparts - NotebookCheck.net News",
+      "permalink": "https://reddit.com/r/Android/comments/1pb4kv4/samsung_galaxy_s26_s26_plus_and_s26_ultra_leaker/"
+    },
+    {
+      "sentiment": "neutral",
+      "excerpt": "Atleast they got rid of 128 gb as the cheapest storage..",
+      "permalink": "https://reddit.com/r/Android/comments/1pb4kv4/samsung_galaxy_s26_s26_plus_and_s26_ultra_leaker/nrnzvrv/"
+    }
+  ],
+  "items_scored": [
+    {
+      "id": "1p0e6dm",
+      "type": "post",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-18T15:01:23+00:00",
+      "score": 313,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.952,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p0e6dm/is_it_worth_upgrading_to_the_s25_ultra_now_or/"
+    },
+    {
+      "id": "npi8gh4",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-18T15:26:49+00:00",
+      "score": 145,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p0e6dm/is_it_worth_upgrading_to_the_s25_ultra_now_or/npi8gh4/"
+    },
+    {
+      "id": "npi4a0i",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-18T15:05:27+00:00",
+      "score": 70,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p0e6dm/is_it_worth_upgrading_to_the_s25_ultra_now_or/npi4a0i/"
+    },
+    {
+      "id": "npie2yi",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-18T15:54:41+00:00",
+      "score": 18,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.309,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p0e6dm/is_it_worth_upgrading_to_the_s25_ultra_now_or/npie2yi/"
+    },
+    {
+      "id": "npi9pul",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-18T15:33:06+00:00",
+      "score": 11,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p0e6dm/is_it_worth_upgrading_to_the_s25_ultra_now_or/npi9pul/"
+    },
+    {
+      "id": "npikgvj",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-18T16:25:38+00:00",
+      "score": 38,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p0e6dm/is_it_worth_upgrading_to_the_s25_ultra_now_or/npikgvj/"
+    },
+    {
+      "id": "1p8hffr",
+      "type": "post",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-28T00:40:06+00:00",
+      "score": 29,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.937,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p8hffr/got_the_s25_ultra_for_654_no_trade/"
+    },
+    {
+      "id": "nr53lk8",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-28T00:42:38+00:00",
+      "score": 9,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.052,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p8hffr/got_the_s25_ultra_for_654_no_trade/nr53lk8/"
+    },
+    {
+      "id": "nr56qcg",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-28T01:03:08+00:00",
+      "score": 7,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p8hffr/got_the_s25_ultra_for_654_no_trade/nr56qcg/"
+    },
+    {
+      "id": "nr59lqx",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-28T01:22:47+00:00",
+      "score": 6,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p8hffr/got_the_s25_ultra_for_654_no_trade/nr59lqx/"
+    },
+    {
+      "id": "nr54a3c",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-28T00:47:12+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.431,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p8hffr/got_the_s25_ultra_for_654_no_trade/nr54a3c/"
+    },
+    {
+      "id": "nr5b9kf",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-28T01:34:40+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.796,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p8hffr/got_the_s25_ultra_for_654_no_trade/nr5b9kf/"
+    },
+    {
+      "id": "1orcwm3",
+      "type": "post",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-11-08T01:48:10+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.851,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1orcwm3/worth_to_buy_a_samsung_s25_ultra/"
+    },
+    {
+      "id": "nnp9vct",
+      "type": "comment",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-11-08T02:11:11+00:00",
+      "score": 5,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.612,
+      "intent": "complaint",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1orcwm3/worth_to_buy_a_samsung_s25_ultra/nnp9vct/"
+    },
+    {
+      "id": "nnp6m4r",
+      "type": "comment",
+      "subreddit": "Tech_Philippines",
+      "created_utc": "2025-11-08T01:49:53+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.052,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Tech_Philippines/comments/1orcwm3/worth_to_buy_a_samsung_s25_ultra/nnp6m4r/"
+    },
+    {
+      "id": "1ouckeu",
+      "type": "post",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-11T15:36:33+00:00",
+      "score": 1309,
+      "sentiment_label": "neutral",
+      "sentiment_score": -0.026,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ouckeu/s25_ultra/"
+    },
+    {
+      "id": "noat2h8",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-11T16:05:49+00:00",
+      "score": 64,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.708,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ouckeu/s25_ultra/noat2h8/"
+    },
+    {
+      "id": "noaylag",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-11T16:32:23+00:00",
+      "score": 26,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ouckeu/s25_ultra/noaylag/"
+    },
+    {
+      "id": "nob0yq4",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-11T16:43:55+00:00",
+      "score": 13,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.511,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ouckeu/s25_ultra/nob0yq4/"
+    },
+    {
+      "id": "nob4nbb",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-11T17:02:06+00:00",
+      "score": 8,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.361,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ouckeu/s25_ultra/nob4nbb/"
+    },
+    {
+      "id": "nob707z",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-11T17:13:55+00:00",
+      "score": 6,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ouckeu/s25_ultra/nob707z/"
+    },
+    {
+      "id": "1pb4kv4",
+      "type": "post",
+      "subreddit": "Android",
+      "created_utc": "2025-12-01T05:32:17+00:00",
+      "score": 399,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1pb4kv4/samsung_galaxy_s26_s26_plus_and_s26_ultra_leaker/"
+    },
+    {
+      "id": "nrnzvrv",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-12-01T05:38:45+00:00",
+      "score": 268,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1pb4kv4/samsung_galaxy_s26_s26_plus_and_s26_ultra_leaker/nrnzvrv/"
+    },
+    {
+      "id": "nro0sau",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-12-01T05:45:58+00:00",
+      "score": 200,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.357,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1pb4kv4/samsung_galaxy_s26_s26_plus_and_s26_ultra_leaker/nro0sau/"
+    },
+    {
+      "id": "nro1ytj",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-12-01T05:55:43+00:00",
+      "score": 115,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.338,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1pb4kv4/samsung_galaxy_s26_s26_plus_and_s26_ultra_leaker/nro1ytj/"
+    },
+    {
+      "id": "nro4rte",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-12-01T06:19:45+00:00",
+      "score": 78,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1pb4kv4/samsung_galaxy_s26_s26_plus_and_s26_ultra_leaker/nro4rte/"
+    },
+    {
+      "id": "nrowj10",
+      "type": "comment",
+      "subreddit": "Android",
+      "created_utc": "2025-12-01T10:55:37+00:00",
+      "score": 20,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.077,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Android/comments/1pb4kv4/samsung_galaxy_s26_s26_plus_and_s26_ultra_leaker/nrowj10/"
+    },
+    {
+      "id": "1p4dt4r",
+      "type": "post",
+      "subreddit": "Scams",
+      "created_utc": "2025-11-23T04:43:38+00:00",
+      "score": 341,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.968,
+      "intent": "complaint",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Scams/comments/1p4dt4r/ca_i_got_scammed_buying_a_samsung_s25_ultra_on/"
+    },
+    {
+      "id": "nqcgv94",
+      "type": "comment",
+      "subreddit": "Scams",
+      "created_utc": "2025-11-23T12:07:23+00:00",
+      "score": 255,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.202,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Scams/comments/1p4dt4r/ca_i_got_scammed_buying_a_samsung_s25_ultra_on/nqcgv94/"
+    },
+    {
+      "id": "nqdlzmg",
+      "type": "comment",
+      "subreddit": "Scams",
+      "created_utc": "2025-11-23T16:24:58+00:00",
+      "score": 110,
+      "sentiment_label": "neutral",
+      "sentiment_score": -0.026,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Scams/comments/1p4dt4r/ca_i_got_scammed_buying_a_samsung_s25_ultra_on/nqdlzmg/"
+    },
+    {
+      "id": "nqchuep",
+      "type": "comment",
+      "subreddit": "Scams",
+      "created_utc": "2025-11-23T12:15:54+00:00",
+      "score": 101,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.295,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Scams/comments/1p4dt4r/ca_i_got_scammed_buying_a_samsung_s25_ultra_on/nqchuep/"
+    },
+    {
+      "id": "nqd0zey",
+      "type": "comment",
+      "subreddit": "Scams",
+      "created_utc": "2025-11-23T14:29:11+00:00",
+      "score": 45,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.735,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Scams/comments/1p4dt4r/ca_i_got_scammed_buying_a_samsung_s25_ultra_on/nqd0zey/"
+    },
+    {
+      "id": "nqchfri",
+      "type": "comment",
+      "subreddit": "Scams",
+      "created_utc": "2025-11-23T12:12:23+00:00",
+      "score": 66,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.202,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Scams/comments/1p4dt4r/ca_i_got_scammed_buying_a_samsung_s25_ultra_on/nqchfri/"
+    },
+    {
+      "id": "1p9mm33",
+      "type": "post",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-29T11:21:26+00:00",
+      "score": 68,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.96,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p9mm33/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/"
+    },
+    {
+      "id": "nrd664u",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-29T11:32:18+00:00",
+      "score": 117,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.684,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p9mm33/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/nrd664u/"
+    },
+    {
+      "id": "nrd6onh",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-29T11:37:19+00:00",
+      "score": 34,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.153,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p9mm33/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/nrd6onh/"
+    },
+    {
+      "id": "nrd5lik",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-29T11:26:41+00:00",
+      "score": 12,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.727,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p9mm33/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/nrd5lik/"
+    },
+    {
+      "id": "nrdml9x",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-29T13:44:49+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.458,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p9mm33/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/nrdml9x/"
+    },
+    {
+      "id": "nrhqcer",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-30T04:37:45+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.691,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p9mm33/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/nrhqcer/"
+    },
+    {
+      "id": "1ozcgto",
+      "type": "post",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-17T10:04:50+00:00",
+      "score": 209,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.168,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ozcgto/back_glass_of_my_s25_ultra_is_slightly_coming_off/"
+    },
+    {
+      "id": "npani05",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-17T10:26:01+00:00",
+      "score": 89,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ozcgto/back_glass_of_my_s25_ultra_is_slightly_coming_off/npani05/"
+    },
+    {
+      "id": "npamae2",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-17T10:13:28+00:00",
+      "score": 44,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ozcgto/back_glass_of_my_s25_ultra_is_slightly_coming_off/npamae2/"
+    },
+    {
+      "id": "npaman5",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-17T10:13:33+00:00",
+      "score": 14,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.361,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ozcgto/back_glass_of_my_s25_ultra_is_slightly_coming_off/npaman5/"
+    },
+    {
+      "id": "npalq81",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-17T10:07:40+00:00",
+      "score": 8,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.805,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ozcgto/back_glass_of_my_s25_ultra_is_slightly_coming_off/npalq81/"
+    },
+    {
+      "id": "npat319",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-17T11:20:17+00:00",
+      "score": 8,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.44,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ozcgto/back_glass_of_my_s25_ultra_is_slightly_coming_off/npat319/"
+    },
+    {
+      "id": "1pb6u7p",
+      "type": "post",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-12-01T07:45:18+00:00",
+      "score": 77,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.992,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1pb6u7p/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/"
+    },
+    {
+      "id": "nroefoj",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-12-01T07:50:52+00:00",
+      "score": 60,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.318,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1pb6u7p/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/nroefoj/"
+    },
+    {
+      "id": "nrog3i0",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-12-01T08:07:13+00:00",
+      "score": 45,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1pb6u7p/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/nrog3i0/"
+    },
+    {
+      "id": "nropyev",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-12-01T09:50:13+00:00",
+      "score": 11,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.827,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1pb6u7p/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/nropyev/"
+    },
+    {
+      "id": "nrolb61",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-12-01T09:00:44+00:00",
+      "score": 20,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1pb6u7p/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/nrolb61/"
+    },
+    {
+      "id": "nropjnr",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-12-01T09:45:56+00:00",
+      "score": 5,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.296,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1pb6u7p/galaxy_s26_ultra_vs_s25_ultra_specs_leak_upgrades/nropjnr/"
+    },
+    {
+      "id": "1oowoyd",
+      "type": "post",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-05T07:36:29+00:00",
+      "score": 219,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.913,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1oowoyd/should_i_pick_the_s23_ultra_s24_plus_or_regular/"
+    },
+    {
+      "id": "nn7lncy",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-05T09:31:49+00:00",
+      "score": 45,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.992,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1oowoyd/should_i_pick_the_s23_ultra_s24_plus_or_regular/nn7lncy/"
+    },
+    {
+      "id": "nn7arfy",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-05T07:42:39+00:00",
+      "score": 41,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.494,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1oowoyd/should_i_pick_the_s23_ultra_s24_plus_or_regular/nn7arfy/"
+    },
+    {
+      "id": "nn7arve",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-05T07:42:45+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.294,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1oowoyd/should_i_pick_the_s23_ultra_s24_plus_or_regular/nn7arve/"
+    },
+    {
+      "id": "nn816x8",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-05T11:52:50+00:00",
+      "score": 5,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.3,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1oowoyd/should_i_pick_the_s23_ultra_s24_plus_or_regular/nn816x8/"
+    },
+    {
+      "id": "nn7ndnj",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-05T09:49:20+00:00",
+      "score": 11,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.45,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1oowoyd/should_i_pick_the_s23_ultra_s24_plus_or_regular/nn7ndnj/"
+    },
+    {
+      "id": "1p6uem3",
+      "type": "post",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-26T01:13:42+00:00",
+      "score": 199,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.874,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p6uem3/s25_ultra_256_gb_for_only_64599/"
+    },
+    {
+      "id": "nqt0jpe",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-26T01:23:42+00:00",
+      "score": 84,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.421,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p6uem3/s25_ultra_256_gb_for_only_64599/nqt0jpe/"
+    },
+    {
+      "id": "nqtdbto",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-26T02:42:05+00:00",
+      "score": 30,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.7,
+      "intent": "purchase intent",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p6uem3/s25_ultra_256_gb_for_only_64599/nqtdbto/"
+    },
+    {
+      "id": "nqtey4u",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-26T02:51:59+00:00",
+      "score": 15,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p6uem3/s25_ultra_256_gb_for_only_64599/nqtey4u/"
+    },
+    {
+      "id": "nqt0hvl",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-26T01:23:24+00:00",
+      "score": 18,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.153,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p6uem3/s25_ultra_256_gb_for_only_64599/nqt0hvl/"
+    },
+    {
+      "id": "nqtjugl",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-26T03:23:06+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.128,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p6uem3/s25_ultra_256_gb_for_only_64599/nqtjugl/"
+    },
+    {
+      "id": "1p4g7m7",
+      "type": "post",
+      "subreddit": "iPhone17Pro",
+      "created_utc": "2025-11-23T07:01:05+00:00",
+      "score": 200,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.78,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iPhone17Pro/comments/1p4g7m7/coming_from_samsung_s25_ultra/"
+    },
+    {
+      "id": "nqcd1rf",
+      "type": "comment",
+      "subreddit": "iPhone17Pro",
+      "created_utc": "2025-11-23T11:32:14+00:00",
+      "score": 25,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.612,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iPhone17Pro/comments/1p4g7m7/coming_from_samsung_s25_ultra/nqcd1rf/"
+    },
+    {
+      "id": "nqbovav",
+      "type": "comment",
+      "subreddit": "iPhone17Pro",
+      "created_utc": "2025-11-23T07:31:41+00:00",
+      "score": 4,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iPhone17Pro/comments/1p4g7m7/coming_from_samsung_s25_ultra/nqbovav/"
+    },
+    {
+      "id": "nqbw9gy",
+      "type": "comment",
+      "subreddit": "iPhone17Pro",
+      "created_utc": "2025-11-23T08:44:45+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.637,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iPhone17Pro/comments/1p4g7m7/coming_from_samsung_s25_ultra/nqbw9gy/"
+    },
+    {
+      "id": "nqd8dom",
+      "type": "comment",
+      "subreddit": "iPhone17Pro",
+      "created_utc": "2025-11-23T15:12:57+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.743,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/iPhone17Pro/comments/1p4g7m7/coming_from_samsung_s25_ultra/nqd8dom/"
+    },
+    {
+      "id": "1p2uihu",
+      "type": "post",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-21T09:46:30+00:00",
+      "score": 14,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.944,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p2uihu/any_samsung_galaxy_s25_ultra_black_friday_deals/"
+    },
+    {
+      "id": "nq10bpx",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-21T14:37:55+00:00",
+      "score": 8,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.637,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p2uihu/any_samsung_galaxy_s25_ultra_black_friday_deals/nq10bpx/"
+    },
+    {
+      "id": "nq07un3",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-21T11:36:09+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.103,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p2uihu/any_samsung_galaxy_s25_ultra_black_friday_deals/nq07un3/"
+    },
+    {
+      "id": "nq1xmuh",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-21T17:22:58+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p2uihu/any_samsung_galaxy_s25_ultra_black_friday_deals/nq1xmuh/"
+    },
+    {
+      "id": "nq3kt2t",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-21T22:28:35+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p2uihu/any_samsung_galaxy_s25_ultra_black_friday_deals/nq3kt2t/"
+    },
+    {
+      "id": "nqtukre",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-26T04:36:03+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1p2uihu/any_samsung_galaxy_s25_ultra_black_friday_deals/nqtukre/"
+    },
+    {
+      "id": "1pazyu0",
+      "type": "post",
+      "subreddit": "S25Ultra",
+      "created_utc": "2025-12-01T01:47:02+00:00",
+      "score": 59,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.993,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/S25Ultra/comments/1pazyu0/why_samsung_s25_ultra_is_the_best_android/"
+    },
+    {
+      "id": "nrn1kwk",
+      "type": "comment",
+      "subreddit": "S25Ultra",
+      "created_utc": "2025-12-01T01:51:49+00:00",
+      "score": 22,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.927,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/S25Ultra/comments/1pazyu0/why_samsung_s25_ultra_is_the_best_android/nrn1kwk/"
+    },
+    {
+      "id": "nrn2hib",
+      "type": "comment",
+      "subreddit": "S25Ultra",
+      "created_utc": "2025-12-01T01:57:20+00:00",
+      "score": 13,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.971,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/S25Ultra/comments/1pazyu0/why_samsung_s25_ultra_is_the_best_android/nrn2hib/"
+    },
+    {
+      "id": "nrn3ka7",
+      "type": "comment",
+      "subreddit": "S25Ultra",
+      "created_utc": "2025-12-01T02:03:56+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.273,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/S25Ultra/comments/1pazyu0/why_samsung_s25_ultra_is_the_best_android/nrn3ka7/"
+    },
+    {
+      "id": "nrs74mo",
+      "type": "comment",
+      "subreddit": "S25Ultra",
+      "created_utc": "2025-12-01T22:00:37+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.917,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/S25Ultra/comments/1pazyu0/why_samsung_s25_ultra_is_the_best_android/nrs74mo/"
+    },
+    {
+      "id": "nrn1xb8",
+      "type": "comment",
+      "subreddit": "S25Ultra",
+      "created_utc": "2025-12-01T01:53:54+00:00",
+      "score": 5,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.202,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/S25Ultra/comments/1pazyu0/why_samsung_s25_ultra_is_the_best_android/nrn1xb8/"
+    },
+    {
+      "id": "1p749w9",
+      "type": "post",
+      "subreddit": "Pixel10Pro",
+      "created_utc": "2025-11-26T10:21:13+00:00",
+      "score": 24,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.6,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Pixel10Pro/comments/1p749w9/pixel_10_pro_vs_galaxy_s25_ultra_best_choice_for/"
+    },
+    {
+      "id": "nr26mrw",
+      "type": "comment",
+      "subreddit": "Pixel10Pro",
+      "created_utc": "2025-11-27T14:47:13+00:00",
+      "score": 12,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.836,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Pixel10Pro/comments/1p749w9/pixel_10_pro_vs_galaxy_s25_ultra_best_choice_for/nr26mrw/"
+    },
+    {
+      "id": "nqvl08s",
+      "type": "comment",
+      "subreddit": "Pixel10Pro",
+      "created_utc": "2025-11-26T13:30:12+00:00",
+      "score": 9,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.772,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Pixel10Pro/comments/1p749w9/pixel_10_pro_vs_galaxy_s25_ultra_best_choice_for/nqvl08s/"
+    },
+    {
+      "id": "nquzwbd",
+      "type": "comment",
+      "subreddit": "Pixel10Pro",
+      "created_utc": "2025-11-26T10:48:13+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.372,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Pixel10Pro/comments/1p749w9/pixel_10_pro_vs_galaxy_s25_ultra_best_choice_for/nquzwbd/"
+    },
+    {
+      "id": "nqv09cr",
+      "type": "comment",
+      "subreddit": "Pixel10Pro",
+      "created_utc": "2025-11-26T10:51:36+00:00",
+      "score": 4,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.44,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Pixel10Pro/comments/1p749w9/pixel_10_pro_vs_galaxy_s25_ultra_best_choice_for/nqv09cr/"
+    },
+    {
+      "id": "nqv37ca",
+      "type": "comment",
+      "subreddit": "Pixel10Pro",
+      "created_utc": "2025-11-26T11:18:29+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.536,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Pixel10Pro/comments/1p749w9/pixel_10_pro_vs_galaxy_s25_ultra_best_choice_for/nqv37ca/"
+    },
+    {
+      "id": "1otvo3q",
+      "type": "post",
+      "subreddit": "Oppo",
+      "created_utc": "2025-11-11T00:56:17+00:00",
+      "score": 21,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.888,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Oppo/comments/1otvo3q/samsung_s25_ultra_vs_oppo_find_x9_pro/"
+    },
+    {
+      "id": "nofv2pm",
+      "type": "comment",
+      "subreddit": "Oppo",
+      "created_utc": "2025-11-12T11:38:20+00:00",
+      "score": 26,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.966,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Oppo/comments/1otvo3q/samsung_s25_ultra_vs_oppo_find_x9_pro/nofv2pm/"
+    },
+    {
+      "id": "no7idcn",
+      "type": "comment",
+      "subreddit": "Oppo",
+      "created_utc": "2025-11-11T01:30:59+00:00",
+      "score": 24,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.995,
+      "intent": "complaint",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Oppo/comments/1otvo3q/samsung_s25_ultra_vs_oppo_find_x9_pro/no7idcn/"
+    },
+    {
+      "id": "no858l9",
+      "type": "comment",
+      "subreddit": "Oppo",
+      "created_utc": "2025-11-11T03:47:39+00:00",
+      "score": 9,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.987,
+      "intent": "bug report",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Oppo/comments/1otvo3q/samsung_s25_ultra_vs_oppo_find_x9_pro/no858l9/"
+    },
+    {
+      "id": "no7gqo2",
+      "type": "comment",
+      "subreddit": "Oppo",
+      "created_utc": "2025-11-11T01:21:04+00:00",
+      "score": 6,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.898,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Oppo/comments/1otvo3q/samsung_s25_ultra_vs_oppo_find_x9_pro/no7gqo2/"
+    },
+    {
+      "id": "no7i6d6",
+      "type": "comment",
+      "subreddit": "Oppo",
+      "created_utc": "2025-11-11T01:29:50+00:00",
+      "score": 8,
+      "sentiment_label": "negative",
+      "sentiment_score": -0.527,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Oppo/comments/1otvo3q/samsung_s25_ultra_vs_oppo_find_x9_pro/no7i6d6/"
+    },
+    {
+      "id": "1ovbbaq",
+      "type": "post",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-12T17:22:06+00:00",
+      "score": 24,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.896,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ovbbaq/galaxy_s25_ultra_black_friday_2025_deals/"
+    },
+    {
+      "id": "npiinj9",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-18T16:16:54+00:00",
+      "score": 8,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.783,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ovbbaq/galaxy_s25_ultra_black_friday_2025_deals/npiinj9/"
+    },
+    {
+      "id": "noklvg5",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-13T03:14:17+00:00",
+      "score": 3,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.872,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ovbbaq/galaxy_s25_ultra_black_friday_2025_deals/noklvg5/"
+    },
+    {
+      "id": "noqmbk3",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-14T02:02:00+00:00",
+      "score": 2,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.637,
+      "intent": "praise",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ovbbaq/galaxy_s25_ultra_black_friday_2025_deals/noqmbk3/"
+    },
+    {
+      "id": "norhnit",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-14T05:30:35+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ovbbaq/galaxy_s25_ultra_black_friday_2025_deals/norhnit/"
+    },
+    {
+      "id": "nphe2xs",
+      "type": "comment",
+      "subreddit": "samsunggalaxy",
+      "created_utc": "2025-11-18T12:39:11+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.039,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/samsunggalaxy/comments/1ovbbaq/galaxy_s25_ultra_black_friday_2025_deals/nphe2xs/"
+    },
+    {
+      "id": "1p9j8zg",
+      "type": "post",
+      "subreddit": "Oppo",
+      "created_utc": "2025-11-29T07:53:13+00:00",
+      "score": 84,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.79,
+      "intent": "comparison",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Oppo/comments/1p9j8zg/oppo_find_x9_pro_vs_samsung_s25_ultra_performance/"
+    },
+    {
+      "id": "nrcxonq",
+      "type": "comment",
+      "subreddit": "Oppo",
+      "created_utc": "2025-11-29T10:05:41+00:00",
+      "score": 22,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.67,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Oppo/comments/1p9j8zg/oppo_find_x9_pro_vs_samsung_s25_ultra_performance/nrcxonq/"
+    },
+    {
+      "id": "nrdoldk",
+      "type": "comment",
+      "subreddit": "Oppo",
+      "created_utc": "2025-11-29T13:58:20+00:00",
+      "score": 7,
+      "sentiment_label": "positive",
+      "sentiment_score": 0.647,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Oppo/comments/1p9j8zg/oppo_find_x9_pro_vs_samsung_s25_ultra_performance/nrdoldk/"
+    },
+    {
+      "id": "nrfwckk",
+      "type": "comment",
+      "subreddit": "Oppo",
+      "created_utc": "2025-11-29T21:29:41+00:00",
+      "score": 2,
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "intent": "other",
+      "themes": [],
+      "permalink": "https://reddit.com/r/Oppo/comments/1p9j8zg/oppo_find_x9_pro_vs_samsung_s25_ultra_performance/nrfwckk/"
+    }
+  ]
+}
