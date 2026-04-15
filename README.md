@@ -1,21 +1,41 @@
-# Reddit Sentiment Analysis
+<div align="center">
+  <img src="assets/trueview_banner.png" alt="TrueView Header Banner" width="100%"/>
 
-## Project Overview
+  # TrueView
+  **A Next-Generation Social Media Sentiment Analysis Engine**
 
-This project implements a comprehensive sentiment analysis system for social media data collection and processing. The system is designed to extract textual data from Reddit using the PRAW (Python Reddit API Wrapper) and prepare it for sentiment analysis workflows.
+  [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python)](https://python.org)
+  [![Flask](https://img.shields.io/badge/Flask-Web%20App-green?style=for-the-badge&logo=flask)](https://flask.palletsprojects.com/)
+  [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?style=for-the-badge&logo=scikit-learn)](https://scikit-learn.org/)
+  [![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)](LICENSE)
+</div>
 
-### Current Implementation
+<br />
 
-- **Data Collection**: Automated extraction of Reddit posts using the PRAW API
-- **Data Storage**: Structured data persistence in Excel format for downstream processing
-- **Modular Architecture**: Extensible framework for future sentiment analysis implementations
+## 🌟 Project Overview
 
-## Prerequisites
+This project implements a comprehensive sentiment analysis system for social media data collection and processing. The system is designed to seamlessly extract textual data from Reddit using the **PRAW (Python Reddit API Wrapper)** and prepare it for advanced sentiment analysis workflows.
 
-- Python 3.8 or higher
-- Reddit API credentials (obtainable from [Reddit App Preferences](https://www.reddit.com/prefs/apps))
+<div align="center">
+  <img src="assets/trueview_dashboard_ui.png" alt="TrueView Dashboard UI" width="90%"/>
+</div>
 
-## Installation
+<br />
+
+### ⚡ Current Implementation
+
+- 📥 **Data Collection**: Automated extraction of Reddit posts using the powerful PRAW API.
+- 💾 **Data Storage**: Structured data persistence in Excel format for reliable downstream processing.
+- 🧩 **Modular Architecture**: Extensible framework designed to scale with future sentiment analysis algorithms and improvements.
+
+---
+
+## 🛠️ Prerequisites
+
+- **Required:** Python 3.8 or higher.
+- **API Keys:** Reddit API credentials (obtainable from [Reddit App Preferences](https://www.reddit.com/prefs/apps)).
+
+## 📦 Installation
 
 1. **Install Dependencies**
    ```bash
@@ -33,9 +53,9 @@ pip install flask nltk vader-sentiment
 
 ## 🚀 Quick Start
 
-### 1. Data Collection
+### 1. 📡 Data Collection
 
-Configure Reddit API credentials in `.env`:
+Configure Reddit API credentials in your `.env` file:
 ```env
 REDDIT_CLIENT_ID=your_client_id
 REDDIT_CLIENT_SECRET=your_client_secret
@@ -44,28 +64,29 @@ REDDIT_PASSWORD=your_password
 REDDIT_USER_AGENT=your_user_agent
 ```
 
-Collect Reddit data:
+Run the powerful data extractor:
 ```bash
 python collect_reddit.py
 ```
 
-### 2. Model Training
+### 2. 🧠 Model Training
 
-Open and run the training notebook:
+Dive into the interactive training notebook:
 ```bash
 jupyter notebook TfidVectorizer.ipynb
 ```
 
-Or train programmatically:
+Or run the pre-built programmatic training pipeline:
 ```python
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
+import joblib
 
 # Load dataset
-df = pd.read_csv("Reddit_Data.csv")  # or use reddit_posts_labeled.xlsx
+df = pd.read_csv("Reddit_Data.csv")
 
 # Create pipeline
 pipeline = Pipeline([
@@ -80,36 +101,35 @@ X_train, X_test, y_train, y_test = train_test_split(
 pipeline.fit(X_train, y_train)
 
 # Save model
-import joblib
 joblib.dump(pipeline, "model/sentiment_model.pkl")
 ```
 
-### 3. Web Application
+### 3. 🌐 Web Application
 
-Run the Flask app:
+Bring the TrueView interface online:
 ```bash
 python app.py
 ```
 
-Visit `http://localhost:5000` for the TrueView interface.
+> **Note:** Visit `http://localhost:5000` to interact with the sleek, high-fidelity TrueView dashboard.
 
 ---
 
 ## 📊 Dataset Format
 
 **Expected CSV Structure:**
-- `clean_comment` → Preprocessed Reddit text
-- `category` → Sentiment labels (0=Negative, 1=Neutral, 2=Positive)
+- `clean_comment` → Preprocessed Reddit text securely stored.
+- `category` → Sentiment labels (0=Negative, 1=Neutral, 2=Positive).
 
 **Excel Output Structure:**
-- `reddit_posts_raw.xlsx` → Raw collected data
-- `reddit_posts_labeled.xlsx` → Processed with sentiment labels
+- `reddit_posts_raw.xlsx` → Unmodified source data.
+- `reddit_posts_labeled.xlsx` → Fully processed dataset augmented with AI categorization.
 
 ---
 
-## 🔧 Model Performance
+## ⚙️ Model Performance & Analytics
 
-**Hyperparameter Tuning:**
+**Hyperparameter Tuning & Optimization Sandbox:**
 ```python
 from sklearn.model_selection import RandomizedSearchCV
 
@@ -126,7 +146,7 @@ rs = RandomizedSearchCV(
 rs.fit(X_train, y_train)
 ```
 
-**Expected Performance:**
+**Expected Peak Performance:**
 ```
 Best Parameters: {'clf__C': 3.14, 'clf__penalty': 'l2'}
 Best CV F1 Score: 0.82
@@ -135,7 +155,7 @@ Classification Report:
               precision    recall  f1-score   support
 0 (Negative)     0.81       0.83      0.82        500
 1 (Neutral)      0.79       0.77      0.78        400
-2 (Positive)    0.85       0.86      0.85        600
+2 (Positive)     0.85       0.86      0.85        600
 ```
 
 ---
@@ -143,99 +163,74 @@ Classification Report:
 ## 💻 Web Interface Usage
 
 1. **TrueView Interface** (`index2.html`):
-   - Clean, modern design with glassmorphism effects
-   - Real-time sentiment prediction
-   - Progress bar animations
-   - Dark/Light mode toggle
+   - 🎨 Clean, modern design featuring responsive glassmorphism effects.
+   - ⚡ Real-time sentiment prediction engines.
+   - 📈 Micro-animations, progress bars, and glowing components.
+   - 🌒 Toggleable Dark/Light mode.
 
-2. **API Endpoints**:
-   ```python
+2. **Backend API Endpoints**:
+   ```json
    POST /predict
    {
-       "text": "Your text here"
+       "text": "The UI looks absolutely stunning!"
    }
    
-   Response:
+   // Response
    {
        "sentiment": "positive",
-       "confidence": 0.85,
+       "confidence": 0.98,
        "scores": {
-           "negative": 0.05,
-           "neutral": 0.10,
-           "positive": 0.85
+           "negative": 0.01,
+           "neutral": 0.01,
+           "positive": 0.98
        }
    }
    ```
 
 ---
 
-## 📈 Loading Saved Model
+## 🔮 Future Architecture Outlook
 
-```python
-import joblib
-import pickle
-
-# Load the complete pipeline
-model = joblib.load("model/sentiment_model.pkl")
-
-# Or load components separately
-with open("model/vectorizer.pkl", "rb") as f:
-    vectorizer = pickle.load(f)
-
-# Make predictions
-prediction = model.predict(["This is an amazing product!"])
-probabilities = model.predict_proba(["This is an amazing product!"])
-
-print(f"Prediction: {prediction[0]}")
-print(f"Confidence: {max(probabilities[0]):.2f}")
-```
+- **Advanced AI Core**: Direct integration with BERT, RoBERTa, or cutting-edge GPT-based transformers.
+- **Real-time Engine**: Stream analytics directly from live social media socket firehoses.
+- **Cross-Platform Extraction**: Seamless scale to Twitter, LinkedIn, and alternative discourse forums.
+- **Cloud Scale**: Dockerized microservices built for instantaneous deployment to AWS/Azure Kubernetes.
+- **Security & Throttling**: Premium-grade authentication and strict rate-limiting endpoints.
 
 ---
 
-## 🔮 Future Improvements
-
-- **Advanced Models**: Integration with BERT, RoBERTa, or GPT-based models
-- **Real-time Processing**: Streaming sentiment analysis for live Reddit feeds
-- **Multi-platform**: Extend to Twitter, Facebook, and other social platforms
-- **Deployment**: Docker containerization and cloud deployment (AWS/Azure)
-- **Analytics Dashboard**: Comprehensive sentiment trends visualization
-- **API Rate Limiting**: Enhanced Flask app with authentication and rate limiting
-
----
-
-## 🛠️ Development Setup
+## 💻 Development Setup
 
 ```bash
-# Clone repository
-git clone https://github.com/Desapphire/Sentiment_Analysis_on_social_media_data.git
+# Clone the TrueView repository
+git clone https://github.com/Desapphire/TrueView.git
 
-# Create virtual environment
+# Initialize environment
 python -m venv sentiment_env
-source sentiment_env/bin/activate  # On Windows: sentiment_env\Scripts\activate
+source sentiment_env/bin/activate  # Windows: sentiment_env\Scripts\activate
 
-# Install dependencies
+# Install locked dependencies
 pip install -r requirements.txt
 
-# Set up Reddit API credentials
+# Sync environment variables
 cp .env.example .env
-# Edit .env with your credentials
 
-# Run development server
+# Deploy Development Node
 python app.py
 ```
 
 ---
 
-## 📄 License
+## 📄 License & Legal
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is governed under a **Proprietary License**. Unauthorized copying, modification, or distribution is strictly prohibited. Refer to the internal legal compliance policy for full terms.
 
 ---
 
-## 🤝 Contributing
+## 🤝 Collaboration Protocol
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+1. 🔀 Clone the private repository.
+2. 🌿 Create a focused feature branch (`git checkout -b feature/neon-hud`).
+3. 💾 Commit standardized change nodes (`git commit -m 'Enhance HUD analytics'`).
+4. 🚀 Push directly to the upstream branch (`git push origin feature/neon-hud`).
+5. ✅ Request an official Pull Request code review.
