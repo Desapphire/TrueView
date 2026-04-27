@@ -5,6 +5,10 @@ from sklearn.base import BaseEstimator, TransformerMixin
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 class NeutralFocusedFeatures(BaseEstimator, TransformerMixin):
+    """
+    Custom transformer to extract features focused on neutral sentiment.
+    Calculates ratios and presence of specific keywords and linguistic patterns.
+    """
     def __init__(self):
         self.neutral_keywords = [ 'okay', 'ok', 'fine', 'average', 'decent', 'alright', 'fair', 'moderate',
             'so-so', 'meh', 'acceptable', 'reasonable', 'adequate', 'tolerable',
@@ -54,6 +58,9 @@ class NeutralFocusedFeatures(BaseEstimator, TransformerMixin):
         return np.array(features)
 
 class NeutralOptimizedVectorizer(BaseEstimator, TransformerMixin):
+    """
+    Combines TF-IDF vectorization with custom neutral-focused features.
+    """
     def __init__(self):
         self.tfidf_ = TfidfVectorizer(
             max_features=8000,

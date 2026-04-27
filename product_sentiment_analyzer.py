@@ -14,6 +14,7 @@ from sklearn.feature_extraction.text import CountVectorizer
 import joblib
 import os
 import warnings
+from dotenv import load_dotenv
 warnings.filterwarnings('ignore')
 
 class ProductSentimentAnalyzer:
@@ -32,6 +33,9 @@ class ProductSentimentAnalyzer:
     def __init__(self, use_multicore=True):
         """Initialize the sentiment analyzer with domain-specific rules"""
         print("[INIT] Initializing Product Sentiment Analyzer...")
+        
+        # Load environment variables
+        load_dotenv()
         
         # Multi-core processing setup
         self.use_multicore = use_multicore
@@ -294,12 +298,16 @@ class ProductSentimentAnalyzer:
         """Collect Reddit posts and comments about a product"""
         print(f"[FETCH] Collecting Reddit data for '{product_name}'...")
         
-        # Reddit API credentials
-        CLIENT_ID = "BKwMXsx7lQtO_TWWT8IToA"
-        CLIENT_SECRET = "FY1ZZSuHzGlAO9hW6O6s7S592I4DXA"
-        USERNAME = "No_Stage6370"
-        PASSWORD = "Anurag@5285"
-        USER_AGENT = "product-sentiment-analyzer by u/No_Stage6370"
+        # Reddit API credentials from environment variables
+        CLIENT_ID = os.getenv("REDDIT_CLIENT_ID")
+        CLIENT_SECRET = os.getenv("REDDIT_CLIENT_SECRET")
+        USERNAME = os.getenv("REDDIT_USERNAME")
+        PASSWORD = os.getenv("REDDIT_PASSWORD")
+        USER_AGENT = os.getenv("REDDIT_USER_AGENT", "product-sentiment-analyzer by u/No_Stage6370")
+        
+        if not all([CLIENT_ID, CLIENT_SECRET, USERNAME, PASSWORD]):
+            print("[ERROR] Missing Reddit API credentials in environment variables")
+            return []
         
         reddit = praw.Reddit(
             client_id=CLIENT_ID,
