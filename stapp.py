@@ -17,55 +17,9 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# --- Custom CSS for sidebar styling and buttons ---
-st.markdown(
-    """
-    <style>
-    /* Sidebar background */
-    .css-1d391kg {
-        background-color: #1E2A38 !important;  /* Dark blue-gray */
-        color: #F0F0F0 !important;  /* Light gray text */
-    }
-    
-    /* Sidebar scrollbar */
-    .css-1d391kg::-webkit-scrollbar {
-        width: 6px;
-    }
-    .css-1d391kg::-webkit-scrollbar-track {
-        background: #15212b;
-    }
-    .css-1d391kg::-webkit-scrollbar-thumb {
-        background-color: #576F86;
-        border-radius: 3px;
-    }
-    
-    /* Sidebar links/buttons */
-    .css-1v3fvcr {
-        color: #F0F0F0 !important;
-    }
-    
-    /* Sidebar title styling */
-    .sidebar-subtitle {
-        font-weight: bold;
-        font-size: 1.1rem;
-        margin-bottom: 12px;
-        color: #E0E0E0;
-    }
-
-    /* Checkbox label color */
-    .css-10trblm {
-        color: #E0E0E0 !important;
-        font-weight: 600;
-    }
-
-    /* Sidebar horizontal divider */
-    .css-1v3fvcr hr {
-        border-color: #3B4A5A !important;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True
-)
+# --- Load Custom CSS ---
+with open("assets/style.css") as f:
+    st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
 # ======================
 # Sidebar with clickable buttons (instead of radio or checkboxes)
@@ -112,10 +66,9 @@ st.sidebar.caption("💡 Built with Streamlit, scikit-learn & ❤ by OpenAI Cont
 if st.session_state.page == "Home":
     st.markdown(
         """
-        <div style="background-color:#4338ca; color:white; padding:3rem; border-radius:12px; margin-bottom:2rem; text-align:center;">
-            <h1 style="font-size:3.5rem; margin-bottom:0.5rem;">Welcome to <strong>SentimentAI</strong></h1>
-            <p style="font-size:1.5rem; max-width:700px; margin:auto;">Real-time sentiment analysis platform with cutting-edge AI to classify your text into Positive, Neutral, or Negative with high accuracy.</p>
-           
+        <div class="hero-container">
+            <h1 class="hero-title">Welcome to <strong>SentimentAI</strong></h1>
+            <p class="hero-text">Real-time sentiment analysis platform with cutting-edge AI to classify your text into Positive, Neutral, or Negative with high accuracy.</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -236,8 +189,8 @@ elif st.session_state.page == "Analysis":
 elif st.session_state.page == "About":
     st.title("ℹ️ About the Project")
     st.markdown("""
-    **SentimentAI** iis an open-source sentiment analysis tool that helps you understand the tone behind text — whether it's positive, negative, or neutral. 
-                Unlike most tools, it’s specially designed to catch neutral opinions, which are often missed but crucial in understanding honest feedback.
+    **SentimentAI** is an open-source sentiment analysis tool that helps you understand the tone behind text — whether it's positive, negative, or neutral. 
+    Unlike most tools, it’s specially designed to catch neutral opinions, which are often missed but crucial in understanding honest feedback.
 
     ---
     ### 🧠 Tech Stack:

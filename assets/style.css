@@ -1,0 +1,62 @@
+/* Sidebar background */
+.css-1d391kg {
+    background-color: #1E2A38 !important;  /* Dark blue-gray */
+    color: #F0F0F0 !important;  /* Light gray text */
+}
+
+/* Sidebar scrollbar */
+.css-1d391kg::-webkit-scrollbar {
+    width: 6px;
+}
+.css-1d391kg::-webkit-scrollbar-track {
+    background: #15212b;
+}
+.css-1d391kg::-webkit-scrollbar-thumb {
+    background-color: #576F86;
+    border-radius: 3px;
+}
+
+/* Sidebar links/buttons */
+.css-1v3fvcr {
+    color: #F0F0F0 !important;
+}
+
+/* Sidebar title styling */
+.sidebar-subtitle {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    color: #E0E0E0;
+}
+
+/* Checkbox label color */
+.css-10trblm {
+    color: #E0E0E0 !important;
+    font-weight: 600;
+}
+
+/* Sidebar horizontal divider */
+.css-1v3fvcr hr {
+    border-color: #3B4A5A !important;
+}
+
+/* Home hero section */
+.hero-container {
+    background-color: #4338ca;
+    color: white;
+    padding: 3rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-text {
+    font-size: 1.5rem;
+    max-width: 700px;
+    margin: auto;
+}
