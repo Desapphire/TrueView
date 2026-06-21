@@ -32,4 +32,4 @@ seaborn==0.12.2            # Statistical data visualization
 # =========================
 # Environment & Configuration
 # =========================
-python-dotenv==1.0.0       # Environment variable management
+python-dotenv==1.2.2       # Environment variable management
